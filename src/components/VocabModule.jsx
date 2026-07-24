@@ -2,6 +2,12 @@ import { useCallback, useEffect, useMemo, useState } from 'react'
 import VocabCard from './VocabCard'
 import { getWords, getExamStats, recordExam } from '../store/words'
 import { parseCard, colorForGroup } from '../utils/wordParse'
+import { prettyDate, fromKey } from '../utils/date'
+import {
+  getWordMemoryDay,
+  getWordStartDate,
+  wasExaminedOn
+} from '../utils/wordSchedule'
 
 function shuffle(arr) {
   const a = [...arr]
@@ -57,9 +63,17 @@ export default function VocabModule({ onClose }) {
 
   useEffect(() => { load() }, [load])
 
-  const examDone = words.filter((w) => stats[w.id]?.attempted).length
-  const examPassed = words.filter((w) => stats[w.id]?.passed).length
-  const examRemaining = Math.max(0, words.length - examDone)
+  const todayWords = useMemo(
+    () => words
+      .map((word) => ({ ...word, memoryDay: getWordMemoryDay(word) }))
+      .filter((word) => word.memoryDay),
+    [words]
+  )
+  const examDone = todayWords.filter((w) => wasExaminedOn(stats[w.id])).length
+  const examPassed = todayWords.filter(
+    (w) => wasExaminedOn(stats[w.id]) && stats[w.id]?.passed
+  ).length
+  const examRemaining = Math.max(0, todayWords.length - examDone)
   const wrongWords = useMemo(
     () => words.filter((word) => stats[word.id]?.attempted && !stats[word.id]?.passed),
     [words, stats]
@@ -75,9 +89,10 @@ export default function VocabModule({ onClose }) {
   }
 
   const startExam = () => {
-    const remaining = words.filter((w) => !stats[w.id]?.attempted)
+    const remaining = todayWords.filter((w) => !wasExaminedOn(stats[w.id]))
     if (words.length === 0) return alert('还没有单词，请先在后台导入')
-    if (remaining.length === 0) return alert('所有单词都已经完成过一次考试啦！')
+    if (todayWords.length === 0) return alert('今天没有根据记忆曲线到期的单词')
+    if (remaining.length === 0) return alert('今天到期的单词已经全部考完啦！')
     setSession(shuffle(remaining))
     setIndex(0)
     setSessionBack('home')
@@ -102,7 +117,8 @@ export default function VocabModule({ onClose }) {
         [result.wordId]: {
           attempted: true,
           passed: result.passed,
-          errorCount: (prev[result.wordId]?.errorCount || 0) + result.errorDelta
+          errorCount: (prev[result.wordId]?.errorCount || 0) + result.errorDelta,
+          updatedAt: new Date().toISOString()
         }
       }))
       return
@@ -160,7 +176,9 @@ export default function VocabModule({ onClose }) {
         <div className="vocab-progress">
           {view === 'exam' ? '本轮' : '练习'} {index + 1} / {session.length}
           <span className="vocab-progress-sub">
-            {view === 'exam' ? '每词仅作答一次' : '不计次数与完成进度'}
+            {view === 'exam'
+              ? `今日每词仅作答一次 · 记忆曲线第 ${current?.memoryDay || 1} 天`
+              : '不计次数与完成进度'}
           </span>
         </div>
         {current && (
@@ -185,7 +203,9 @@ export default function VocabModule({ onClose }) {
                 <div className="word-book-item" key={w.id}>
                   <div className="wb-head">
                     <div className="wb-word">{w.word}</div>
-                    <span className="wb-status">已加入</span>
+                    <span className="wb-status">
+                      首背 {prettyDate(fromKey(getWordStartDate(w)))}
+                    </span>
                   </div>
                   <ColoredSentence segments={c.enSegs} />
                   <ColoredSentence segments={c.cnSegs} chinese />
@@ -281,8 +301,12 @@ export default function VocabModule({ onClose }) {
       <div className="vocab-home">
         <div className="vocab-hero">
           <span className="vocab-kicker">WORD STUDIO</span>
-          <strong>{words.length ? `${words.length} 个单词等你掌握` : '先导入你的第一组单词'}</strong>
-          <span>先补英文，再补中文；两边都对才算真正掌握。</span>
+          <strong>
+            {words.length
+              ? (todayWords.length ? `今天有 ${todayWords.length} 个单词到期` : '今天没有到期单词')
+              : '先导入你的第一组单词'}
+          </strong>
+          <span>按第 1、2、4、7、15 天复习；双向全对才算过关。</span>
           {words.length > 0 && (
             <div className="vocab-stat-line">
               <span><b>{examPassed}</b> 已过关</span>
@@ -303,9 +327,11 @@ export default function VocabModule({ onClose }) {
           <button className="vocab-tile exam" onClick={startExam}>
             <span className="vt-emoji">📝</span>
             <span className="vt-title">考试模式</span>
-            <span className="vt-sub">每词仅一次 · 双向全对才过关</span>
+            <span className="vt-sub">每日到期词 · 当天仅一次 · 双向全对才过关</span>
             <span className="vt-action">
-              {examRemaining > 0 ? `继续考试（剩 ${examRemaining}）` : '考试已全部完成'} <b>→</b>
+              {examRemaining > 0
+                ? `开始今日考试（剩 ${examRemaining}）`
+                : (todayWords.length ? '今日考试已完成' : '今天没有到期单词')} <b>→</b>
             </span>
           </button>
         </div>

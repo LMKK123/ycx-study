@@ -51,7 +51,7 @@ create table if not exists public.words (
   en         text not null,   -- 带 {编号:文字} 标记的英文句
   cn         text not null,   -- 带 {编号:文字} 标记的中文句
   word       text not null,   -- 目标英文词（去标记后）
-  created_at timestamptz default now()
+  created_at timestamptz default now() -- 单词模块中同时作为第一天背诵日期
 );
 
 alter table public.words enable row level security;

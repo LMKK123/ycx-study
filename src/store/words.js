@@ -1,6 +1,7 @@
 // Supabase data layer for the vocabulary module.
 import { supabase } from '../lib/supabase'
 import { parseCard, validateCard } from '../utils/wordParse'
+import { startDateTimestamp } from '../utils/wordSchedule'
 
 function genId() {
   return `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`
@@ -36,11 +37,12 @@ export function parseWordImport(text) {
 
 // Bulk import from pasted text. The import is intentionally all-or-nothing so a
 // malformed card never becomes a broken exercise.
-export async function importWords(text) {
+export async function importWords(text, startDate) {
   const { cards, errors } = parseWordImport(text)
   if (errors.length > 0) throw new Error(errors.slice(0, 3).join('\n'))
   if (cards.length === 0) throw new Error('没有识别到有效卡片，请检查固定格式')
-  const rows = cards.map((card) => ({ id: genId(), ...card }))
+  const createdAt = startDateTimestamp(startDate)
+  const rows = cards.map((card) => ({ id: genId(), ...card, created_at: createdAt }))
   const { error } = await supabase.from('words').insert(rows)
   if (error) throw error
   return rows.length
@@ -69,7 +71,7 @@ export async function deleteWord(id) {
   if (error) throw error
 }
 
-// Map of word_id -> { attempted, passed, error_count }
+// Map of word_id -> the latest scheduled exam result plus cumulative errors.
 export async function getExamStats() {
   const { data, error } = await supabase.from('word_exam').select('*')
   if (error) throw error
@@ -78,7 +80,8 @@ export async function getExamStats() {
     map[r.word_id] = {
       attempted: !!r.attempted,
       passed: !!r.passed,
-      errorCount: r.error_count || 0
+      errorCount: r.error_count || 0,
+      updatedAt: r.updated_at
     }
   }
   return map

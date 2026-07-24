@@ -22,6 +22,7 @@ export default function Admin({ today, onClose, onChanged }) {
   const [todayTasks, setTodayTasks] = useState([])
 
   const [wordText, setWordText] = useState('')
+  const [wordStartDate, setWordStartDate] = useState(toKey(today))
   const [importing, setImporting] = useState(false)
   const [promptCopied, setPromptCopied] = useState(false)
   const [editingTaskId, setEditingTaskId] = useState(null)
@@ -84,9 +85,9 @@ export default function Admin({ today, onClose, onChanged }) {
     if (!wordText.trim() || importing) return
     setImporting(true)
     try {
-      const n = await importWords(wordText)
+      const n = await importWords(wordText, wordStartDate)
       setWordText('')
-      alert(`成功导入 ${n} 个单词`)
+      alert(`成功导入 ${n} 个单词，第一天背诵日期为 ${wordStartDate}`)
     } catch (e) {
       alert('导入失败：' + (e?.message || e))
     } finally {
@@ -290,6 +291,16 @@ export default function Admin({ today, onClose, onChanged }) {
                 每张卡片固定为 EN:/CN: 两行，用 --- 分隔。同编号的英文和中文显示为同一种颜色，
                 编号后的 * 表示要挖空的词或词组。
               </div>
+              <label className="field-label">第一天背诵日期</label>
+              <input
+                type="date"
+                className="date-input"
+                value={wordStartDate}
+                onChange={(e) => setWordStartDate(e.target.value)}
+              />
+              <div className="field-help">
+                考试会自动安排在第 1、2、4、7、15 天；每个到期日只能完成一次。
+              </div>
               <pre className="word-format-example">{WORD_FORMAT_EXAMPLE}</pre>
               <textarea
                 className="word-textarea"
@@ -301,7 +312,7 @@ export default function Admin({ today, onClose, onChanged }) {
                 <div className={`import-check ${importPreview.errors.length ? 'error' : 'ok'}`}>
                   {importPreview.errors.length
                     ? importPreview.errors[0]
-                    : `已识别 ${importPreview.cards.length} 张卡片，格式正确`}
+                    : `已识别 ${importPreview.cards.length} 张卡片，将从 ${wordStartDate} 开始`}
                 </div>
               )}
               <button className="primary-btn" onClick={doImport} disabled={importing}>
