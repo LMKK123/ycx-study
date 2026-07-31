@@ -25,6 +25,7 @@ function fromRow(r) {
     isReview: !!r.is_review,
     memoryGroupId: r.memory_group_id || null,
     memoryDay: r.memory_day || 1,
+    kpId: r.kp_id || null,
     createdAt: r.created_at
   }
 }

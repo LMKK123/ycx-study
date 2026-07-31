@@ -3,10 +3,9 @@ import DateSelector from './components/DateSelector'
 import TaskItem from './components/TaskItem'
 import Admin from './components/Admin'
 import MemoryOverview from './components/MemoryOverview'
-import VocabModule from './components/VocabModule'
 import Login, { isLoggedIn, logout } from './components/Login'
 import { getTasks } from './store/tasks'
-import { getWordCount } from './store/words'
+import { getFlower } from './store/flowers'
 import { toKey, prettyDate, weekdayLabel, isSameDay, addDays } from './utils/date'
 
 export default function App() {
@@ -17,23 +16,19 @@ export default function App() {
   const [page, setPage] = useState('home')
   const [tasks, setTasks] = useState([])
   const [loading, setLoading] = useState(false)
-  const [wordCount, setWordCount] = useState(0)
-
-  const refreshWordCount = useCallback(() => {
-    getWordCount().then(setWordCount).catch(() => {})
-  }, [])
-
-  useEffect(() => {
-    if (authed) refreshWordCount()
-  }, [authed, refreshWordCount])
+  const [hasFlower, setHasFlower] = useState(false)
 
   const dateKey = toKey(selectedDate)
 
   const load = useCallback(async () => {
     setLoading(true)
     try {
-      const list = await getTasks(dateKey)
+      const [list, flower] = await Promise.all([
+        getTasks(dateKey),
+        getFlower(dateKey).catch(() => false)
+      ])
       setTasks(list)
+      setHasFlower(flower)
     } catch (err) {
       console.error(err)
       alert('加载失败，请检查网络或 Supabase 配置：' + (err?.message || err))
@@ -54,10 +49,6 @@ export default function App() {
     return <MemoryOverview onClose={() => setPage('home')} />
   }
 
-  if (page === 'vocab') {
-    return <VocabModule onClose={() => { setPage('home'); refreshWordCount() }} />
-  }
-
   const normalTasks = tasks.filter((t) => !t.isReview)
   const reviewTasks = tasks.filter((t) => t.isReview)
 
@@ -74,10 +65,11 @@ export default function App() {
         <div className="header-top">
           <h1>⭐ 学习小助手</h1>
           <div className="header-btns">
-            <button className="admin-entry badge-wrap" onClick={() => setPage('vocab')}>
-              📖
-              {wordCount > 0 && <span className="icon-badge">{wordCount}</span>}
-            </button>
+            {hasFlower && (
+              <span className="flower-mark" title="这一天获得了小红花！" aria-label="小红花">
+                🌺
+              </span>
+            )}
             <button className="admin-entry" onClick={() => setPage('overview')}>🧠</button>
             <button className="admin-entry" onClick={() => setShowAdmin(true)}>⚙️</button>
             <button

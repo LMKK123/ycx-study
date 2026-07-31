@@ -46,7 +46,11 @@ export default function TaskItem({ task, onChange }) {
         </div>
         <div className="task-text">
           <div className="task-title">
-            {task.isReview && <span className="review-tag">复习·第{task.memoryDay}天</span>}
+            {task.isReview && (
+              <span className={`review-tag${task.kpId ? ' kp' : ''}`}>
+                {task.kpId ? '📌知识点' : '复习'}·第{task.memoryDay}天
+              </span>
+            )}
             {task.title}
           </div>
           {task.note && <div className="task-note">{task.note}</div>}

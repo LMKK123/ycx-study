@@ -1,10 +1,14 @@
 import { useEffect, useMemo, useState } from 'react'
 import { getMemoryOverview, MEMORY_DAYS } from '../store/tasks'
+import KnowledgePoints from './KnowledgePoints'
 
 // Number of most-recent finished tasks kept visible before collapsing.
 const RECENT_VISIBLE = 3
 
+// Memory center: two tabs sharing the 🧠 entry.
+// "kp" tracks weak knowledge points manually; "tasks" is the memory-curve overview.
 export default function MemoryOverview({ onClose }) {
+  const [tab, setTab] = useState('kp')
   const [groups, setGroups] = useState([])
   const [loading, setLoading] = useState(true)
   const [expanded, setExpanded] = useState(false)
@@ -65,11 +69,28 @@ export default function MemoryOverview({ onClose }) {
     <div className="page">
       <header className="page-header">
         <button className="page-back" onClick={onClose}>‹ 返回</button>
-        <h1>🧠 任务记忆总览</h1>
+        <h1>🧠 记忆中心</h1>
         <span className="page-back placeholder" />
       </header>
 
-      {loading ? (
+      <div className="mem-tabs">
+        <button
+          className={`mem-tab${tab === 'kp' ? ' active' : ''}`}
+          onClick={() => setTab('kp')}
+        >
+          📌 知识点
+        </button>
+        <button
+          className={`mem-tab${tab === 'tasks' ? ' active' : ''}`}
+          onClick={() => setTab('tasks')}
+        >
+          🔁 任务记忆
+        </button>
+      </div>
+
+      {tab === 'kp' ? (
+        <KnowledgePoints />
+      ) : loading ? (
         <div className="empty-state"><div className="empty-emoji">⏳</div><p>加载中…</p></div>
       ) : groups.length === 0 ? (
         <div className="empty-state">

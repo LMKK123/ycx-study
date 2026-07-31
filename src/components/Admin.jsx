@@ -1,16 +1,15 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import { getTasks, addTask, deleteTask, updateTaskDetails } from '../store/tasks'
-import { importWords, parseWordImport } from '../store/words'
-import { WORD_AI_PROMPT, WORD_FORMAT_EXAMPLE } from '../utils/wordParse'
+import { getFlower, awardFlower, revokeFlower } from '../store/flowers'
+import { verifyPassword } from '../lib/auth'
 import { toKey, prettyDate, weekdayLabel, fromKey } from '../utils/date'
 import MediaThumb from './MediaThumb'
-
-const PASSWORD = '123'
 
 export default function Admin({ today, onClose, onChanged }) {
   const [authed, setAuthed] = useState(false)
   const [pwd, setPwd] = useState('')
   const [err, setErr] = useState('')
+  const [checking, setChecking] = useState(false)
 
   const [dateKey, setDateKey] = useState(toKey(today))
   const [title, setTitle] = useState('')
@@ -21,10 +20,8 @@ export default function Admin({ today, onClose, onChanged }) {
   const [dateTasks, setDateTasks] = useState([])
   const [todayTasks, setTodayTasks] = useState([])
 
-  const [wordText, setWordText] = useState('')
-  const [wordStartDate, setWordStartDate] = useState(toKey(today))
-  const [importing, setImporting] = useState(false)
-  const [promptCopied, setPromptCopied] = useState(false)
+  const [flowerAwarded, setFlowerAwarded] = useState(false)
+  const [flowerSaving, setFlowerSaving] = useState(false)
   const [editingTaskId, setEditingTaskId] = useState(null)
   const [reviewContent, setReviewContent] = useState('')
   const [savingReview, setSavingReview] = useState(false)
@@ -35,12 +32,14 @@ export default function Admin({ today, onClose, onChanged }) {
   const refresh = useCallback(async () => {
     if (!authed) return
     try {
-      const [list, tList] = await Promise.all([
+      const [list, tList, flower] = await Promise.all([
         getTasks(dateKey),
-        getTasks(todayKey)
+        getTasks(todayKey),
+        getFlower(dateKey)
       ])
       setDateTasks(list)
       setTodayTasks(tList)
+      setFlowerAwarded(flower)
     } catch (e) {
       alert('读取失败：' + (e?.message || e))
     }
@@ -48,9 +47,18 @@ export default function Admin({ today, onClose, onChanged }) {
 
   useEffect(() => { refresh() }, [refresh])
 
-  const login = () => {
-    if (pwd === PASSWORD) { setAuthed(true); setErr('') }
-    else setErr('密码不对哦，再试试～')
+  const login = async () => {
+    if (checking) return
+    setChecking(true)
+    try {
+      const ok = await verifyPassword(pwd)
+      if (ok) { setAuthed(true); setErr('') }
+      else setErr('密码不对哦，再试试～')
+    } catch (e) {
+      setErr('验证失败，请检查网络：' + (e?.message || e))
+    } finally {
+      setChecking(false)
+    }
   }
 
   const submit = async () => {
@@ -79,40 +87,19 @@ export default function Admin({ today, onClose, onChanged }) {
   }
 
   const todayDone = todayTasks.filter((t) => t.completed).length
-  const importPreview = useMemo(() => parseWordImport(wordText), [wordText])
 
-  const doImport = async () => {
-    if (!wordText.trim() || importing) return
-    setImporting(true)
+  const toggleFlower = async () => {
+    if (flowerSaving) return
+    setFlowerSaving(true)
     try {
-      const n = await importWords(wordText, wordStartDate)
-      setWordText('')
-      alert(`成功导入 ${n} 个单词，第一天背诵日期为 ${wordStartDate}`)
+      if (flowerAwarded) await revokeFlower(dateKey)
+      else await awardFlower(dateKey)
+      setFlowerAwarded(!flowerAwarded)
+      onChanged()
     } catch (e) {
-      alert('导入失败：' + (e?.message || e))
+      alert('操作失败：' + (e?.message || e))
     } finally {
-      setImporting(false)
-    }
-  }
-
-  const copyPrompt = async () => {
-    try {
-      if (navigator.clipboard?.writeText) {
-        await navigator.clipboard.writeText(WORD_AI_PROMPT)
-      } else {
-        const textarea = document.createElement('textarea')
-        textarea.value = WORD_AI_PROMPT
-        textarea.style.position = 'fixed'
-        textarea.style.opacity = '0'
-        document.body.appendChild(textarea)
-        textarea.select()
-        document.execCommand('copy')
-        textarea.remove()
-      }
-      setPromptCopied(true)
-      window.setTimeout(() => setPromptCopied(false), 1800)
-    } catch {
-      alert('复制失败，请手动复制格式示例')
+      setFlowerSaving(false)
     }
   }
 
@@ -155,7 +142,9 @@ export default function Admin({ today, onClose, onChanged }) {
               onKeyDown={(e) => e.key === 'Enter' && login()}
             />
             {err && <div className="admin-err">{err}</div>}
-            <button className="primary-btn" onClick={login}>进入</button>
+            <button className="primary-btn" onClick={login} disabled={checking}>
+              {checking ? '验证中…' : '进入'}
+            </button>
           </div>
         ) : (
           <div className="admin-body">
@@ -178,7 +167,11 @@ export default function Admin({ today, onClose, onChanged }) {
                       )}
                       <div className="overview-row-text">
                         <div className="overview-row-title">
-                          {t.isReview && <span className="review-tag">复习·第{t.memoryDay}天</span>}
+                          {t.isReview && (
+                            <span className={`review-tag${t.kpId ? ' kp' : ''}`}>
+                              {t.kpId ? '📌知识点' : '复习'}·第{t.memoryDay}天
+                            </span>
+                          )}
                           {t.title}
                         </div>
                         <div className={`overview-status ${t.completed ? 'ok' : ''}`}>
@@ -236,7 +229,11 @@ export default function Admin({ today, onClose, onChanged }) {
                   <div className="admin-row">
                     <div className="admin-row-text">
                       <div className="admin-row-title">
-                        {t.isReview && <span className="review-tag">复习·第{t.memoryDay}天</span>}
+                        {t.isReview && (
+                          <span className={`review-tag${t.kpId ? ' kp' : ''}`}>
+                            {t.kpId ? '📌知识点' : '复习'}·第{t.memoryDay}天
+                          </span>
+                        )}
                         {t.memoryEnabled && !t.isReview && <span className="review-tag mem">记忆</span>}
                         {t.title}
                       </div>
@@ -276,47 +273,28 @@ export default function Admin({ today, onClose, onChanged }) {
               ))}
             </div>
 
-            {/* Vocabulary import */}
-            <div className="word-import">
-              <div className="word-import-head">
+            {/* Red flower award */}
+            <div className="flower-panel">
+              <div className="flower-panel-head">
                 <div>
-                  <strong>📖 导入背词句子</strong>
-                  <span>固定格式识别</span>
+                  <strong>🌺 小红花</strong>
+                  <span>表现好就奖励一朵，任务页右上角会显示</span>
                 </div>
-                <button className="mini-btn copy-prompt-btn" onClick={copyPrompt}>
-                  {promptCopied ? '✓ 已复制' : '复制 AI 提示词'}
-                </button>
+                <span className={`flower-state ${flowerAwarded ? 'on' : ''}`}>
+                  {flowerAwarded ? '🌺 已颁发' : '未颁发'}
+                </span>
               </div>
-              <div className="word-import-tip">
-                每张卡片固定为 EN:/CN: 两行，用 --- 分隔。同编号的英文和中文显示为同一种颜色，
-                编号后的 * 表示要挖空的词或词组。
+              <div className="flower-panel-date">
+                {prettyDate(selDate)} · {weekdayLabel(selDate)}
               </div>
-              <label className="field-label">第一天背诵日期</label>
-              <input
-                type="date"
-                className="date-input"
-                value={wordStartDate}
-                onChange={(e) => setWordStartDate(e.target.value)}
-              />
-              <div className="field-help">
-                考试会自动安排在第 1、2、4、7、15 天；每个到期日只能完成一次。
-              </div>
-              <pre className="word-format-example">{WORD_FORMAT_EXAMPLE}</pre>
-              <textarea
-                className="word-textarea"
-                value={wordText}
-                placeholder={WORD_FORMAT_EXAMPLE}
-                onChange={(e) => setWordText(e.target.value)}
-              />
-              {wordText.trim() && (
-                <div className={`import-check ${importPreview.errors.length ? 'error' : 'ok'}`}>
-                  {importPreview.errors.length
-                    ? importPreview.errors[0]
-                    : `已识别 ${importPreview.cards.length} 张卡片，将从 ${wordStartDate} 开始`}
-                </div>
-              )}
-              <button className="primary-btn" onClick={doImport} disabled={importing}>
-                {importing ? '导入中…' : '📥 导入单词'}
+              <button
+                className={`primary-btn ${flowerAwarded ? 'flower-revoke' : ''}`}
+                onClick={toggleFlower}
+                disabled={flowerSaving}
+              >
+                {flowerSaving
+                  ? '保存中…'
+                  : flowerAwarded ? '取消这一天的小红花' : '🌺 颁发小红花'}
               </button>
             </div>
           </div>

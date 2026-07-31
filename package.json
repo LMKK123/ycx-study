@@ -6,7 +6,6 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build && node scripts/prepare-sites.mjs",
-    "test": "node --test src/utils/*.test.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

@@ -1,7 +1,9 @@
 import { useState } from 'react'
+import { verifyPassword } from '../lib/auth'
 
-// Built-in single account. Credentials are checked locally and never shown.
-const ACCOUNT = { username: 'ycx', password: '123' }
+// Single account. The username is not sensitive; the password is verified
+// on the backend so it never ships in the frontend bundle.
+const USERNAME = 'ycx'
 const SESSION_KEY = 'study-helper-session'
 
 export function isLoggedIn() {
@@ -16,14 +18,28 @@ export default function Login({ onSuccess }) {
   const [username, setUsername] = useState('')
   const [password, setPassword] = useState('')
   const [err, setErr] = useState('')
+  const [checking, setChecking] = useState(false)
 
-  const submit = () => {
-    if (username.trim() === ACCOUNT.username && password === ACCOUNT.password) {
-      localStorage.setItem(SESSION_KEY, '1')
-      setErr('')
-      onSuccess()
-    } else {
+  const submit = async () => {
+    if (checking) return
+    if (username.trim() !== USERNAME) {
       setErr('账号或密码不对哦，再试试～')
+      return
+    }
+    setChecking(true)
+    try {
+      const ok = await verifyPassword(password)
+      if (ok) {
+        localStorage.setItem(SESSION_KEY, '1')
+        setErr('')
+        onSuccess()
+      } else {
+        setErr('账号或密码不对哦，再试试～')
+      }
+    } catch (e) {
+      setErr('登录失败，请检查网络：' + (e?.message || e))
+    } finally {
+      setChecking(false)
     }
   }
 
@@ -62,7 +78,9 @@ export default function Login({ onSuccess }) {
 
         {err && <div className="login-err">{err}</div>}
 
-        <button className="login-btn" onClick={submit}>登 录</button>
+        <button className="login-btn" onClick={submit} disabled={checking}>
+          {checking ? '登录中…' : '登 录'}
+        </button>
         <p className="login-foot">🌈 每天进步一点点</p>
       </div>
     </div>

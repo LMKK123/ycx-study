@@ -16,11 +16,16 @@ create table if not exists public.tasks (
   is_review       boolean default false,    -- 是否为复习任务
   memory_group_id text,                      -- 同一记忆曲线组共享的 id
   memory_day      int default 1,            -- 记忆曲线的第几天(1/2/4/7/15)
+  kp_id           text,                      -- 关联的知识点 id（知识点复习任务）
   created_at      timestamptz default now()
 );
 
+-- 【已有表升级】如果 tasks 表已存在，单独运行一次：
+alter table public.tasks add column if not exists kp_id text;
+
 create index if not exists tasks_date_idx on public.tasks (date);
 create index if not exists tasks_group_idx on public.tasks (memory_group_id);
+create index if not exists tasks_kp_idx on public.tasks (kp_id);
 
 -- 2) 开启 RLS 并允许匿名(publishable key)读写（单用户个人应用）
 alter table public.tasks enable row level security;
@@ -42,35 +47,84 @@ create policy "anon_media_all" on storage.objects
   using (bucket_id = 'media') with check (bucket_id = 'media');
 
 -- ============================================================
--- 背词模块
+-- 小红花模块
 -- ============================================================
 
--- 5) 单词表（生词本 = 所有已添加单词）
-create table if not exists public.words (
-  id         text primary key,
-  en         text not null,   -- 带 {编号:文字} 标记的英文句
-  cn         text not null,   -- 带 {编号:文字} 标记的中文句
-  word       text not null,   -- 目标英文词（去标记后）
-  created_at timestamptz default now() -- 单词模块中同时作为第一天背诵日期
+-- 5) 小红花表（每天最多一朵，存在记录即表示当天获得小红花）
+create table if not exists public.flowers (
+  date       text primary key,          -- YYYY-MM-DD
+  created_at timestamptz default now()
 );
 
-alter table public.words enable row level security;
-drop policy if exists "anon_all_words" on public.words;
-create policy "anon_all_words" on public.words
+alter table public.flowers enable row level security;
+drop policy if exists "anon_all_flowers" on public.flowers;
+create policy "anon_all_flowers" on public.flowers
   for all to anon
   using (true) with check (true);
 
--- 6) 考试统计（每个单词一条：是否考过、通过、错误次数）
-create table if not exists public.word_exam (
-  word_id     text primary key,
-  attempted   boolean default false,
-  passed      boolean default false,
-  error_count int default 0,
-  updated_at  timestamptz default now()
+-- 【可选】如果之前建过背单词模块的表，可单独运行一次下面两句清理：
+-- drop table if exists public.word_exam;
+-- drop table if exists public.words;
+
+-- ============================================================
+-- 知识点打卡模块
+-- ============================================================
+
+-- 6.5) 知识点表（复习进度由 tasks 表中 kp_id 关联的复习任务统计得出）
+create table if not exists public.knowledge_points (
+  id           text primary key,
+  title        text not null,
+  created_at   timestamptz default now()
 );
 
-alter table public.word_exam enable row level security;
-drop policy if exists "anon_all_word_exam" on public.word_exam;
-create policy "anon_all_word_exam" on public.word_exam
+alter table public.knowledge_points enable row level security;
+drop policy if exists "anon_all_knowledge_points" on public.knowledge_points;
+create policy "anon_all_knowledge_points" on public.knowledge_points
   for all to anon
   using (true) with check (true);
+
+-- ============================================================
+-- 登录密码（后端校验）
+-- 密码以哈希存在 app_secret 表，匿名(publishable)密钥无法读写该表；
+-- 前端只能调用 verify_password() 函数做校验，密码不会出现在前端代码里。
+-- ============================================================
+
+create extension if not exists pgcrypto with schema extensions;
+
+-- 6) 密码表（只允许一行，存储 bcrypt 哈希）
+create table if not exists public.app_secret (
+  id            int primary key default 1,
+  password_hash text not null,
+  constraint app_secret_single_row check (id = 1)
+);
+
+-- 开启 RLS 且不为 anon 添加任何策略 => 匿名密钥无法 select/insert/update 该表
+alter table public.app_secret enable row level security;
+
+-- 初始密码为 '123'（请尽快修改，见下方修改密码语句）
+insert into public.app_secret (id, password_hash)
+values (1, crypt('123', gen_salt('bf')))
+on conflict (id) do nothing;
+
+-- 7) 校验函数：SECURITY DEFINER 才能读取 app_secret
+-- 注意：Supabase 把 pgcrypto 装在 extensions schema，search_path 必须包含它，
+-- 否则函数里找不到 crypt()。
+create or replace function public.verify_password(candidate text)
+returns boolean
+language sql
+security definer
+set search_path = public, extensions
+as $$
+  select exists (
+    select 1 from public.app_secret
+    where id = 1 and password_hash = crypt(candidate, password_hash)
+  );
+$$;
+
+-- 只开放函数执行权限，不开放表本身
+revoke all on function public.verify_password(text) from public;
+grant execute on function public.verify_password(text) to anon;
+
+-- 【修改密码】把下面的 '你的新密码' 换成想要的密码，单独运行一次：
+-- update public.app_secret set password_hash = crypt('你的新密码', gen_salt('bf')) where id = 1;
+
