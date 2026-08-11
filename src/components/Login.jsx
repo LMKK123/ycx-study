@@ -1,18 +1,5 @@
 import { useState } from 'react'
-import { verifyPassword } from '../lib/auth'
-
-// Single account. The username is not sensitive; the password is verified
-// on the backend so it never ships in the frontend bundle.
-const USERNAME = 'ycx'
-const SESSION_KEY = 'study-helper-session'
-
-export function isLoggedIn() {
-  return localStorage.getItem(SESSION_KEY) === '1'
-}
-
-export function logout() {
-  localStorage.removeItem(SESSION_KEY)
-}
+import { normalizeUsername, saveSession, verifyLogin } from '../lib/auth'
 
 export default function Login({ onSuccess }) {
   const [username, setUsername] = useState('')
@@ -22,17 +9,18 @@ export default function Login({ onSuccess }) {
 
   const submit = async () => {
     if (checking) return
-    if (username.trim() !== USERNAME) {
+    const account = normalizeUsername(username)
+    if (!account || !password) {
       setErr('账号或密码不对哦，再试试～')
       return
     }
     setChecking(true)
     try {
-      const ok = await verifyPassword(password)
+      const ok = await verifyLogin(account, password)
       if (ok) {
-        localStorage.setItem(SESSION_KEY, '1')
+        saveSession(account)
         setErr('')
-        onSuccess()
+        onSuccess(account)
       } else {
         setErr('账号或密码不对哦，再试试～')
       }
@@ -59,7 +47,8 @@ export default function Login({ onSuccess }) {
           <input
             value={username}
             placeholder="请输入账号"
-            autoComplete="off"
+            autoComplete="username"
+            autoCapitalize="none"
             onChange={(e) => setUsername(e.target.value)}
             onKeyDown={(e) => e.key === 'Enter' && submit()}
           />

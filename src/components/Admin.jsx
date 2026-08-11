@@ -1,21 +1,26 @@
-import { useCallback, useEffect, useState } from 'react'
-import { getTasks, addTask, deleteTask, updateTaskDetails } from '../store/tasks'
+import { useCallback, useEffect, useRef, useState } from 'react'
+import { getTasks, addTask, deleteTask, updateTaskDetails, uploadMediaFiles } from '../store/tasks'
 import { getFlower, awardFlower, revokeFlower } from '../store/flowers'
-import { verifyPassword } from '../lib/auth'
+import { verifyLogin } from '../lib/auth'
 import { toKey, prettyDate, weekdayLabel, fromKey } from '../utils/date'
 import MediaThumb from './MediaThumb'
+import WordAdmin from './WordAdmin'
 
-export default function Admin({ today, onClose, onChanged }) {
+export default function Admin({ today, username, onClose, onChanged }) {
   const [authed, setAuthed] = useState(false)
   const [pwd, setPwd] = useState('')
   const [err, setErr] = useState('')
   const [checking, setChecking] = useState(false)
+  const [adminTab, setAdminTab] = useState('tasks')
 
   const [dateKey, setDateKey] = useState(toKey(today))
   const [title, setTitle] = useState('')
   const [note, setNote] = useState('')
   const [memoryEnabled, setMemoryEnabled] = useState(false)
+  const [taskMedia, setTaskMedia] = useState([])
+  const [uploading, setUploading] = useState(false)
   const [saving, setSaving] = useState(false)
+  const fileRef = useRef(null)
 
   const [dateTasks, setDateTasks] = useState([])
   const [todayTasks, setTodayTasks] = useState([])
@@ -51,7 +56,7 @@ export default function Admin({ today, onClose, onChanged }) {
     if (checking) return
     setChecking(true)
     try {
-      const ok = await verifyPassword(pwd)
+      const ok = await verifyLogin(username, pwd)
       if (ok) { setAuthed(true); setErr('') }
       else setErr('密码不对哦，再试试～')
     } catch (e) {
@@ -61,12 +66,31 @@ export default function Admin({ today, onClose, onChanged }) {
     }
   }
 
+  const pickFiles = () => {
+    if (!uploading) fileRef.current?.click()
+  }
+
+  const handleFiles = async (e) => {
+    const files = Array.from(e.target.files || [])
+    if (!files.length) return
+    setUploading(true)
+    try {
+      const uploaded = await uploadMediaFiles(`new-${Date.now()}`, files)
+      setTaskMedia((list) => [...list, ...uploaded])
+    } catch (err) {
+      alert('上传失败：' + (err?.message || err))
+    } finally {
+      setUploading(false)
+      e.target.value = ''
+    }
+  }
+
   const submit = async () => {
-    if (!title.trim() || saving) return
+    if (!title.trim() || saving || uploading) return
     setSaving(true)
     try {
-      await addTask(dateKey, { title, note, memoryEnabled })
-      setTitle(''); setNote(''); setMemoryEnabled(false)
+      await addTask(dateKey, { title, note, memoryEnabled, media: taskMedia })
+      setTitle(''); setNote(''); setMemoryEnabled(false); setTaskMedia([])
       await refresh()
       onChanged()
     } catch (e) {
@@ -147,6 +171,14 @@ export default function Admin({ today, onClose, onChanged }) {
             </button>
           </div>
         ) : (
+          <>
+            <div className="admin-main-tabs">
+              <button className={adminTab === 'tasks' ? 'active' : ''} onClick={() => setAdminTab('tasks')}>📅 任务管理</button>
+              <button className={adminTab === 'words' ? 'active' : ''} onClick={() => setAdminTab('words')}>🌱 单词管理</button>
+            </div>
+            {adminTab === 'words' ? (
+              <div className="admin-body"><WordAdmin today={today} /></div>
+            ) : (
           <div className="admin-body">
             {/* Today overview */}
             <div className="today-overview">
@@ -160,8 +192,8 @@ export default function Admin({ today, onClose, onChanged }) {
                 <div className="today-overview-list">
                   {todayTasks.map((t) => (
                     <div className={`overview-row ${t.completed ? 'done' : ''}`} key={t.id}>
-                      {t.completed && t.mediaUrl ? (
-                        <MediaThumb url={t.mediaUrl} mediaType={t.mediaType} size={44} />
+                      {t.completed && t.media?.length > 0 ? (
+                        <MediaThumb media={t.media} size={44} max={2} />
                       ) : (
                         <div className="overview-nopic">未传</div>
                       )}
@@ -205,6 +237,19 @@ export default function Admin({ today, onClose, onChanged }) {
             />
             <div className="field-help">开启记忆曲线后，也可以在每个复习日单独修改具体内容。</div>
 
+            <label className="field-label">任务图片（可选）</label>
+            <div className="admin-media">
+              <MediaThumb
+                media={taskMedia}
+                size={56}
+                editable
+                onAdd={pickFiles}
+                onDelete={(i) => setTaskMedia((list) => list.filter((_, idx) => idx !== i))}
+              />
+              {uploading && <span className="gallery-busy">上传中…</span>}
+            </div>
+            <div className="field-help">带图发布后，任务卡片会直接显示这些图片，打卡时还能继续添加。</div>
+
             <label className={`memory-toggle ${memoryEnabled ? 'on' : ''}`}>
               <input
                 type="checkbox"
@@ -238,6 +283,11 @@ export default function Admin({ today, onClose, onChanged }) {
                         {t.title}
                       </div>
                       {t.note && <div className="admin-row-note">{t.note}</div>}
+                      {t.media?.length > 0 && (
+                        <div className="admin-row-media">
+                          <MediaThumb media={t.media} size={40} max={4} />
+                        </div>
+                      )}
                     </div>
                     <div className="admin-row-actions">
                       {t.isReview && (
@@ -298,7 +348,18 @@ export default function Admin({ today, onClose, onChanged }) {
               </button>
             </div>
           </div>
+            )}
+          </>
         )}
+
+        <input
+          ref={fileRef}
+          type="file"
+          accept="image/*,video/*"
+          multiple
+          style={{ display: 'none' }}
+          onChange={handleFiles}
+        />
       </div>
     </div>
   )

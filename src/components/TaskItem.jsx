@@ -1,25 +1,52 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { uploadMedia, updateTask } from '../store/tasks'
+import { uploadMediaFiles, updateTask } from '../store/tasks'
+import MediaThumb from './MediaThumb'
 
 export default function TaskItem({ task, onChange }) {
-  const [showViewer, setShowViewer] = useState(false)
   const [busy, setBusy] = useState(false)
+  const [completed, setCompleted] = useState(task.completed)
+  const [pendingDelete, setPendingDelete] = useState(-1)
   const fileRef = useRef(null)
 
-  const handlePick = () => {
+  useEffect(() => { setCompleted(task.completed) }, [task.completed])
+
+  const openPicker = () => {
     if (!busy) fileRef.current?.click()
   }
 
-  const handleFile = async (e) => {
-    const file = e.target.files?.[0]
-    if (!file) return
+  const toggleComplete = async () => {
+    if (busy) return
+    const previous = completed
+    const next = !completed
+    setCompleted(next)
     setBusy(true)
     try {
-      const { url, type } = await uploadMedia(task.id, file)
-      await updateTask(task.id, { completed: true, mediaUrl: url, mediaType: type })
+      await updateTask(task.id, { completed: next })
       await onChange()
     } catch (err) {
+      setCompleted(previous)
+      alert('操作失败：' + (err?.message || err))
+    } finally {
+      setBusy(false)
+    }
+  }
+
+  // Handles both the first upload and "add more": newly picked files are
+  // appended to whatever media the task already has.
+  const handleFiles = async (e) => {
+    const files = Array.from(e.target.files || [])
+    if (!files.length) return
+    const previousCompleted = completed
+    setCompleted(true)
+    setBusy(true)
+    try {
+      const uploaded = await uploadMediaFiles(task.id, files)
+      const media = [...(task.media || []), ...uploaded]
+      await updateTask(task.id, { completed: true, media })
+      await onChange()
+    } catch (err) {
+      setCompleted(previousCompleted)
       alert('上传失败：' + (err?.message || err))
     } finally {
       setBusy(false)
@@ -27,11 +54,16 @@ export default function TaskItem({ task, onChange }) {
     }
   }
 
-  const handleUndo = async (e) => {
-    e.stopPropagation()
+  const confirmDelete = async () => {
+    const idx = pendingDelete
+    setPendingDelete(-1)
+    if (idx < 0) return
     setBusy(true)
     try {
-      await updateTask(task.id, { completed: false, mediaUrl: null, mediaType: null })
+      const media = (task.media || []).filter((_, i) => i !== idx)
+      // Completion and photo proof are independent: removing the last image
+      // must not undo a task that was checked manually.
+      await updateTask(task.id, { media: media.length ? media : null })
       await onChange()
     } finally {
       setBusy(false)
@@ -39,11 +71,17 @@ export default function TaskItem({ task, onChange }) {
   }
 
   return (
-    <div className={`task-card ${task.completed ? 'done' : ''}`}>
-      <div className="task-main" onClick={task.completed ? () => setShowViewer(true) : handlePick}>
-        <div className={`check ${task.completed ? 'checked' : ''}`}>
-          {task.completed ? '✓' : ''}
-        </div>
+    <div className={`task-card ${completed ? 'done' : ''}`}>
+      <div className="task-main">
+        <button
+          type="button"
+          className={`check ${completed ? 'checked' : ''}`}
+          onClick={toggleComplete}
+          disabled={busy}
+          aria-label={completed ? `取消完成 ${task.title}` : `完成 ${task.title}`}
+        >
+          {completed ? '✓' : ''}
+        </button>
         <div className="task-text">
           <div className="task-title">
             {task.isReview && (
@@ -54,24 +92,27 @@ export default function TaskItem({ task, onChange }) {
             {task.title}
           </div>
           {task.note && <div className="task-note">{task.note}</div>}
-          {!task.completed && (
-            <div className="task-hint">{busy ? '上传中…' : '点击上传图片 / 视频打卡 📸'}</div>
-          )}
+          {!completed && <div className="task-hint">点击左侧圆圈完成，右侧加号上传附件</div>}
         </div>
-        {task.completed && task.mediaUrl && (
-          <div className="task-thumb">
-            {task.mediaType === 'video' ? (
-              <video src={task.mediaUrl} muted />
-            ) : (
-              <img src={task.mediaUrl} alt="打卡" />
-            )}
-          </div>
-        )}
+        <button
+          type="button"
+          className="task-upload-add"
+          onClick={openPicker}
+          disabled={busy}
+          aria-label={`为 ${task.title} 上传图片或视频`}
+          title="上传图片或视频"
+        >＋</button>
       </div>
 
-      {task.completed && (
-        <div className="task-actions">
-          <button className="mini-btn" onClick={handleUndo}>重新上传</button>
+      {(task.media || []).length > 0 && (
+        <div className="task-gallery">
+          <MediaThumb
+            media={task.media || []}
+            size={64}
+            editable
+            showAdd={false}
+            onDelete={(i) => setPendingDelete(i)}
+          />
         </div>
       )}
 
@@ -79,19 +120,20 @@ export default function TaskItem({ task, onChange }) {
         ref={fileRef}
         type="file"
         accept="image/*,video/*"
+        multiple
         style={{ display: 'none' }}
-        onChange={handleFile}
+        onChange={handleFiles}
       />
 
-      {showViewer && task.mediaUrl && createPortal(
-        <div className="viewer" onClick={() => setShowViewer(false)}>
-          <div className="viewer-body" onClick={(e) => e.stopPropagation()}>
-            {task.mediaType === 'video' ? (
-              <video src={task.mediaUrl} controls autoPlay />
-            ) : (
-              <img src={task.mediaUrl} alt="打卡" />
-            )}
-            <button className="viewer-close" onClick={() => setShowViewer(false)}>关闭</button>
+      {pendingDelete >= 0 && createPortal(
+        <div className="confirm-mask" onClick={() => setPendingDelete(-1)}>
+          <div className="confirm-box" onClick={(e) => e.stopPropagation()}>
+            <div className="confirm-title">删除这张打卡？</div>
+            <div className="confirm-text">删除后无法恢复哦～</div>
+            <div className="confirm-actions">
+              <button className="mini-btn" onClick={() => setPendingDelete(-1)}>取消</button>
+              <button className="mini-btn danger" onClick={confirmDelete}>删除</button>
+            </div>
           </div>
         </div>,
         document.body
