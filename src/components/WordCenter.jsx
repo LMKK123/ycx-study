@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   answerWordQuestion,
   completeWordSession,
@@ -6,6 +6,9 @@ import {
   getWordDashboard
 } from '../store/words'
 import WordSpeaker from './WordSpeaker'
+
+const CORRECT_FEEDBACK_MS = 500
+const WRONG_FEEDBACK_MS = 2000
 
 function WordIdentity({ word, showMeaning = true }) {
   return (
@@ -37,6 +40,17 @@ export default function WordCenter({ dateKey, initialMode = null, onClose }) {
   const [error, setError] = useState('')
   const [retryIndex, setRetryIndex] = useState(0)
   const [startedInitial, setStartedInitial] = useState(false)
+  const advanceTimerRef = useRef(null)
+  const pendingAnswerSavesRef = useRef(new Set())
+
+  const clearAdvanceTimer = useCallback(() => {
+    if (advanceTimerRef.current != null) {
+      window.clearTimeout(advanceTimerRef.current)
+      advanceTimerRef.current = null
+    }
+  }, [])
+
+  useEffect(() => clearAdvanceTimer, [clearAdvanceTimer])
 
   const refreshDashboard = useCallback(async () => {
     const data = await getWordDashboard(dateKey)
@@ -94,23 +108,30 @@ export default function WordCenter({ dateKey, initialMode = null, onClose }) {
 
   const choose = async (optionIndex) => {
     if (!question || busy || selected != null) return
+    const isCorrect = optionIndex === question.correctIndex
+    const answeredAt = new Date().toISOString()
+
     setSelected(optionIndex)
-    setBusy(true)
-    try {
-      const answer = await answerWordQuestion(question, session.mode, optionIndex, dateKey)
-      setResult(answer.correct)
-      setSession((current) => ({
-        ...current,
-        questions: current.questions.map((item, itemIndex) => itemIndex === index
-          ? { ...item, selectedIndex: optionIndex, isCorrect: answer.correct, answeredAt: new Date().toISOString() }
-          : item)
-      }))
-    } catch (err) {
-      setSelected(null)
-      setError(err?.message || String(err))
-    } finally {
-      setBusy(false)
-    }
+    setResult(isCorrect)
+    setSession((current) => ({
+      ...current,
+      questions: current.questions.map((item, itemIndex) => itemIndex === index
+        ? { ...item, selectedIndex: optionIndex, isCorrect, answeredAt }
+        : item)
+    }))
+
+    const savePromise = answerWordQuestion(question, session.mode, optionIndex, dateKey)
+      .catch((err) => {
+        setError(`答题结果保存失败：${err?.message || String(err)}`)
+      })
+      .finally(() => pendingAnswerSavesRef.current.delete(savePromise))
+    pendingAnswerSavesRef.current.add(savePromise)
+
+    clearAdvanceTimer()
+    advanceTimerRef.current = window.setTimeout(() => {
+      advanceTimerRef.current = null
+      nextQuestion()
+    }, isCorrect ? CORRECT_FEEDBACK_MS : WRONG_FEEDBACK_MS)
   }
 
   const nextQuestion = async () => {
@@ -120,19 +141,18 @@ export default function WordCenter({ dateKey, initialMode = null, onClose }) {
       setResult(null)
       return
     }
-    setBusy(true)
+    setView('summary')
     try {
+      await Promise.all([...pendingAnswerSavesRef.current])
       await completeWordSession(session.id)
       await refreshDashboard()
-      setView('summary')
     } catch (err) {
       setError(err?.message || String(err))
-    } finally {
-      setBusy(false)
     }
   }
 
   const returnHome = async () => {
+    clearAdvanceTimer()
     setLoading(true)
     try { await refreshDashboard() } catch (err) { setError(err?.message || String(err)) }
     setSession(null)
@@ -228,8 +248,12 @@ export default function WordCenter({ dateKey, initialMode = null, onClose }) {
           )}
         </main>
         {error && <div className="word-error">{error}</div>}
-        <button className="quiz-next" disabled={selected == null || busy} onClick={nextQuestion}>
-          {index < session.questions.length - 1 ? '下一题' : '查看结果'}
+        <button className="quiz-next" disabled>
+          {selected == null
+            ? (index < session.questions.length - 1 ? '选择答案后进入下一题' : '选择答案后查看结果')
+            : result
+              ? (index < session.questions.length - 1 ? '答对啦，0.5 秒后进入下一题…' : '答对啦，0.5 秒后查看结果…')
+              : (index < session.questions.length - 1 ? '再记一下，2 秒后进入下一题…' : '再记一下，2 秒后查看结果…')}
         </button>
       </div>
     )
