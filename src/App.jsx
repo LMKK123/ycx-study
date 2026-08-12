@@ -7,6 +7,7 @@ import FlowerCelebration from './components/FlowerCelebration'
 import WordTodayCard from './components/WordTodayCard'
 import WordCenter from './components/WordCenter'
 import Login from './components/Login'
+import PartyMascot from './components/PartyMascot'
 import { getCurrentUser, logout } from './lib/auth'
 import { getTasks } from './store/tasks'
 import { getFlower } from './store/flowers'
@@ -160,20 +161,31 @@ export default function App() {
 
   return (
     <div className="app">
-      <header className="app-header">
+      <span className="sky-confetti confetti-one" aria-hidden="true" />
+      <span className="sky-confetti confetti-two" aria-hidden="true" />
+      <span className="sky-confetti confetti-three" aria-hidden="true" />
+
+      <header className="app-header party-hero">
         <div className="header-top">
-          <h1>⭐ 学习小助手</h1>
+          <div className="party-brand">
+            <span className="party-brand-mark">★</span>
+            <div>
+              <span>EGGY STUDY CLUB</span>
+              <h1>蛋仔学习派对</h1>
+            </div>
+          </div>
           <div className="header-btns">
-            <span className="current-user" title="当前账号">👤 {currentUser}</span>
+            <span className="current-user" title="当前账号"><i>👤</i><b>{currentUser}</b></span>
             {hasFlower && (
               <span className="flower-mark" title="这一天获得了小红花！" aria-label="小红花">
                 🌺
               </span>
             )}
-            <button className="admin-entry" onClick={() => setPage('overview')}>🧠</button>
-            <button className="admin-entry" onClick={() => setShowAdmin(true)}>⚙️</button>
+            <button className="admin-entry" title="记忆中心" aria-label="打开记忆中心" onClick={() => setPage('overview')}>🧠</button>
+            <button className="admin-entry" title="家长后台" aria-label="打开家长后台" onClick={() => setShowAdmin(true)}>⚙️</button>
             <button
               className="admin-entry"
+              aria-label="退出登录"
               title="退出登录"
               onClick={() => {
                 logout()
@@ -190,93 +202,117 @@ export default function App() {
             </button>
           </div>
         </div>
-        <p className="header-sub">
-          {isToday ? '每天凌晨 4:00 切换新一天' : '查看其他日期的任务'}
-        </p>
+        <div className="party-hero-main">
+          <div className="party-hero-copy">
+            <span className="party-kicker">TODAY'S ADVENTURE · 今日冒险</span>
+            <h2>{isToday ? `嗨，${currentUser}！准备闯关了吗？` : '正在回看这一天的冒险'}</h2>
+            <p>{isToday ? '把今天的任务变成星星，一关一关点亮学习岛。' : `${prettyDate(selectedDate)} 的任务和成长记录都在这里。`}</p>
+            <div className="party-hero-stats">
+              <span><b>{percent}%</b><small>关卡进度</small></span>
+              <span><b>{doneCount}</b><small>已集星星</small></span>
+              <span><b>{hasFlower ? '1' : '0'}</b><small>今日红花</small></span>
+            </div>
+          </div>
+          <div className="party-hero-visual">
+            <span className="hero-orbit orbit-one">★</span>
+            <span className="hero-orbit orbit-two">✦</span>
+            <PartyMascot />
+            <span className="hero-platform" />
+          </div>
+        </div>
       </header>
 
-      <DateSelector
-        selectedDate={selectedDate}
-        today={today}
-        onSelect={setSelectedDate}
-        onShiftWeek={shiftWeek}
-      />
-
-      <div className="day-heading">
-        <div className="day-heading-left">
-          <span className="day-heading-date">{prettyDate(selectedDate)}</span>
-          <span className="day-heading-week">{weekdayLabel(selectedDate)}</span>
-          {isToday && <span className="today-badge">今日</span>}
-        </div>
-        {total > 0 && <span className="day-heading-count">{doneCount}/{total}</span>}
-      </div>
-
-      {wordStats && (
-        <WordTodayCard
-          stats={wordStats}
-          loading={wordLoading}
-          onOpen={() => { setWordStartMode(null); setPage('words') }}
-          onStart={(mode) => { setWordStartMode(mode); setPage('words') }}
+      <section className="party-board">
+        <div className="party-board-title"><span />本周闯关地图<span /></div>
+        <DateSelector
+          selectedDate={selectedDate}
+          today={today}
+          onSelect={setSelectedDate}
+          onShiftWeek={shiftWeek}
         />
-      )}
 
-      {hasFlower && (
-        <div className="flower-banner" onClick={() => setCelebration({
-          title: '获得小红花啦！',
-          subtitle: isToday
-            ? '今天的表现得到了表扬，太棒啦，继续加油鸭～'
-            : `${prettyDate(selectedDate)} 的表现得到了表扬，太厉害啦～`
-        })}>
-          <span className="fb-flower">🌺</span>
-          <div className="fb-text">
-            <strong>这一天获得了小红花！</strong>
-            <span>表现得到了表扬，点一下再庆祝一次 🎉</span>
+        <div className="day-heading">
+          <div className="day-heading-left">
+            <span className="day-heading-date">{prettyDate(selectedDate)}</span>
+            <span className="day-heading-week">{weekdayLabel(selectedDate)}</span>
+            {isToday && <span className="today-badge">今日主线</span>}
           </div>
-          <span className="fb-spark">✨</span>
+          {total > 0 && <span className="day-heading-count">★ {doneCount}/{total}</span>}
         </div>
-      )}
 
-      {total > 0 && (
-        <div className="progress-wrap">
-          <div className="progress-bar">
-            <div className="progress-fill" style={{ width: `${percent}%` }} />
-          </div>
-          <span className="progress-text">
-            {percent === 100 ? '全部完成，太棒啦！🎉' : `已完成 ${percent}%`}
-          </span>
-        </div>
-      )}
-
-      <main className="task-list">
-        {loading ? (
-          <div className="empty-state"><div className="empty-emoji">⏳</div><p>加载中…</p></div>
-        ) : total === 0 ? (
-          <div className="empty-state">
-            <div className="empty-emoji">🐣</div>
-            <p>这一天还没有任务</p>
-            <span>去后台添加任务吧～</span>
-          </div>
-        ) : (
-          <>
-            {normalTasks.length > 0 && (
-              <>
-                <div className="section-title">📚 今日任务</div>
-                {normalTasks.map((task) => (
-                  <TaskItem key={task.id} task={task} onChange={load} />
-                ))}
-              </>
-            )}
-            {reviewTasks.length > 0 && (
-              <>
-                <div className="section-title review">🔁 复习区（记忆曲线）</div>
-                {reviewTasks.map((task) => (
-                  <TaskItem key={task.id} task={task} onChange={load} />
-                ))}
-              </>
-            )}
-          </>
+        {wordStats && (
+          <WordTodayCard
+            stats={wordStats}
+            loading={wordLoading}
+            onOpen={() => { setWordStartMode(null); setPage('words') }}
+            onStart={(mode) => { setWordStartMode(mode); setPage('words') }}
+          />
         )}
-      </main>
+
+        {hasFlower && (
+          <button type="button" className="flower-banner" onClick={() => setCelebration({
+            title: '获得小红花啦！',
+            subtitle: isToday
+              ? '今天的表现得到了表扬，太棒啦，继续加油鸭～'
+              : `${prettyDate(selectedDate)} 的表现得到了表扬，太厉害啦～`
+          })}>
+            <span className="fb-flower">🌺</span>
+            <div className="fb-text">
+              <strong>发现隐藏奖励：小红花！</strong>
+              <span>表现得到了表扬，点一下再庆祝一次 🎉</span>
+            </div>
+            <span className="fb-spark">✨</span>
+          </button>
+        )}
+
+        {total > 0 && (
+          <div className="progress-wrap">
+            <div className="progress-label">
+              <span>今日星星能量</span>
+              <strong>{percent === 100 ? '满格！' : `${percent}%`}</strong>
+            </div>
+            <div className="progress-bar">
+              <div className="progress-fill" style={{ width: `${percent}%` }}><i>★</i></div>
+            </div>
+            <span className="progress-text">
+              {percent === 100 ? '全部完成，终点宝箱已开启！🎉' : '再完成一点，星星能量就会继续长大～'}
+            </span>
+          </div>
+        )}
+
+        <main className="task-list">
+          {loading ? (
+            <div className="empty-state"><div className="empty-emoji">⏳</div><p>关卡加载中…</p></div>
+          ) : total === 0 ? (
+            <div className="empty-state">
+              <div className="empty-emoji">🐣</div>
+              <p>这一天是自由探索日</p>
+              <span>还没有任务，可以去后台布置新关卡～</span>
+            </div>
+          ) : (
+            <>
+              {normalTasks.length > 0 && (
+                <>
+                  <div className="section-title"><span>01</span><div><small>MAIN QUEST</small>今日主线任务</div><i>📚</i></div>
+                  {normalTasks.map((task) => (
+                    <TaskItem key={task.id} task={task} onChange={load} />
+                  ))}
+                </>
+              )}
+              {reviewTasks.length > 0 && (
+                <>
+                  <div className="section-title review"><span>02</span><div><small>MEMORY QUEST</small>记忆复习区</div><i>🔁</i></div>
+                  {reviewTasks.map((task) => (
+                    <TaskItem key={task.id} task={task} onChange={load} />
+                  ))}
+                </>
+              )}
+            </>
+          )}
+        </main>
+      </section>
+
+      <footer className="party-footer"><span>★</span> 每天闯一关，成长看得见 <span>★</span></footer>
 
       {showAdmin && (
         <Admin

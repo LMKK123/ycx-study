@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { normalizeUsername, saveSession, verifyLogin } from '../lib/auth'
+import PartyMascot from './PartyMascot'
 
 export default function Login({ onSuccess }) {
   const [username, setUsername] = useState('')
@@ -36,11 +37,33 @@ export default function Login({ onSuccess }) {
       <span className="blob blob-1" />
       <span className="blob blob-2" />
       <span className="blob blob-3" />
+      <span className="login-confetti lc-one" />
+      <span className="login-confetti lc-two" />
+      <span className="login-confetti lc-three" />
 
-      <div className="login-card">
-        <div className="login-logo">⭐</div>
-        <h1 className="login-title">学习小助手</h1>
-        <p className="login-sub">登录后开始今天的打卡吧～</p>
+      <main className="login-shell">
+        <section className="login-showcase">
+          <div className="login-brand"><span>★</span> EGGY STUDY CLUB</div>
+          <div className="login-copy">
+            <span className="login-eyebrow">学习岛今日开放</span>
+            <h1>蛋仔<br />学习派对</h1>
+            <p>每天闯一关，成长看得见。</p>
+          </div>
+          <PartyMascot className="login-mascot" />
+          <div className="login-cloud cloud-a" />
+          <div className="login-cloud cloud-b" />
+          <div className="login-perks">
+            <span>⭐ 每日任务</span>
+            <span>🧠 记忆复习</span>
+            <span>🌱 单词闯关</span>
+          </div>
+        </section>
+
+        <section className="login-card">
+          <div className="login-logo">👋</div>
+          <span className="login-card-kicker">WELCOME BACK</span>
+          <h2 className="login-title">欢迎回来，小蛋仔！</h2>
+          <p className="login-sub">登录后领取今天的闯关任务</p>
 
         <div className={`login-field ${err ? 'error' : ''}`}>
           <span className="login-icon">👤</span>
@@ -67,11 +90,12 @@ export default function Login({ onSuccess }) {
 
         {err && <div className="login-err">{err}</div>}
 
-        <button className="login-btn" onClick={submit} disabled={checking}>
-          {checking ? '登录中…' : '登 录'}
-        </button>
-        <p className="login-foot">🌈 每天进步一点点</p>
-      </div>
+          <button className="login-btn" onClick={submit} disabled={checking}>
+            {checking ? '正在进入学习岛…' : '开始今天的派对  →'}
+          </button>
+          <p className="login-foot"><span>★</span> 勇敢出发，今天也会闪闪发光</p>
+        </section>
+      </main>
     </div>
   )
 }
