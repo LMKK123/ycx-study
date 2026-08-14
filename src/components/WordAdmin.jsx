@@ -12,6 +12,7 @@ import {
   updateWordBook
 } from '../store/words'
 import { parsePastedWords, parseWordFile, validateWordRows } from '../lib/wordImport'
+import { prepareWordAudio } from '../lib/ttsAudio'
 import { getStudyDate, toKey } from '../utils/date'
 import WordSpeaker from './WordSpeaker'
 
@@ -92,6 +93,7 @@ export default function WordAdmin({ today = getStudyDate() }) {
   const [loading, setLoading] = useState(true)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
+  const [audioProgress, setAudioProgress] = useState(null)
   const fileRef = useRef(null)
 
   const selectedBook = books.find((book) => book.id === selectedBookId)
@@ -165,14 +167,22 @@ export default function WordAdmin({ today = getStudyDate() }) {
     const valid = preview.filter((row) => row.valid)
     if (!selectedBookId || !valid.length || busy) return
     setBusy(true)
+    setAudioProgress(null)
     try {
       const result = await importWords(selectedBookId, valid, sourceName)
-      alert(`导入完成：成功 ${result.imported} 个，跳过 ${result.skipped} 个。`)
+      const audio = await prepareWordAudio(valid.map((row) => row.spelling), setAudioProgress)
+      const audioStatus = audio.failed
+        ? `发音文件：新生成 ${audio.created} 个，已存在 ${audio.cached} 个，失败 ${audio.failed} 个。`
+        : `发音文件：新生成 ${audio.created} 个，已存在 ${audio.cached} 个。`
+      alert(`导入完成：成功 ${result.imported} 个，跳过 ${result.skipped} 个。\n${audioStatus}`)
       setPreview([])
       setPaste('')
       await refresh(selectedBookId)
       setTab('books')
-    } catch (err) { setError(err?.message || String(err)) } finally { setBusy(false) }
+    } catch (err) { setError(err?.message || String(err)) } finally {
+      setAudioProgress(null)
+      setBusy(false)
+    }
   }
 
   const filteredWords = useMemo(() => {
@@ -284,8 +294,13 @@ export default function WordAdmin({ today = getStudyDate() }) {
                 <div className="import-preview">
                   <div className="import-preview-head">
                     <div><strong>导入预览</strong><span>可导入 {validCount} 个 · 需处理 {preview.length - validCount} 个</span></div>
-                    <button className="primary-btn" disabled={!validCount || busy} onClick={confirmImport}>{busy ? '导入中…' : `确认导入 ${validCount} 个`}</button>
+                    <button className="primary-btn" disabled={!validCount || busy} onClick={confirmImport}>
+                      {busy
+                        ? (audioProgress ? `生成发音 ${audioProgress.completed}/${audioProgress.total}` : '导入中…')
+                        : `确认导入 ${validCount} 个`}
+                    </button>
                   </div>
+                  {audioProgress && <div className="field-help">正在生成并保存 MP3，请保持页面打开。</div>}
                   <div className="import-table-wrap">
                     <table>
                       <thead><tr><th>行</th><th>英文</th><th>中文</th><th>词性 / 音标</th><th>状态</th></tr></thead>

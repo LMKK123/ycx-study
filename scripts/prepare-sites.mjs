@@ -2,6 +2,7 @@ import { mkdir, writeFile } from 'node:fs/promises'
 
 const worker = `const YOUDAO_TTS_URL = 'https://openapi.youdao.com/ttsapi'
 const YOUDAO_VOICE = 'youmeimei'
+const AUDIO_CACHE_SECONDS = 2592000
 
 function json(data, status = 200) {
   return Response.json(data, {
@@ -24,19 +25,27 @@ async function sha256(text) {
     .join('')
 }
 
-async function synthesize(request, env) {
-  if (request.method !== 'GET') {
-    return json({ error: '仅支持 GET 请求' }, 405)
-  }
+function serviceError(message, status = 500) {
+  const error = new Error(message)
+  error.status = status
+  return error
+}
 
-  if (!env.YOUDAO_APP_KEY || !env.YOUDAO_APP_SECRET) {
-    return json({ error: '有道语音服务尚未配置' }, 503)
-  }
-
-  const url = new URL(request.url)
-  const text = (url.searchParams.get('q') || '').trim()
+function readText(value) {
+  const text = String(value || '').trim()
   if (!text || text.length > 100) {
-    return json({ error: '发音文本长度必须为 1–100 个字符' }, 400)
+    throw serviceError('发音文本长度必须为 1–100 个字符', 400)
+  }
+  return text
+}
+
+async function audioKey(text) {
+  return \`youdao/\${YOUDAO_VOICE}/v1/\${await sha256(text.toLowerCase())}.mp3\`
+}
+
+async function synthesize(text, env) {
+  if (!env.YOUDAO_APP_KEY || !env.YOUDAO_APP_SECRET) {
+    throw serviceError('有道语音服务尚未配置', 503)
   }
 
   const salt = crypto.randomUUID()
@@ -66,7 +75,7 @@ async function synthesize(request, env) {
       signal: AbortSignal.timeout(7000)
     })
   } catch {
-    return json({ error: '有道语音服务连接超时' }, 504)
+    throw serviceError('有道语音服务连接超时', 504)
   }
 
   const contentType = upstream.headers.get('Content-Type') || ''
@@ -78,23 +87,87 @@ async function synthesize(request, env) {
     } catch {
       // Keep the generic message when Youdao does not return JSON.
     }
-    return json({ error: detail }, 502)
+    throw serviceError(detail, 502)
   }
 
-  return new Response(upstream.body, {
-    status: 200,
-    headers: {
-      'Content-Type': contentType,
-      'Cache-Control': 'private, max-age=86400',
-      'X-Content-Type-Options': 'nosniff'
-    }
+  return {
+    bytes: await upstream.arrayBuffer(),
+    contentType
+  }
+}
+
+function audioResponse(body, contentType = 'audio/mpeg', cacheStatus = 'miss', etag = null) {
+  const headers = new Headers({
+    'Content-Type': contentType,
+    'Cache-Control': \`private, max-age=\${AUDIO_CACHE_SECONDS}, immutable\`,
+    'X-Content-Type-Options': 'nosniff',
+    'X-TTS-Cache': cacheStatus
   })
+  if (etag) headers.set('ETag', etag)
+  return new Response(body, {
+    status: 200,
+    headers
+  })
+}
+
+async function getAudio(request, env) {
+  if (request.method !== 'GET') throw serviceError('仅支持 GET 请求', 405)
+  const text = readText(new URL(request.url).searchParams.get('q'))
+  const key = await audioKey(text)
+
+  if (env.TTS_AUDIO) {
+    const stored = await env.TTS_AUDIO.get(key)
+    if (stored) {
+      return audioResponse(
+        stored.body,
+        stored.httpMetadata?.contentType || 'audio/mpeg',
+        'hit',
+        stored.httpEtag
+      )
+    }
+  }
+
+  const generated = await synthesize(text, env)
+  if (env.TTS_AUDIO) {
+    await env.TTS_AUDIO.put(key, generated.bytes, {
+      httpMetadata: { contentType: generated.contentType },
+      customMetadata: { voice: YOUDAO_VOICE }
+    })
+  }
+  return audioResponse(generated.bytes, generated.contentType)
+}
+
+async function prepareAudio(request, env) {
+  if (request.method !== 'POST') throw serviceError('仅支持 POST 请求', 405)
+  if (!env.TTS_AUDIO) throw serviceError('发音文件存储尚未配置', 503)
+
+  let payload
+  try {
+    payload = await request.json()
+  } catch {
+    throw serviceError('请求内容格式不正确', 400)
+  }
+  const text = readText(payload?.q)
+  const key = await audioKey(text)
+  if (await env.TTS_AUDIO.head(key)) return json({ status: 'cached' })
+
+  const generated = await synthesize(text, env)
+  await env.TTS_AUDIO.put(key, generated.bytes, {
+    httpMetadata: { contentType: generated.contentType },
+    customMetadata: { voice: YOUDAO_VOICE }
+  })
+  return json({ status: 'created' })
 }
 
 export default {
   async fetch(request, env) {
     const url = new URL(request.url)
-    if (url.pathname === '/api/tts') return synthesize(request, env)
+    try {
+      if (url.pathname === '/api/tts') return await getAudio(request, env)
+      if (url.pathname === '/api/tts/prepare') return await prepareAudio(request, env)
+    } catch (error) {
+      return json({ error: error?.message || '发音服务暂时不可用' }, error?.status || 500)
+    }
 
     const response = await env.ASSETS.fetch(request)
     if (response.status !== 404) return response
