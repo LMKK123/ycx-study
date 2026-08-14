@@ -1,11 +1,24 @@
 import { useState } from 'react'
 
-function browserSpeak(text) {
+const AUDIO_START_TIMEOUT_MS = 8000
+const AUDIO_STALL_TIMEOUT_MS = 5000
+
+async function browserSpeak(text) {
+  if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) {
+    throw new Error('当前浏览器不支持语音朗读')
+  }
+
+  if (!window.speechSynthesis.getVoices().length) {
+    await new Promise((resolve) => {
+      const timeout = window.setTimeout(resolve, 600)
+      window.speechSynthesis.addEventListener('voiceschanged', () => {
+        window.clearTimeout(timeout)
+        resolve()
+      }, { once: true })
+    })
+  }
+
   return new Promise((resolve, reject) => {
-    if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) {
-      reject(new Error('当前浏览器不支持语音朗读'))
-      return
-    }
     window.speechSynthesis.cancel()
     const utterance = new SpeechSynthesisUtterance(text)
     utterance.lang = 'en-US'
@@ -21,35 +34,77 @@ function browserSpeak(text) {
 }
 
 async function playWord(word) {
+  const spelling = word?.spelling || ''
+
+  // Use the signed Youdao Zhiyun TTS endpoint hosted on the same site first.
+  try {
+    await playAudio(`/api/tts?q=${encodeURIComponent(spelling)}`)
+    return
+  } catch {
+    // A custom recording remains available when the official TTS service fails.
+  }
+
   if (word?.audioUrl) {
     try {
       await playAudio(word.audioUrl)
       return
     } catch {
-      // A stale or blocked custom audio URL should not remove the TTS fallback.
+      // A stale or blocked custom audio URL should not remove the device fallback.
     }
   }
 
-  // Youdao Dictionary provides concise dictionary pronunciation for words.
-  // type=2 is the American-English voice used by this learning module.
-  try {
-    const url = `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(word?.spelling || '')}&type=2`
-    await playAudio(url)
-    return
-  } catch {
-    // Keep the device voice as a last-resort fallback when Youdao is blocked.
-  }
-
-  await browserSpeak(word?.spelling || '')
+  await browserSpeak(spelling)
 }
 
 function playAudio(url) {
   return new Promise((resolve, reject) => {
     const audio = new Audio(url)
+    let settled = false
+    let startTimer
+    let stallTimer
+
+    const clearTimers = () => {
+      window.clearTimeout(startTimer)
+      window.clearTimeout(stallTimer)
+    }
+    const cleanup = () => {
+      clearTimers()
+      audio.onplaying = null
+      audio.onwaiting = null
+      audio.onstalled = null
+      audio.onended = null
+      audio.onerror = null
+      audio.onabort = null
+    }
+    const succeed = () => {
+      if (settled) return
+      settled = true
+      cleanup()
+      resolve()
+    }
+    const fail = (message) => {
+      if (settled) return
+      settled = true
+      cleanup()
+      audio.pause()
+      audio.removeAttribute('src')
+      audio.load()
+      reject(new Error(message))
+    }
+    const watchForStall = () => {
+      window.clearTimeout(stallTimer)
+      stallTimer = window.setTimeout(() => fail('发音加载超时'), AUDIO_STALL_TIMEOUT_MS)
+    }
+
     audio.preload = 'auto'
-    audio.onended = resolve
-    audio.onerror = () => reject(new Error('音频加载失败'))
-    audio.play().catch(reject)
+    audio.onplaying = clearTimers
+    audio.onwaiting = watchForStall
+    audio.onstalled = watchForStall
+    audio.onended = succeed
+    audio.onerror = () => fail('音频加载失败')
+    audio.onabort = () => fail('音频加载已中断')
+    startTimer = window.setTimeout(() => fail('发音加载超时'), AUDIO_START_TIMEOUT_MS)
+    audio.play().catch((error) => fail(error?.name === 'NotAllowedError' ? '浏览器已阻止音频播放' : '音频播放失败'))
   })
 }
 
@@ -75,7 +130,7 @@ export default function WordSpeaker({ word, compact = false }) {
       className={`word-speaker${compact ? ' compact' : ''}${playing ? ' playing' : ''}`}
       onClick={speak}
       aria-label={`朗读 ${word?.spelling || '单词'}`}
-      title="网易有道词典发音"
+      title="有道智云正式 TTS 发音"
       disabled={playing}
     >
       {playing ? '•••' : '🔊'}

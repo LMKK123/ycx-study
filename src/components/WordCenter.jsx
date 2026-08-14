@@ -192,7 +192,7 @@ export default function WordCenter({ dateKey, initialMode = null, onClose }) {
               </article>
             ))}
           </div>
-          <div className="youdao-credit">🔊 发音由网易有道词典提供</div>
+          <div className="youdao-credit">🔊 发音由有道智云语音合成提供</div>
         </main>
         <div className="learn-test-dock">
           <span>都看完了吗？测验只考中文意思</span>
@@ -219,7 +219,7 @@ export default function WordCenter({ dateKey, initialMode = null, onClose }) {
         <main className="quiz-card">
           <span className="quiz-prompt">请选择正确的中文意思</span>
           <WordIdentity word={question.word} showMeaning={false} />
-          <div className="youdao-credit quiz-credit">发音由网易有道词典提供</div>
+          <div className="youdao-credit quiz-credit">发音由有道智云语音合成提供</div>
           <div className="quiz-options">
             {question.options.map((option, optionIndex) => {
               let state = ''
