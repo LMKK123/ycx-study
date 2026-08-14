@@ -1,6 +1,4 @@
-import { mkdir, writeFile } from 'node:fs/promises'
-
-const worker = `const YOUDAO_TTS_URL = 'https://openapi.youdao.com/ttsapi'
+const YOUDAO_TTS_URL = 'https://openapi.youdao.com/ttsapi'
 const YOUDAO_VOICE = 'youmeimei'
 const AUDIO_CACHE_SECONDS = 2592000
 
@@ -14,7 +12,7 @@ function json(data, status = 200) {
 function signingInput(text) {
   return text.length <= 20
     ? text
-    : \`\${text.slice(0, 10)}\${text.length}\${text.slice(-10)}\`
+    : `${text.slice(0, 10)}${text.length}${text.slice(-10)}`
 }
 
 async function sha256(text) {
@@ -40,7 +38,7 @@ function readText(value) {
 }
 
 async function audioKey(text) {
-  return \`youdao/\${YOUDAO_VOICE}/v1/\${await sha256(text.toLowerCase())}.mp3\`
+  return `tts/youdao/${YOUDAO_VOICE}/v1/${await sha256(text.toLowerCase())}.mp3`
 }
 
 async function synthesize(text, env) {
@@ -83,7 +81,7 @@ async function synthesize(text, env) {
     let detail = '有道语音合成失败'
     try {
       const result = await upstream.json()
-      if (result?.errorCode) detail += \` (\${result.errorCode})\`
+      if (result?.errorCode) detail += ` (${result.errorCode})`
     } catch {
       // Keep the generic message when Youdao does not return JSON.
     }
@@ -99,15 +97,53 @@ async function synthesize(text, env) {
 function audioResponse(body, contentType = 'audio/mpeg', cacheStatus = 'miss', etag = null) {
   const headers = new Headers({
     'Content-Type': contentType,
-    'Cache-Control': \`private, max-age=\${AUDIO_CACHE_SECONDS}, immutable\`,
+    'Cache-Control': `public, max-age=${AUDIO_CACHE_SECONDS}, immutable`,
     'X-Content-Type-Options': 'nosniff',
     'X-TTS-Cache': cacheStatus
   })
   if (etag) headers.set('ETag', etag)
-  return new Response(body, {
-    status: 200,
-    headers
+  return new Response(body, { status: 200, headers })
+}
+
+function storageObjectUrl(key, env, isPublic = false) {
+  const baseUrl = String(env.SUPABASE_URL || '').replace(/\/$/, '')
+  const bucket = encodeURIComponent(env.SUPABASE_STORAGE_BUCKET || '')
+  const publicSegment = isPublic ? '/public' : ''
+  if (!baseUrl || !bucket || !env.SUPABASE_PUBLISHABLE_KEY) {
+    throw serviceError('Supabase 音频存储尚未配置', 503)
+  }
+  return `${baseUrl}/storage/v1/object${publicSegment}/${bucket}/${key}`
+}
+
+async function findStoredAudio(key, env, method = 'GET') {
+  const response = await fetch(storageObjectUrl(key, env, true), { method })
+  if (response.status === 404 || response.status === 400) return null
+  if (!response.ok) throw serviceError('Supabase 音频读取失败', 502)
+  return response
+}
+
+async function storeAudio(key, generated, env) {
+  const response = await fetch(storageObjectUrl(key, env), {
+    method: 'POST',
+    headers: {
+      apikey: env.SUPABASE_PUBLISHABLE_KEY,
+      Authorization: `Bearer ${env.SUPABASE_PUBLISHABLE_KEY}`,
+      'Content-Type': generated.contentType,
+      'Cache-Control': String(AUDIO_CACHE_SECONDS),
+      'x-upsert': 'true'
+    },
+    body: generated.bytes
   })
+  if (!response.ok) {
+    let detail = 'Supabase 音频保存失败'
+    try {
+      const result = await response.json()
+      if (result?.message) detail += ` (${result.message})`
+    } catch {
+      // Keep the generic message when Storage does not return JSON.
+    }
+    throw serviceError(detail, 502)
+  }
 }
 
 async function getAudio(request, env) {
@@ -115,31 +151,23 @@ async function getAudio(request, env) {
   const text = readText(new URL(request.url).searchParams.get('q'))
   const key = await audioKey(text)
 
-  if (env.TTS_AUDIO) {
-    const stored = await env.TTS_AUDIO.get(key)
-    if (stored) {
-      return audioResponse(
-        stored.body,
-        stored.httpMetadata?.contentType || 'audio/mpeg',
-        'hit',
-        stored.httpEtag
-      )
-    }
+  const stored = await findStoredAudio(key, env)
+  if (stored) {
+    return audioResponse(
+      stored.body,
+      stored.headers.get('Content-Type') || 'audio/mpeg',
+      'hit',
+      stored.headers.get('ETag')
+    )
   }
 
   const generated = await synthesize(text, env)
-  if (env.TTS_AUDIO) {
-    await env.TTS_AUDIO.put(key, generated.bytes, {
-      httpMetadata: { contentType: generated.contentType },
-      customMetadata: { voice: YOUDAO_VOICE }
-    })
-  }
+  await storeAudio(key, generated, env)
   return audioResponse(generated.bytes, generated.contentType)
 }
 
 async function prepareAudio(request, env) {
   if (request.method !== 'POST') throw serviceError('仅支持 POST 请求', 405)
-  if (!env.TTS_AUDIO) throw serviceError('发音文件存储尚未配置', 503)
 
   let payload
   try {
@@ -149,13 +177,11 @@ async function prepareAudio(request, env) {
   }
   const text = readText(payload?.q)
   const key = await audioKey(text)
-  if (await env.TTS_AUDIO.head(key)) return json({ status: 'cached' })
+  const stored = await findStoredAudio(key, env, 'HEAD')
+  if (stored) return json({ status: 'cached' })
 
   const generated = await synthesize(text, env)
-  await env.TTS_AUDIO.put(key, generated.bytes, {
-    httpMetadata: { contentType: generated.contentType },
-    customMetadata: { voice: YOUDAO_VOICE }
-  })
+  await storeAudio(key, generated, env)
   return json({ status: 'created' })
 }
 
@@ -165,18 +191,15 @@ export default {
     try {
       if (url.pathname === '/api/tts') return await getAudio(request, env)
       if (url.pathname === '/api/tts/prepare') return await prepareAudio(request, env)
+      return env.ASSETS.fetch(request)
     } catch (error) {
+      console.error(JSON.stringify({
+        event: 'tts_request_failed',
+        path: url.pathname,
+        status: error?.status || 500,
+        message: error?.message || 'unknown error'
+      }))
       return json({ error: error?.message || '发音服务暂时不可用' }, error?.status || 500)
     }
-
-    const response = await env.ASSETS.fetch(request)
-    if (response.status !== 404) return response
-
-    url.pathname = '/'
-    return env.ASSETS.fetch(new Request(url, request))
   }
 }
-`
-
-await mkdir(new URL('../dist/server/', import.meta.url), { recursive: true })
-await writeFile(new URL('../dist/server/index.js', import.meta.url), worker)

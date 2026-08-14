@@ -5,9 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node scripts/prepare-sites.mjs",
+    "build": "vite build",
     "preview": "vite preview",
-    "test:words": "node scripts/test-word-module.mjs"
+    "test:words": "node scripts/test-word-module.mjs",
+    "test:tts": "node scripts/test-tts-worker.mjs",
+    "cf:dev": "wrangler dev",
+    "cf:check": "wrangler deploy --dry-run",
+    "cf:deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.110.8",
@@ -16,7 +20,10 @@
     "read-excel-file": "^9.3.5"
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "^5.20260814.1",
+    "@types/node": "^26.2.0",
     "@vitejs/plugin-react": "^4.3.1",
-    "vite": "^5.4.2"
+    "vite": "^5.4.2",
+    "wrangler": "^4.123.0"
   }
 }
