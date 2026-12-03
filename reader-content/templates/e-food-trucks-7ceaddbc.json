@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "bookId": "e-food-trucks-7ceaddbc",
+  "title": "Food Trucks",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-food-trucks-7ceaddbc/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "Food Trucks",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2544283,
+            "y": 0.1416667,
+            "w": 0.4761138,
+            "h": 0.1503472
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-food-trucks-7ceaddbc/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "Food Trucks",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1513688,
+            "y": 0.0760417,
+            "w": 0.2716049,
+            "h": 0.0621528
+          },
+          "chunks": []
+        },
+        {
+          "hotspotId": "p002-aligned-03",
+          "english": "Focus Question Why are food trucks popular?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1851852,
+            "y": 0.7902778,
+            "w": 0.603328,
+            "h": 0.0784722
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-food-trucks-7ceaddbc/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "Food trucks are trucks where people make and sell food.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1315083,
+            "y": 0.4006944,
+            "w": 0.6833065,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-food-trucks-7ceaddbc/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "LOSW Each food truck has a kitchen inside.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.143854,
+            "y": 0.4003472,
+            "w": 0.6935051,
+            "h": 0.0743056
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-food-trucks-7ceaddbc/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "$ä41SH CHIP *This food truck sells fish and chips. This food truck sells barbecue.+ thern Pit (BBQ",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.092861,
+            "y": 0.3993056,
+            "w": 0.7885132,
+            "h": 0.1284722
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-food-trucks-7ceaddbc/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "*This food truck sells chicken. This food truck sells pizza* .åzzaf?ello",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.099839,
+            "y": 0.3989583,
+            "w": 0.6924316,
+            "h": 0.0833333
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-food-trucks-7ceaddbc/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "b&bR *This food truck sells Indian food. This food truck sells Japanese food.+ TEPPANYAKI 'ortonnl(', SUSHI",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.0842727,
+            "y": 0.3993056,
+            "w": 0.7756307,
+            "h": 0.1284722
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-food-trucks-7ceaddbc/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "— g.COMtrgtwøre#K f ßE—.cOM/TNEWtENr— z Dra *This food truck sells hot dogs. This food truck sells grilled cheese sandwiches*",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.0982287,
+            "y": 0.3989583,
+            "w": 0.7208803,
+            "h": 0.1288194
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-food-trucks-7ceaddbc/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "Seafood 9aJtrc(Van Seafood 9aJtrdVan *This food truck sells seafood. This food truck sells tacos.+ www.TheTacoFactory.net",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.0874933,
+            "y": 0.3982639,
+            "w": 0.7063875,
+            "h": 0.0795139
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-food-trucks-7ceaddbc/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "*This food truck sells ribs. This food truck sells hamburgers*",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.099839,
+            "y": 0.3982639,
+            "w": 0.8169619,
+            "h": 0.0833333
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-food-trucks-7ceaddbc/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "Food trucks go Wherever there are crowds of people.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.3996528,
+            "w": 0.6575416,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p013",
+      "imagePath": "public/raz-reader/library/books/e-food-trucks-7ceaddbc/pages/013.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p013-aligned-13",
+          "english": "The food can taste really good!",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.4267361,
+            "w": 0.7342995,
+            "h": 0.0333333
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p014",
+      "imagePath": "public/raz-reader/library/books/e-food-trucks-7ceaddbc/pages/014.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p014-aligned-14",
+          "english": "Food Trucks Connections Writing How are food trucks the same and different from restaurants? Write your ideas on a Venn diagram. Art Pretend you own a food truck. Make a poster showing your truck and a menu of the food you serve. A-z",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1674718,
+            "y": 0.3086806,
+            "w": 0.6290929,
+            "h": 0.4347222
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

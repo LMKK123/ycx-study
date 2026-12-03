@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "id": "e-the-boy-who-cried-wolf-20f15697",
+  "title": "The Boy Who Cried Wolf!",
+  "level": "E",
+  "revision": "073517997c8853fe676bba642fe82b47597bdde54e6fe2f51866256da1b1f5fa",
+  "imageRevision": "3d187d1aa50c1b1f34656f8441ad7caaa129c5b055a37006091832863474ce0d",
+  "source": "The Boy Who Cried Wolf!.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-the-boy-who-cried-wolf-20f15697/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.1610306,
+            "y": 0.1194444,
+            "w": 0.6435856,
+            "h": 0.2472222
+          },
+          "audio": "library/audio/ab28e580529745f13487efc166834292786eca0eef63bb968a4233afaeed6c23.mp3",
+          "audioName": "The Boy Who Cried Wolf!.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 2.53,
+          "text": "The Boy Who Cried Wolf!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-the-boy-who-cried-wolf-20f15697/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.1712292,
+            "y": 0.0611111,
+            "w": 0.6414385,
+            "h": 0.2472222
+          },
+          "audio": "library/audio/ab28e580529745f13487efc166834292786eca0eef63bb968a4233afaeed6c23.mp3",
+          "audioName": "The Boy Who Cried Wolf!.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 2.53,
+          "text": "The Boy Who Cried Wolf!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-the-boy-who-cried-wolf-20f15697/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-aligned-03",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.7107639,
+            "w": 0.6945786,
+            "h": 0.1805556
+          },
+          "audio": "library/audio/ab28e580529745f13487efc166834292786eca0eef63bb968a4233afaeed6c23.mp3",
+          "audioName": "The Boy Who Cried Wolf!.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 3 页原音",
+          "start": 12.98,
+          "end": 23.7,
+          "text": "One day, a boy was watching over his sheep. He was very bored. He wanted to play a trick."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-the-boy-who-cried-wolf-20f15697/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1250671,
+            "y": 0.8576389,
+            "w": 0.6242619,
+            "h": 0.0336806
+          },
+          "audio": "library/audio/ab28e580529745f13487efc166834292786eca0eef63bb968a4233afaeed6c23.mp3",
+          "audioName": "The Boy Who Cried Wolf!.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 23.7,
+          "end": 27.1,
+          "text": "\"Help! Wolf!\" cried the boy."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-the-boy-who-cried-wolf-20f15697/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.7107639,
+            "w": 0.547504,
+            "h": 0.1805556
+          },
+          "audio": "library/audio/ab28e580529745f13487efc166834292786eca0eef63bb968a4233afaeed6c23.mp3",
+          "audioName": "The Boy Who Cried Wolf!.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 27.1,
+          "end": 36.1,
+          "text": "The people of the town ran to help. There was no wolf. The boy laughed."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-the-boy-who-cried-wolf-20f15697/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1223833,
+            "y": 0.809375,
+            "w": 0.7235641,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/ab28e580529745f13487efc166834292786eca0eef63bb968a4233afaeed6c23.mp3",
+          "audioName": "The Boy Who Cried Wolf!.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 36.1,
+          "end": 44.54,
+          "text": "The next week he did it again. \"Help! Wolf!\" cried the boy."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-the-boy-who-cried-wolf-20f15697/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.7107639,
+            "w": 0.705314,
+            "h": 0.1805556
+          },
+          "audio": "library/audio/ab28e580529745f13487efc166834292786eca0eef63bb968a4233afaeed6c23.mp3",
+          "audioName": "The Boy Who Cried Wolf!.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 44.54,
+          "end": 56.68,
+          "text": "Again, the people of the town ran to help. Again, there was no wolf. Again, the boy laughed."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-the-boy-who-cried-wolf-20f15697/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8090278,
+            "w": 0.6629093,
+            "h": 0.0822917
+          },
+          "audio": "library/audio/ab28e580529745f13487efc166834292786eca0eef63bb968a4233afaeed6c23.mp3",
+          "audioName": "The Boy Who Cried Wolf!.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 56.68,
+          "end": 61.28,
+          "text": "Then, a wolf really did come for the sheep."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-the-boy-who-cried-wolf-20f15697/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1100376,
+            "y": 0.8576389,
+            "w": 0.6237252,
+            "h": 0.0336806
+          },
+          "audio": "library/audio/ab28e580529745f13487efc166834292786eca0eef63bb968a4233afaeed6c23.mp3",
+          "audioName": "The Boy Who Cried Wolf!.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 61.28,
+          "end": 65.27,
+          "text": "\"Help! Wolf!\" cried the boy."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-the-boy-who-cried-wolf-20f15697/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8583333,
+            "w": 0.5067096,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/ab28e580529745f13487efc166834292786eca0eef63bb968a4233afaeed6c23.mp3",
+          "audioName": "The Boy Who Cried Wolf!.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 65.27,
+          "end": 67.99,
+          "text": "No one came to help."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-the-boy-who-cried-wolf-20f15697/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.6698873,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/ab28e580529745f13487efc166834292786eca0eef63bb968a4233afaeed6c23.mp3",
+          "audioName": "The Boy Who Cried Wolf!.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 67.99,
+          "end": 72.51,
+          "text": "The wolf chased all the boy's sheep away."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-the-boy-who-cried-wolf-20f15697/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.7604167,
+            "w": 0.7219538,
+            "h": 0.1309028
+          },
+          "audio": "library/audio/ab28e580529745f13487efc166834292786eca0eef63bb968a4233afaeed6c23.mp3",
+          "audioName": "The Boy Who Cried Wolf!.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 72.51,
+          "end": 81.86,
+          "text": "The boy learned a lesson. people believe liars, even when they tell the truth."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-the-boy-who-cried-wolf-20f15697/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/ab28e580529745f13487efc166834292786eca0eef63bb968a4233afaeed6c23.mp3",
+  "fullAudioName": "The Boy Who Cried Wolf!.mp3",
+  "cover": "library/books/e-the-boy-who-cried-wolf-20f15697/cover.webp"
+}

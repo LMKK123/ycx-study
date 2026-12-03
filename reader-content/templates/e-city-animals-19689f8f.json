@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "bookId": "e-city-animals-19689f8f",
+  "title": "City Animals",
+  "pages": [
+    { "pageId": "p001", "imagePath": "public/raz-reader/library/books/e-city-animals-19689f8f/pages/001.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p001-a001", "english": "City Animals", "chinese": "城市动物", "rect": null, "chunks": [] }] },
+    { "pageId": "p002", "imagePath": "public/raz-reader/library/books/e-city-animals-19689f8f/pages/002.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p002-a001", "english": "City Animals", "chinese": "城市动物", "rect": null, "chunks": [] }] },
+    { "pageId": "p003", "imagePath": "public/raz-reader/library/books/e-city-animals-19689f8f/pages/003.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p003-a001", "english": "Many people live in cities. Many kinds of animals live in cities, too.", "chinese": "许多人生活在城市里。许多种动物也生活在城市里。", "rect": null, "chunks": [] }] },
+    { "pageId": "p004", "imagePath": "public/raz-reader/library/books/e-city-animals-19689f8f/pages/004.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p004-a001", "english": "Mice live in cities. They eat food people throw away.", "chinese": "老鼠生活在城市里。它们吃人们扔掉的食物。", "rect": null, "chunks": [] }] },
+    { "pageId": "p005", "imagePath": "public/raz-reader/library/books/e-city-animals-19689f8f/pages/005.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p005-a001", "english": "Geese and ducks live in cities. They swim in ponds in parks.", "chinese": "鹅和鸭子生活在城市里。它们在公园的池塘里游泳。", "rect": null, "chunks": [] }] },
+    { "pageId": "p006", "imagePath": "public/raz-reader/library/books/e-city-animals-19689f8f/pages/006.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p006-a001", "english": "Squirrels live in cities. Squirrels make nests in trees.", "chinese": "松鼠生活在城市里。松鼠在树上筑巢。", "rect": null, "chunks": [] }] },
+    { "pageId": "p007", "imagePath": "public/raz-reader/library/books/e-city-animals-19689f8f/pages/007.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p007-a001", "english": "Pigeons live in cities. Some people like to feed pigeons.", "chinese": "鸽子生活在城市里。有些人喜欢喂鸽子。", "rect": null, "chunks": [] }] },
+    { "pageId": "p008", "imagePath": "public/raz-reader/library/books/e-city-animals-19689f8f/pages/008.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p008-a001", "english": "Opossums live in cities. They like to come out at night.", "chinese": "负鼠生活在城市里。它们喜欢在夜间出来活动。", "rect": null, "chunks": [] }] },
+    { "pageId": "p009", "imagePath": "public/raz-reader/library/books/e-city-animals-19689f8f/pages/009.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p009-a001", "english": "Hawks live in cities. They make nests on tall buildings.", "chinese": "鹰生活在城市里。它们在高楼上筑巢。", "rect": null, "chunks": [] }] },
+    { "pageId": "p010", "imagePath": "public/raz-reader/library/books/e-city-animals-19689f8f/pages/010.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p010-a001", "english": "Dogs live in cities. People bring them to the park.", "chinese": "狗生活在城市里。人们带它们去公园。", "rect": null, "chunks": [] }] },
+    { "pageId": "p011", "imagePath": "public/raz-reader/library/books/e-city-animals-19689f8f/pages/011.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p011-a001", "english": "Raccoons live in cities. They take food from trash bins.", "chinese": "浣熊生活在城市里。它们从垃圾桶里找食物。", "rect": null, "chunks": [] }] },
+    { "pageId": "p012", "imagePath": "public/raz-reader/library/books/e-city-animals-19689f8f/pages/012.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p012-a001", "english": "Do you see animals where you live? What kinds of animals do you see?", "chinese": "你在住的地方看到动物吗？你看到了哪些动物？", "rect": null, "chunks": [] }] }
+  ]
+}

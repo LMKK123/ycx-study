@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 1,
+  "id": "e-shape-in-tide-pools-90964f87",
+  "title": "Shapes in Tide Pools",
+  "level": "E",
+  "revision": "170380e6bd853d81da7eac524385c413f41411957b3c8aacbf578d82c6d396ea",
+  "imageRevision": "eb63064f833fd29ca1710db63b98b46777f0230206a4c1853d8509c9d5a44f89",
+  "source": "E.PDF/Shape in Tide Pools.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-shape-in-tide-pools-90964f87/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1185438,
+            "y": 0.1481884,
+            "w": 0.0153672,
+            "h": 0.0214895
+          },
+          "audio": "library/audio/6f9cbe44427f93f2e483066d0e4a1ebe7168e8bd7f2d444eec979557e40912cc.mp3",
+          "audioName": "raz_shapestidepools_le20_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-shape-in-tide-pools-90964f87/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.0929328,
+            "y": 0.0984138,
+            "w": 0.0168302,
+            "h": 0.0226248
+          },
+          "audio": "library/audio/6f9cbe44427f93f2e483066d0e4a1ebe7168e8bd7f2d444eec979557e40912cc.mp3",
+          "audioName": "raz_shapestidepools_le20_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-shape-in-tide-pools-90964f87/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1214708,
+            "y": 0.7296312,
+            "w": 0.0160984,
+            "h": 0.0260185
+          },
+          "audio": "library/audio/ccd4fc4234ef8fb05ce151d1a3b8cf0eb5de445e7895b6cec4b3b4310951353e.mp3",
+          "audioName": "raz_shapestidepools_le20_p3_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-shape-in-tide-pools-90964f87/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1258615,
+            "y": 0.8099477,
+            "w": 0.0160984,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/25f133b5bf84ea1f0691a3f320acac79797eb486bc8534d279e143381a3ed255.mp3",
+          "audioName": "raz_shapestidepools_le20_p4_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-shape-in-tide-pools-90964f87/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1170802,
+            "y": 0.6561031,
+            "w": 0.0175625,
+            "h": 0.0248865
+          },
+          "audio": "library/audio/52c8048c5ed034c4bf42a67e8893d80510350ebcd4f5260934da4f516ab43c1c.mp3",
+          "audioName": "raz_shapestidepools_le20_p5_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-shape-in-tide-pools-90964f87/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1295203,
+            "y": 0.7952415,
+            "w": 0.0168302,
+            "h": 0.0271498
+          },
+          "audio": "library/audio/13da102531c42f905f5213eaa3aec3b9279a313d56f9b6f4d062e613f1182782.mp3",
+          "audioName": "raz_shapestidepools_le20_p6_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-shape-in-tide-pools-90964f87/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1192755,
+            "y": 0.6504469,
+            "w": 0.0182937,
+            "h": 0.022624
+          },
+          "audio": "library/audio/0a666637ac993499034dee14f6650bd4c60192edd9eff67001c08524eb59c94c.mp3",
+          "audioName": "raz_shapestidepools_le20_p7_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-shape-in-tide-pools-90964f87/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1287885,
+            "y": 0.8076852,
+            "w": 0.0153667,
+            "h": 0.0260177
+          },
+          "audio": "library/audio/bd3290e7df706b636be0e45a7d1421c03ea1f16cbd2c90f2bba7a13fa38546b1.mp3",
+          "audioName": "raz_shapestidepools_le20_p8_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-shape-in-tide-pools-90964f87/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1163484,
+            "y": 0.6549718,
+            "w": 0.0175625,
+            "h": 0.0260177
+          },
+          "audio": "library/audio/61eafa6eee75592141a03c841bb4a5e79477237539aaea8e0cbd877181e16d8e.mp3",
+          "audioName": "raz_shapestidepools_le20_p9_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-shape-in-tide-pools-90964f87/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1251297,
+            "y": 0.7986353,
+            "w": 0.0160984,
+            "h": 0.0260177
+          },
+          "audio": "library/audio/7f6b995fdc6d920a1575f9a2d6f04c9550e8ee5eb1fd5e95b91495d213eafb81.mp3",
+          "audioName": "raz_shapestidepools_le20_p10_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-shape-in-tide-pools-90964f87/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.1185438,
+            "y": 0.6628897,
+            "w": 0.0190255,
+            "h": 0.0260185
+          },
+          "audio": "library/audio/ed29939620b1b7368514dfe20942e2eb9a0b2907853e32546abaf31fc8148597.mp3",
+          "audioName": "raz_shapestidepools_le20_p11_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-shape-in-tide-pools-90964f87/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.1280568,
+            "y": 0.7986353,
+            "w": 0.0153667,
+            "h": 0.023756
+          },
+          "audio": "library/audio/58ad25307376d24ee2e44959de32ab3f66faecc0ec6412e678eb65936ae46820.mp3",
+          "audioName": "raz_shapestidepools_le20_p12_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-shape-in-tide-pools-90964f87/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [
+        {
+          "type": "unsupported-swf",
+          "pdfPage": 13,
+          "annotation": 0,
+          "assets": [
+            "rk_000165_listen.swf"
+          ]
+        }
+      ],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [
+    {
+      "type": "unsupported-swf",
+      "pdfPage": 13,
+      "annotation": 0,
+      "assets": [
+        "rk_000165_listen.swf"
+      ]
+    }
+  ],
+  "fullAudio": "library/audio/d182b873b584c66e8a8a3e297d2270aba4a883e8b4880e6a78c0e2facef62345.mp3",
+  "fullAudioName": "Shapes in Tide Pools.mp3",
+  "cover": "library/books/e-shape-in-tide-pools-90964f87/cover.webp"
+}

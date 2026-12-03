@@ -1,0 +1,68 @@
+.exercise-dashboard { width: min(100%, 1120px); margin: 0 auto; padding: 36px 24px 72px; }
+.exercise-dashboard-intro > span, .exercise-activity-heading > div > span { color: #668b58; font-size: 11px; font-weight: 700; letter-spacing: 1.8px; }
+.exercise-dashboard-intro h1 { margin: 8px 0 4px; color: #294333; font-size: clamp(28px, 4vw, 38px); }
+.exercise-dashboard-intro p { margin: 0; color: #718071; font-size: 14px; }
+.exercise-dashboard-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 26px 0; }
+.exercise-dashboard-actions button { min-height: 46px; padding: 10px 18px; border: 1px solid #d8e4d5; border-radius: 10px; color: #456741; background: #fff; font-weight: 600; }
+.exercise-dashboard-actions button.primary { border-color: #547446; color: #fff; background: #547446; }
+.exercise-dashboard-actions button span { padding-left: 12px; }
+.exercise-dashboard-actions button:focus-visible, .exercise-dashboard-error button:focus-visible { outline: 3px solid #749e70; outline-offset: 3px; }
+.exercise-dashboard-error { margin-bottom: 18px; padding: 12px 16px; border-radius: 10px; color: #9a3b32; background: #fff1ee; }
+.exercise-dashboard-error button { margin-left: 8px; color: inherit; text-decoration: underline; }
+.exercise-activity-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; align-items: stretch; }
+.exercise-activity-panel { min-width: 0; padding: 24px; border: 1px solid #dfe8dc; border-radius: 18px; background: #fff; box-shadow: 0 10px 32px #283c1b08; }
+.exercise-activity-heading { display: flex; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 20px; }
+.exercise-activity-heading h2 { margin: 5px 0 0; color: #294333; font-size: 21px; }
+.exercise-activity-heading > small { color: #819082; font-size: 12px; }
+.exercise-activity-empty { margin: 16px 0 4px; color: #819082; font-size: 14px; }
+.exercise-chart-stack .correct, .exercise-chart-legend i.correct { background: #44a66b; }
+.exercise-chart-stack .wrong, .exercise-chart-legend i.wrong { background: #df6258; }
+.exercise-date-mistakes .exercise-activity-heading { flex-wrap: wrap; }
+.exercise-mistake-date-controls { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; }
+.exercise-mistake-date-controls label { display: grid; gap: 6px; color: #718071; font-size: 12px; }
+.exercise-mistake-date-controls input { min-width: 0; max-width: 100%; padding: 8px 10px; border: 1px solid #d8e4d5; border-radius: 8px; color: #354c3a; background: #fff; font: inherit; font-size: 14px; }
+.exercise-mistake-date-controls button { min-height: 36px; padding: 8px 10px; border: 1px solid #d8e4d5; border-radius: 8px; color: #456741; background: #f7faf6; }
+.exercise-mistake-date-controls :focus-visible { outline: 3px solid #749e70; outline-offset: 3px; }
+.exercise-mistake-note, .exercise-mistake-count { color: #718071; font-size: 13px; line-height: 1.7; }
+.exercise-date-mistake-list { display: grid; gap: 14px; margin: 16px 0 0; padding: 0; list-style: none; }
+.exercise-date-mistake-list > li { min-width: 0; padding: 18px; border: 1px solid #e8eee6; border-radius: 12px; background: #f7faf6; color: #354c3a; overflow-wrap: anywhere; }
+.exercise-date-mistake-list small { color: #718071; font-size: 12px; }
+.exercise-date-mistake-list h3 { margin: 8px 0 14px; white-space: pre-wrap; font-size: 17px; line-height: 1.6; }
+.exercise-date-mistake-list p { margin: 10px 0; white-space: pre-wrap; font-size: 14px; line-height: 1.7; }
+.exercise-date-mistake-list ol { padding-left: 24px; font-size: 14px; line-height: 1.8; }
+.exercise-date-mistake-list .exercise-mistake-answer { color: #ad4e44; }
+.exercise-mistake-explanation { padding: 12px 14px; border-radius: 10px; background: #fff; font-size: 14px; }
+.exercise-mistake-explanation p { margin-bottom: 0; }
+.exercise-chart-legend { display: flex; gap: 14px; color: #718071; font-size: 12px; }
+.exercise-chart-legend > span { display: flex; align-items: center; gap: 6px; }
+.exercise-chart-legend i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; }
+.exercise-chart-axis-title { margin-bottom: 9px; color: #718071; font-size: 12px; }
+.exercise-chart { display: flex; height: 258px; gap: 10px; }
+.exercise-chart-y-axis { display: flex; flex: none; flex-direction: column; justify-content: space-between; width: 28px; height: 230px; color: #819082; font-size: 11px; text-align: right; font-variant-numeric: tabular-nums; }
+.exercise-chart-plot { position: relative; flex: 1; min-width: 0; }
+.exercise-chart-grid { position: absolute; inset: 0 0 28px; display: flex; flex-direction: column; justify-content: space-between; pointer-events: none; }
+.exercise-chart-grid span { height: 1px; background: #e8eee6; }
+.exercise-chart-columns { position: relative; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); height: 100%; }
+.exercise-chart-column { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; min-width: 0; height: 100%; }
+.exercise-chart-stack { display: flex; flex-direction: column; justify-content: flex-end; width: min(46px, 54%); height: 230px; overflow: hidden; border-radius: 6px 6px 0 0; }
+.exercise-chart-stack span { display: block; flex: none; width: 100%; }
+.exercise-chart-date { display: grid; place-items: center; height: 28px; color: #718071; font-size: 11px; white-space: nowrap; }
+.exercise-chart-column:last-child .exercise-chart-date { color: #456741; font-weight: 700; }
+@media (max-width: 800px) {
+  .exercise-activity-layout { grid-template-columns: 1fr; }
+}
+.exercise-mastery { display: grid; gap: 8px; margin: 0 0 22px; padding: 14px 16px; background: #f4f8f1; border-radius: 12px; }
+.exercise-mastery strong { color: #456741; font-size: 14px; }
+.exercise-mastery progress { width: 100%; height: 8px; accent-color: #44a66b; }
+.exercise-mastery small { color: #718071; font-size: 12px; line-height: 1.6; }
+@media (max-width: 520px) {
+  .exercise-dashboard { padding: 26px 14px 48px; }
+  .exercise-dashboard-actions button { flex: 1 1 auto; }
+  .exercise-dashboard-actions .primary { flex-basis: 100%; }
+  .exercise-activity-panel { padding: 18px 14px; }
+  .exercise-activity-heading h2 { font-size: 18px; }
+  .exercise-date-mistake-list > li { padding: 14px; }
+  .exercise-chart { gap: 5px; }
+  .exercise-chart-stack { width: min(32px, 65%); }
+  .exercise-chart-legend { gap: 8px; }
+}

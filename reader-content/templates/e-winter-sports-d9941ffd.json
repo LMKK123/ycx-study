@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "bookId": "e-winter-sports-d9941ffd",
+  "title": "Winter Sports",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-winter-sports-d9941ffd/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "Winter Sports",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2936125,
+            "y": 0.1180556,
+            "w": 0.3939882,
+            "h": 0.1690972
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-winter-sports-d9941ffd/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "Winter Sports",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2925389,
+            "y": 0.0833333,
+            "w": 0.3918411,
+            "h": 0.1684028
+          },
+          "chunks": []
+        },
+        {
+          "hotspotId": "p002-aligned-03",
+          "english": "Focus Question How are winter sports the same and different?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1663983,
+            "y": 0.7510417,
+            "w": 0.6419753,
+            "h": 0.1107639
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-winter-sports-d9941ffd/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "We play sports in the winter. We play some sports on ice. We play other sports in snow.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.7604167,
+            "w": 0.689211,
+            "h": 0.1309028
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-winter-sports-d9941ffd/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "I play ice hockey in the winter.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1433172,
+            "y": 0.8583333,
+            "w": 0.7171229,
+            "h": 0.0329861
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-winter-sports-d9941ffd/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "I go skiing in the winter.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.8583333,
+            "w": 0.5560923,
+            "h": 0.0329861
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-winter-sports-d9941ffd/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "I go snowboarding in the winter.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.13,
+            "y": 0.8,
+            "w": 0.47,
+            "h": 0.095
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-winter-sports-d9941ffd/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "I go ice fishing in the winter.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.8579861,
+            "w": 0.6629093,
+            "h": 0.0333333
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-winter-sports-d9941ffd/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "I go sledding in the winter.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1433172,
+            "y": 0.8583333,
+            "w": 0.6231884,
+            "h": 0.0329861
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-winter-sports-d9941ffd/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "I go snowshoeing in the winter.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1191626,
+            "y": 0.8038194,
+            "w": 0.4133119,
+            "h": 0.0777778
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-winter-sports-d9941ffd/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "I go ice-skating in the winter.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1433172,
+            "y": 0.8583333,
+            "w": 0.6779388,
+            "h": 0.0329861
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-winter-sports-d9941ffd/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "I go ice climbing in the winter.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.8583333,
+            "w": 0.7069243,
+            "h": 0.0329861
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p013",
+      "imagePath": "public/raz-reader/library/books/e-winter-sports-d9941ffd/pages/013.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p013-aligned-13",
+          "english": "Winter sports are fun. We love to play sports in the winter.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.7600694,
+            "w": 0.5217391,
+            "h": 0.1229167
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p014",
+      "imagePath": "public/raz-reader/library/books/e-winter-sports-d9941ffd/pages/014.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p014-aligned-14",
+          "english": "Winter Sports Connections Writing and Art Which sport from the book would you like to try? Why? Draw a picture and write about it. Science Why are the sports from the book done during winter? Share your ideas with a partner. RéGdinoTA•i",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1583468,
+            "y": 0.2055556,
+            "w": 0.6870639,
+            "h": 0.35625
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

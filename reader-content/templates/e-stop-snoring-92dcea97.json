@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "bookId": "e-stop-snoring-92dcea97",
+  "title": "Stop Snoring!",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-stop-snoring-92dcea97/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "Stop Snoring!",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1798175,
+            "y": 0.1364583,
+            "w": 0.6269458,
+            "h": 0.0909722
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-stop-snoring-92dcea97/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "Stop Snoring!",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1798175,
+            "y": 0.0680556,
+            "w": 0.6274826,
+            "h": 0.2319444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p003",
+      "imagePath": "public/raz-reader/library/books/e-stop-snoring-92dcea97/pages/003.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p003-aligned-03",
+          "english": "zzz Grandpa is snoring really loudly. Billie and Blake will wake him up.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1315083,
+            "y": 0.8086806,
+            "w": 0.7504026,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-stop-snoring-92dcea97/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "They shake Grandpa's shoulder. Grandpa keeps on snoring.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.8086806,
+            "w": 0.7418143,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-stop-snoring-92dcea97/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "They squeeze Grandpa's nose. Grandpa keeps on snoring.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.8086806,
+            "w": 0.7155126,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-stop-snoring-92dcea97/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "They tickle Grandpa's feet. Grandpa keeps on snoring.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.8086806,
+            "w": 0.6360709,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-stop-snoring-92dcea97/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "They play Grandpa's instruments. Grandpa keeps on snoring.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.7597222,
+            "w": 0.6360709,
+            "h": 0.1315972
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-stop-snoring-92dcea97/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "They spin Grandpa's chair. Grandpa keeps on snoring.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.8086806,
+            "w": 0.6360709,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-stop-snoring-92dcea97/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "They dance to Grandpa's music. Grandpa keeps on snoring.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.8086806,
+            "w": 0.7530864,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-stop-snoring-92dcea97/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "zzz They style Grandpa's hair. Grandpa keeps on snoring.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.8086806,
+            "w": 0.6360709,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-stop-snoring-92dcea97/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "zzzz 1/11)/ d) DJf/JJ(r Billie and Blake are tired. They sleep on Grandpa's floor.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.7181965,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-stop-snoring-92dcea97/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "Grandpa wakes up. \"Who is snoring so loudly?\" he asks.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1234568,
+            "y": 0.7597222,
+            "w": 0.6231884,
+            "h": 0.1236111
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "bookId": "e-make-a-tree-friend-b0546176",
+  "title": "Make a Tree Friend",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-make-a-tree-friend-b0546176/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.25007,
+            "y": 0.1233021,
+            "w": 0.0332262,
+            "h": 0.018099
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-make-a-tree-friend-b0546176/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2430749,
+            "y": 0.067875,
+            "w": 0.0314775,
+            "h": 0.0203594
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p003",
+      "imagePath": "public/raz-reader/library/books/e-make-a-tree-friend-b0546176/pages/003.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p003-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.134653,
+            "y": 0.8359693,
+            "w": 0.0279799,
+            "h": 0.0169682
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-make-a-tree-friend-b0546176/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1398994,
+            "y": 0.7850646,
+            "w": 0.0297287,
+            "h": 0.0169682
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-make-a-tree-friend-b0546176/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1311554,
+            "y": 0.7850646,
+            "w": 0.0279799,
+            "h": 0.0169682
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-make-a-tree-friend-b0546176/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1451457,
+            "y": 0.7850646,
+            "w": 0.0279799,
+            "h": 0.0180995
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-make-a-tree-friend-b0546176/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1311554,
+            "y": 0.7850646,
+            "w": 0.0314775,
+            "h": 0.0180995
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-make-a-tree-friend-b0546176/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1433969,
+            "y": 0.7850646,
+            "w": 0.0279799,
+            "h": 0.0180995
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-make-a-tree-friend-b0546176/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.134653,
+            "y": 0.7861958,
+            "w": 0.0279799,
+            "h": 0.0180995
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-make-a-tree-friend-b0546176/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1433969,
+            "y": 0.7839333,
+            "w": 0.0279799,
+            "h": 0.020362
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-make-a-tree-friend-b0546176/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1329042,
+            "y": 0.7850646,
+            "w": 0.0297287,
+            "h": 0.015837
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-make-a-tree-friend-b0546176/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1468945,
+            "y": 0.6877797,
+            "w": 0.0262311,
+            "h": 0.0169682
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

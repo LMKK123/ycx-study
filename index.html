@@ -8,15 +8,37 @@
     <meta property="og:type" content="website" />
     <meta property="og:title" content="蛋仔学习派对" />
     <meta property="og:description" content="每天闯一关，成长看得见。" />
-    <meta property="og:image" content="/og.png" />
-    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="蛋仔学习派对" />
     <meta name="twitter:description" content="每天闯一关，成长看得见。" />
-    <meta name="twitter:image" content="/og.png" />
     <title>蛋仔学习派对</title>
+    <style>
+      .startup-screen{min-height:100vh;display:grid;place-items:center;padding:24px;background:#f1f8ff;font-family:system-ui,'Microsoft YaHei',sans-serif;color:#294866}
+      .startup-card{width:min(100%,420px);box-sizing:border-box;padding:32px;background:white;border:1px solid #dceaf6;border-radius:20px;text-align:center}
+      .startup-card h1{margin:0 0 16px;font-size:24px}.startup-card p{margin:0 0 24px;line-height:1.8}
+      .startup-card button{padding:12px 20px;border:0;border-radius:10px;background:#397cb4;color:white;font:inherit;cursor:pointer}
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><main class="startup-screen"><section class="startup-card" role="status">
+      <h1>蛋仔学习派对</h1>
+      <p id="startup-message">正在打开学习岛…</p>
+      <button id="startup-retry" hidden onclick="window.location.reload()">刷新重试</button>
+    </section></main></div>
+    <noscript>请开启浏览器的 JavaScript，才能打开登录页面。</noscript>
+    <script>
+      (function () {
+        function showRetry(message) {
+          var status = document.getElementById('startup-message');
+          if (!status) return;
+          status.textContent = message;
+          document.getElementById('startup-retry').hidden = false;
+        }
+        setTimeout(function () { showRetry('网络连接较慢，仍在加载。可以继续等待，或刷新重试。'); }, 15000);
+        window.addEventListener('error', function (event) {
+          if (event.target && event.target.tagName === 'SCRIPT') showRetry('页面资源加载失败，请检查网络后刷新重试。');
+        }, true);
+      })();
+    </script>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

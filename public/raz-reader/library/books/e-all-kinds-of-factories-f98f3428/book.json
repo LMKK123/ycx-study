@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "id": "e-all-kinds-of-factories-f98f3428",
+  "title": "All Kinds of Factories",
+  "level": "E",
+  "revision": "3b848bf1adf57f3ecd1de2b50a646f786c8f97969d980aaf45ed522892a02178",
+  "source": "E.PDF/All Kinds of Factories.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-all-kinds-of-factories-f98f3428/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.2972858,
+            "y": 0.1278281,
+            "w": 0.0367238,
+            "h": 0.0203594
+          },
+          "audio": "library/audio/5d931ce438efedfdf15f1acad8a756547172e24e93f7c9361509b19ccb846bc7.mp3",
+          "audioName": "raz_allkindsoffactories_le43_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-all-kinds-of-factories-f98f3428/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.2185926,
+            "y": 0.0712656,
+            "w": 0.0297287,
+            "h": 0.0203646
+          },
+          "audio": "library/audio/5d931ce438efedfdf15f1acad8a756547172e24e93f7c9361509b19ccb846bc7.mp3",
+          "audioName": "raz_allkindsoffactories_le43_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-all-kinds-of-factories-f98f3428/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-all-kinds-of-factories-f98f3428/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.2255878,
+            "y": 0.7579151,
+            "w": 0.0332262,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/97ceb7987e75e3dc830cd215daf5277aa85a451b6a40462e99673b12894f2ede.mp3",
+          "audioName": "raz_allkindsoffactories_le43_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-all-kinds-of-factories-f98f3428/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.4756578,
+            "y": 0.8597245,
+            "w": 0.0262311,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/6dd742886a28185041c936d5eb454b62678c5f7f22c674434bde6875eb87d6c4.mp3",
+          "audioName": "raz_allkindsoffactories_le43_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-all-kinds-of-factories-f98f3428/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.4983913,
+            "y": 0.8529375,
+            "w": 0.0244823,
+            "h": 0.0169682
+          },
+          "audio": "library/audio/03e50ab5d802c17cbc479e8f864f1f35fb28bac71457d75e4365711e1cbb5fe7.mp3",
+          "audioName": "raz_allkindsoffactories_le43_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-all-kinds-of-factories-f98f3428/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.4231957,
+            "y": 0.8563312,
+            "w": 0.0262311,
+            "h": 0.015837
+          },
+          "audio": "library/audio/1d3e554e6b164624b51cef8472fde0aa28b5c14e40a1a1e9d3ae53402a008611.mp3",
+          "audioName": "raz_allkindsoffactories_le43_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-all-kinds-of-factories-f98f3428/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.3742303,
+            "y": 0.850675,
+            "w": 0.0262311,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/43673990111d318a923ea1b4fd94398012c7d0e95f8d12b85e570d0a6e8643e2.mp3",
+          "audioName": "raz_allkindsoffactories_le43_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-all-kinds-of-factories-f98f3428/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.5071353,
+            "y": 0.8518062,
+            "w": 0.0297279,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/6e75f8eaaf37bda5f1b0e712d1d1613314db187d75f105f2a055d2c814a8bc3a.mp3",
+          "audioName": "raz_allkindsoffactories_le43_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-all-kinds-of-factories-f98f3428/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.8079147,
+            "y": 0.8404943,
+            "w": 0.0279871,
+            "h": 0.0169682
+          },
+          "audio": "library/audio/126a5d5a30809fce7ab643688e67315a4ef13a81aaae7e3262fe156a3c69d4fd.mp3",
+          "audioName": "raz_allkindsoffactories_le43_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-all-kinds-of-factories-f98f3428/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.573587,
+            "y": 0.8529375,
+            "w": 0.0297287,
+            "h": 0.015837
+          },
+          "audio": "library/audio/83bd28af461b9df85350cf212c2a495c54567b73d4f95dc6541c1571d3f2874c.mp3",
+          "audioName": "raz_allkindsoffactories_le43_p11_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-all-kinds-of-factories-f98f3428/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.6662705,
+            "y": 0.8529375,
+            "w": 0.0244823,
+            "h": 0.015837
+          },
+          "audio": "library/audio/d27f0c40795ffbaf25ebd7895cb5890144bb33be27654fa866faa07dce416014.mp3",
+          "audioName": "raz_allkindsoffactories_le43_p12_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-all-kinds-of-factories-f98f3428/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/3892a309bd4c30614caf9db70a1132f5110560e909d7e1350864f04af1dc0ad2.mp3",
+  "fullAudioName": "All Kinds of Factories.mp3",
+  "cover": "library/books/e-all-kinds-of-factories-f98f3428/cover.webp"
+}

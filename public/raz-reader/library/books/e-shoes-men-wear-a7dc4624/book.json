@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "id": "e-shoes-men-wear-a7dc4624",
+  "title": "Shoes Men Wear",
+  "level": "E",
+  "revision": "6db64ab3f61f3e44aedcf9fcc37b159f98b563613d0856faf9d692d4ebf4e99b",
+  "source": "E.PDF/Shoes Men Wear.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-shoes-men-wear-a7dc4624/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.2867939,
+            "y": 0.1346146,
+            "w": 0.0349742,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/17fff859e2b64a226b6fb9756f6930659c469164a40a8e9b2d3dfb285e1ba62a.mp3",
+          "audioName": "raz_shoesmenwear_le22_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-shoes-men-wear-a7dc4624/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.2815475,
+            "y": 0.063349,
+            "w": 0.0332262,
+            "h": 0.022625
+          },
+          "audio": "library/audio/17fff859e2b64a226b6fb9756f6930659c469164a40a8e9b2d3dfb285e1ba62a.mp3",
+          "audioName": "raz_shoesmenwear_le22_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-shoes-men-wear-a7dc4624/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1294066,
+            "y": 0.7703583,
+            "w": 0.0402214,
+            "h": 0.0260182
+          },
+          "audio": "library/audio/4301247a4d7bc16009f8505a77f786456734e6ca7c75b7d981e80eb5d1198355.mp3",
+          "audioName": "raz_shoesmenwear_le22_p3_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-shoes-men-wear-a7dc4624/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1416481,
+            "y": 0.7794083,
+            "w": 0.034975,
+            "h": 0.0237557
+          },
+          "audio": "library/audio/94cdbbc14df3a15e7c68136f134dfb07a7ed7b879076e2365e6687e33ab49819.mp3",
+          "audioName": "raz_shoesmenwear_le22_p4_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-shoes-men-wear-a7dc4624/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1329042,
+            "y": 0.7816708,
+            "w": 0.0367238,
+            "h": 0.0214932
+          },
+          "audio": "library/audio/f8d6b8956eb65bc50c45f8f66fee95d91666f82e1f533828ce2b98353086b94f.mp3",
+          "audioName": "raz_shoesmenwear_le22_p5_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-shoes-men-wear-a7dc4624/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1433969,
+            "y": 0.7737521,
+            "w": 0.0384718,
+            "h": 0.0271495
+          },
+          "audio": "library/audio/254ca794671ff6fdd9cce2762cfb7e6923bedc69cdb87a87bd7136b8d8230c3a.mp3",
+          "audioName": "raz_shoesmenwear_le22_p6_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-shoes-men-wear-a7dc4624/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1329042,
+            "y": 0.7794083,
+            "w": 0.0367238,
+            "h": 0.0226245
+          },
+          "audio": "library/audio/23fe3ae3968c35bc10cb47135899b5d62cee915da2ab3a8634279fb5c7351293.mp3",
+          "audioName": "raz_shoesmenwear_le22_p7_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-shoes-men-wear-a7dc4624/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1468945,
+            "y": 0.7760146,
+            "w": 0.0402206,
+            "h": 0.0237557
+          },
+          "audio": "library/audio/39286137a0a2b3ea325ac4303401561a19fcc7196ee2eb9b98614333714fccaf.mp3",
+          "audioName": "raz_shoesmenwear_le22_p8_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-shoes-men-wear-a7dc4624/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1311554,
+            "y": 0.7794083,
+            "w": 0.0384726,
+            "h": 0.0237557
+          },
+          "audio": "library/audio/0744449e46a308c346e4c77745e8d9eaf3fc690f44173822ffc057ee263c855b.mp3",
+          "audioName": "raz_shoesmenwear_le22_p9_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-shoes-men-wear-a7dc4624/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1381506,
+            "y": 0.6809922,
+            "w": 0.0384726,
+            "h": 0.0260182
+          },
+          "audio": "library/audio/d33b625eeb43a47bcd1a4a85f20e5578a46eaf50314947993bdb8fa06621636a.mp3",
+          "audioName": "raz_shoesmenwear_le22_p10_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-shoes-men-wear-a7dc4624/pages/011.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/27ebf0d9d3857cba4d65833e1161b75d32238f8b29fcb6a6b8d7444116b0be3d.mp3",
+  "fullAudioName": "Shoes Men Wear.mp3",
+  "cover": "library/books/e-shoes-men-wear-a7dc4624/cover.webp"
+}

@@ -1,0 +1,14 @@
+/* Scope selection and mobile callout protection to word questions. */
+.word-practice-protected,
+.word-practice-protected * {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.word-practice-protected :is(input, textarea, [contenteditable]:not([contenteditable="false"])),
+.word-practice-protected [contenteditable]:not([contenteditable="false"]) * {
+  -webkit-user-select: text;
+  user-select: text;
+  -webkit-touch-callout: default;
+}

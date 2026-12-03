@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "bookId": "e-lunch-boxes-aa87c889",
+  "title": "Lunch Boxes",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-lunch-boxes-aa87c889/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "Lunch Boxes",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.3333333,
+            "y": 0.2239583,
+            "w": 0.3220612,
+            "h": 0.0631944
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-lunch-boxes-aa87c889/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "Lunch Boxes",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.3258186,
+            "y": 0.0635417,
+            "w": 0.3354804,
+            "h": 0.1552083
+          },
+          "chunks": []
+        },
+        {
+          "hotspotId": "p002-aligned-03",
+          "english": "Focus Question What do old lunch boxes and new lunch boxes have in common?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1551261,
+            "y": 0.7135417,
+            "w": 0.5362319,
+            "h": 0.15
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-lunch-boxes-aa87c889/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "Lunch boxes have been around for a long time. Old lunch boxes and new lunch boxes have much in common.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1315083,
+            "y": 0.6621528,
+            "w": 0.5936661,
+            "h": 0.2208333
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-lunch-boxes-aa87c889/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "Some old lunch boxes round.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1433172,
+            "y": 0.8086806,
+            "w": 0.5056361,
+            "h": 0.0743056
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-lunch-boxes-aa87c889/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "Some old lunch boxes rectangles.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.5056361,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-lunch-boxes-aa87c889/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "Some old lunch boxes were plain.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.201825,
+            "y": 0.8041667,
+            "w": 0.5029522,
+            "h": 0.1010417
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-lunch-boxes-aa87c889/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "Some old lunch boxes were",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1433172,
+            "y": 0.8090278,
+            "w": 0.5056361,
+            "h": 0.0791667
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-lunch-boxes-aa87c889/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "Some new lunch boxes are still round.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1433172,
+            "y": 0.8086806,
+            "w": 0.5308642,
+            "h": 0.0743056
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-lunch-boxes-aa87c889/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "Some new lunch boxes are still rectangles.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.5308642,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-lunch-boxes-aa87c889/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "Some new lunch boxes are still plain.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1433172,
+            "y": 0.8086806,
+            "w": 0.5308642,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-lunch-boxes-aa87c889/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "Some new lunch boxes are still fancy.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.5308642,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p013",
+      "imagePath": "public/raz-reader/library/books/e-lunch-boxes-aa87c889/pages/013.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p013-aligned-13",
+          "english": "Lunch boxes have been around for a long time. Lunch has been around even longer!",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.143854,
+            "y": 0.7111111,
+            "w": 0.5517982,
+            "h": 0.1802083
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p014",
+      "imagePath": "public/raz-reader/library/books/e-lunch-boxes-aa87c889/pages/014.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p014-aligned-14",
+          "english": "Lunch Boxes Connections Writing and Art How would you decorate a lunch box? Draw a picture and write about it. Math Make a bar graph representing the different types of lunch boxes that your classmates bring to school. A-z",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1674718,
+            "y": 0.3479167,
+            "w": 0.6661299,
+            "h": 0.3954861
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

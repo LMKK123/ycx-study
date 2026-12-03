@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "id": "e-time-for-bed-64d33ba1",
+  "title": "Time for Bed",
+  "level": "E",
+  "revision": "2c0448480b55714e2ff0694074457372a22d820cbf652258af482a73042058db",
+  "source": "E.PDF/Time for Bed.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-time-for-bed-64d33ba1/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1704984,
+            "y": 0.1968309,
+            "w": 0.0160984,
+            "h": 0.0248865
+          },
+          "audio": "library/audio/90a93b29b46dca9fe4d01582185a0acf0f153d5be743c2d7903d464cc0291433.mp3",
+          "audioName": "raz_timeforbed_le05_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-time-for-bed-64d33ba1/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.2012318,
+            "y": 0.1063366,
+            "w": 0.016099,
+            "h": 0.0248873
+          },
+          "audio": "library/audio/90a93b29b46dca9fe4d01582185a0acf0f153d5be743c2d7903d464cc0291433.mp3",
+          "audioName": "raz_timeforbed_le05_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-time-for-bed-64d33ba1/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1200073,
+            "y": 0.6312158,
+            "w": 0.017562,
+            "h": 0.0248873
+          },
+          "audio": "library/audio/221da1e311ed72c37633684dad81a2424c736df75c2d7d409957056e1c95dbf5.mp3",
+          "audioName": "raz_timeforbed_le05_p3_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-time-for-bed-64d33ba1/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.109763,
+            "y": 0.6131167,
+            "w": 0.0182937,
+            "h": 0.027149
+          },
+          "audio": "library/audio/a7c74f357e6e6914c4b31dd1fd1b609f160dc487d32cb88a0e7934e9c2e94194.mp3",
+          "audioName": "raz_timeforbed_le05_p4_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-time-for-bed-64d33ba1/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1207391,
+            "y": 0.6357407,
+            "w": 0.0182937,
+            "h": 0.023756
+          },
+          "audio": "library/audio/1e748c09909ec1c9e6dc97cdd159aa201b58fa7e70a0b750ebdde92c84db9df2.mp3",
+          "audioName": "raz_timeforbed_le05_p5_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-time-for-bed-64d33ba1/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1331792,
+            "y": 0.6357407,
+            "w": 0.0182937,
+            "h": 0.0260185
+          },
+          "audio": "library/audio/a4687ee33db7e3d857baff1e1086a3fffa4deb27142aca4a0cad2830b698721c.mp3",
+          "audioName": "raz_timeforbed_le05_p6_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-time-for-bed-64d33ba1/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1207391,
+            "y": 0.6357407,
+            "w": 0.017562,
+            "h": 0.023756
+          },
+          "audio": "library/audio/75dd35575ecfdca9f30b65d5fb55cce2d214a1dec05076324fa9878710bbe7ca.mp3",
+          "audioName": "raz_timeforbed_le05_p7_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-time-for-bed-64d33ba1/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1295203,
+            "y": 0.636872,
+            "w": 0.017562,
+            "h": 0.027149
+          },
+          "audio": "library/audio/dd4be6b008a4f9428935624065f975a4bf66927529bf46ede3fd0d0dd09e7a63.mp3",
+          "audioName": "raz_timeforbed_le05_p8_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-time-for-bed-64d33ba1/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1229344,
+            "y": 0.6334783,
+            "w": 0.0204891,
+            "h": 0.0260185
+          },
+          "audio": "library/audio/606bfe17a94b3e334011763a56292b487c50d02f79ed6a23e0861b26ff10d47e.mp3",
+          "audioName": "raz_timeforbed_le05_p9_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-time-for-bed-64d33ba1/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1229344,
+            "y": 0.6357407,
+            "w": 0.0197573,
+            "h": 0.0282802
+          },
+          "audio": "library/audio/fba7c51b6408e7ee311a12cbd9c866f866cc0ee02611b273bf03d27f1732b2fa.mp3",
+          "audioName": "raz_timeforbed_le05_p10_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-time-for-bed-64d33ba1/pages/011.webp",
+      "hotspots": [],
+      "unsupportedMedia": [
+        {
+          "type": "unsupported-swf",
+          "pdfPage": 11,
+          "annotation": 0,
+          "assets": [
+            "rk_000029_listen.swf"
+          ]
+        }
+      ],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [
+    {
+      "type": "unsupported-swf",
+      "pdfPage": 11,
+      "annotation": 0,
+      "assets": [
+        "rk_000029_listen.swf"
+      ]
+    }
+  ],
+  "fullAudio": "library/audio/5f1a8f3db5bd35ec1e801701d79fb07be744f37926c2330c2576ef29439fcbbc.mp3",
+  "fullAudioName": "Time For Bed.mp3",
+  "cover": "library/books/e-time-for-bed-64d33ba1/cover.webp"
+}

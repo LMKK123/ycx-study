@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "e-a-sweet-tale-efaf38a3",
+  "title": "A Sweet Tale",
+  "level": "E",
+  "revision": "692d55de665156762ba68bf5fe5769b8fcaf7002546b0d6f858b6cea47d5ff15",
+  "source": "E.PDF/A Sweet Tale.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-a-sweet-tale-efaf38a3/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1643816,
+            "y": 0.118776,
+            "w": 0.0314775,
+            "h": 0.0169688
+          },
+          "audio": "library/audio/506eec252de73e5c972d172fe53d2c55dc082e96aa35e2bef8ebb04f77980e5c.mp3",
+          "audioName": "raz_asweettale_le39_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-a-sweet-tale-efaf38a3/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.1521401,
+            "y": 0.0667396,
+            "w": 0.0262319,
+            "h": 0.0181042
+          },
+          "audio": "library/audio/506eec252de73e5c972d172fe53d2c55dc082e96aa35e2bef8ebb04f77980e5c.mp3",
+          "audioName": "raz_asweettale_le39_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-a-sweet-tale-efaf38a3/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.5088833,
+            "y": 0.8540687,
+            "w": 0.0262311,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/50c3f4b6a512abd8e1f8ca38069e4b7976d312105cadd25dbf906b2168d8447f.mp3",
+          "audioName": "raz_asweettale_le39_p3_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-a-sweet-tale-efaf38a3/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.6470338,
+            "y": 0.8529375,
+            "w": 0.0279799,
+            "h": 0.0169682
+          },
+          "audio": "library/audio/6fcc6d139be883198ae0a4658b0e98335a0716db81f72a6de13d9a1ca0fdb666.mp3",
+          "audioName": "raz_asweettale_le39_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-a-sweet-tale-efaf38a3/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.4022101,
+            "y": 0.8574625,
+            "w": 0.0297287,
+            "h": 0.0169682
+          },
+          "audio": "library/audio/39faf35c50234a16222809173d4a9fe0eed67848b28cd6e9629ef7a5b86eef44.mp3",
+          "audioName": "raz_asweettale_le39_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-a-sweet-tale-efaf38a3/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.4826522,
+            "y": 0.8552,
+            "w": 0.0279799,
+            "h": 0.0169682
+          },
+          "audio": "library/audio/98ef980b40e63ed041d400b67810e0b2fee6f6c0e5e2c602c276d9321b223f3d.mp3",
+          "audioName": "raz_asweettale_le39_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-a-sweet-tale-efaf38a3/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.573587,
+            "y": 0.8529375,
+            "w": 0.0279799,
+            "h": 0.0169682
+          },
+          "audio": "library/audio/3c8dc9fa3da4dd5b852ae64f3c483e3e708efe727e1e700f958740ecf6531d55.mp3",
+          "audioName": "raz_asweettale_le39_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-a-sweet-tale-efaf38a3/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.5158784,
+            "y": 0.8518062,
+            "w": 0.0279799,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/be9c0cbf60e4278edbdfe32e3af11e1189d508b19c95895012a6e02ad975554c.mp3",
+          "audioName": "raz_asweettale_le39_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-a-sweet-tale-efaf38a3/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.5700894,
+            "y": 0.8529375,
+            "w": 0.0297287,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/43364b930424a1a4d43f543b652183c6aaaa26102b4195f1ae36f0c01c0bbebc.mp3",
+          "audioName": "raz_asweettale_le39_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-a-sweet-tale-efaf38a3/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.5858285,
+            "y": 0.8540687,
+            "w": 0.0279799,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/bd6618ea4261c5e2841af784b1c61f5af1dcc42dd92f30b39d951558c3e16e31.mp3",
+          "audioName": "raz_asweettale_le39_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-a-sweet-tale-efaf38a3/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.8219082,
+            "y": 0.8280505,
+            "w": 0.0262319,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/1e54d95ae4a00bca9b54073f064b4e859fc40260772136b459f4678e64d0cb1c.mp3",
+          "audioName": "raz_asweettale_le39_p11_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-a-sweet-tale-efaf38a3/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.393467,
+            "y": 0.8540687,
+            "w": 0.0297287,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/8e23ecf86b83da4befdd76091d9297df1fb4d2d5d58cd7bc35a2db9ba3b53deb.mp3",
+          "audioName": "raz_asweettale_le39_p12_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-a-sweet-tale-efaf38a3/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/d0dc67b610885894a930d82765e6153994a3dbbc7921d59de4ee09c411162d92.mp3",
+  "fullAudioName": "A Sweet Tale.mp3",
+  "cover": "library/books/e-a-sweet-tale-efaf38a3/cover.webp"
+}

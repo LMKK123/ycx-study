@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 1,
+  "id": "e-the-four-seasons-da1283ea",
+  "title": "The Four Seasons",
+  "level": "E",
+  "revision": "4f4d13433a01781eaa7b272086f19f5dccdf328d477a25c711710d91893b41d6",
+  "source": "E.PDF/The Four Seasons.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-the-four-seasons-da1283ea/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1661304,
+            "y": 0.1210417,
+            "w": 0.0367238,
+            "h": 0.0271458
+          },
+          "audio": "library/audio/bdc310795935529de6ea23b487e02ec9d5d8eb59adfe10600bb52de829eefcfd.mp3",
+          "audioName": "raz_fourseasons_le14_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-the-four-seasons-da1283ea/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.1871151,
+            "y": 0.067875,
+            "w": 0.034975,
+            "h": 0.0214896
+          },
+          "audio": "library/audio/bdc310795935529de6ea23b487e02ec9d5d8eb59adfe10600bb52de829eefcfd.mp3",
+          "audioName": "raz_fourseasons_le14_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-the-four-seasons-da1283ea/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1276578,
+            "y": 0.8178698,
+            "w": 0.0384726,
+            "h": 0.0248865
+          },
+          "audio": "library/audio/badb900dcc4d50bf5583ca66be2f70288314e9584f39cb1463b98db5cf420b6e.mp3",
+          "audioName": "raz_fourseasons_le14_p3_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-the-four-seasons-da1283ea/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1398994,
+            "y": 0.7149292,
+            "w": 0.0332262,
+            "h": 0.022624
+          },
+          "audio": "library/audio/542756a798b153ec03c7ab55cb8d1fbbd2f6525d3ff22e41ba7581de0960b388.mp3",
+          "audioName": "raz_fourseasons_le14_p4_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-the-four-seasons-da1283ea/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1311554,
+            "y": 0.7703583,
+            "w": 0.0297287,
+            "h": 0.0214932
+          },
+          "audio": "library/audio/9248035094d10c8d907b0a9a3e571f7be98c65706aaf893b867559c7eda8668b.mp3",
+          "audioName": "raz_fourseasons_le14_p5_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-the-four-seasons-da1283ea/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1433969,
+            "y": 0.6628932,
+            "w": 0.0314775,
+            "h": 0.022624
+          },
+          "audio": "library/audio/c7c72f645fea05a13bc26fd6a585c5d3d8e941db59560ce95218ea75a0d67cc3.mp3",
+          "audioName": "raz_fourseasons_le14_p6_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-the-four-seasons-da1283ea/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1329042,
+            "y": 0.7680964,
+            "w": 0.034975,
+            "h": 0.0248865
+          },
+          "audio": "library/audio/8d2db8aa9409cb5c3d3d983f934e7a0ca4593d93a2b922519b7ad9e444f5c559.mp3",
+          "audioName": "raz_fourseasons_le14_p7_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-the-four-seasons-da1283ea/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.134653,
+            "y": 0.6628932,
+            "w": 0.0332262,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/0220ca0d1cb831fbe051483f7bc7fecad274b2dbb53c25716de0da04361865f1.mp3",
+          "audioName": "raz_fourseasons_le14_p8_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-the-four-seasons-da1283ea/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1317915,
+            "y": 0.768426,
+            "w": 0.0427432,
+            "h": 0.0230417
+          },
+          "audio": "library/audio/d7a0b23fb7d33a89a76ac95b4f8f4e6429036e0ce6efae3530d82c965986ac43.mp3",
+          "audioName": "raz_fourseasons_le14_p9_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-the-four-seasons-da1283ea/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1496014,
+            "y": 0.7200396,
+            "w": 0.0338382,
+            "h": 0.0218891
+          },
+          "audio": "library/audio/121dcb53869ff095205d2053db886687d5bb262b2e7da63e306cd9f35f9952f3.mp3",
+          "audioName": "raz_fourseasons_le14_p10_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-the-four-seasons-da1283ea/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.1371345,
+            "y": 0.7165833,
+            "w": 0.0391812,
+            "h": 0.0230411
+          },
+          "audio": "library/audio/3137ee014a0c55dee6fabb4c0c430ef8dfad26066cfffe7f415ded91aefa8290.mp3",
+          "audioName": "raz_fourseasons_le14_p11_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-the-four-seasons-da1283ea/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.1496014,
+            "y": 0.7592099,
+            "w": 0.0391812,
+            "h": 0.0230411
+          },
+          "audio": "library/audio/58e253d807f40ddd01e835df028d7ef52f59b12f15c9081c1d8093c261b70d89.mp3",
+          "audioName": "raz_fourseasons_le14_p12_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-the-four-seasons-da1283ea/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [
+        {
+          "type": "unsupported-swf",
+          "pdfPage": 13,
+          "annotation": 0,
+          "assets": [
+            "rk_000623_listen.swf"
+          ]
+        }
+      ],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [
+    {
+      "type": "unsupported-swf",
+      "pdfPage": 13,
+      "annotation": 0,
+      "assets": [
+        "rk_000623_listen.swf"
+      ]
+    }
+  ],
+  "fullAudio": "library/audio/7920d238c99d2c23722ee85b76d7c9567b46c14b9ac92fb31cc97713a15fb03d.mp3",
+  "fullAudioName": "The Four Seasons.mp3",
+  "cover": "library/books/e-the-four-seasons-da1283ea/cover.webp"
+}

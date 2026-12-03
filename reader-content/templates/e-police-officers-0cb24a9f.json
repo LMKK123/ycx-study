@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "bookId": "e-police-officers-0cb24a9f",
+  "title": "Police Officers",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-police-officers-0cb24a9f/pages/001.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p001-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1975734,
+            "y": 0.1821256,
+            "w": 0.017562,
+            "h": 0.0237552
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-police-officers-0cb24a9f/pages/002.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p002-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2005,
+            "y": 0.0904992,
+            "w": 0.0168307,
+            "h": 0.023752
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p003",
+      "imagePath": "public/raz-reader/library/books/e-police-officers-0cb24a9f/pages/003.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p003-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.0885422,
+            "y": 0.3337077,
+            "w": 0.0146349,
+            "h": 0.0260177
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-police-officers-0cb24a9f/pages/004.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p004-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1507411,
+            "y": 0.51357,
+            "w": 0.017562,
+            "h": 0.0294114
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-police-officers-0cb24a9f/pages/005.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p005-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.0863469,
+            "y": 0.306558,
+            "w": 0.0160984,
+            "h": 0.0260185
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-police-officers-0cb24a9f/pages/006.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p006-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1265932,
+            "y": 0.6515781,
+            "w": 0.0168302,
+            "h": 0.027149
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-police-officers-0cb24a9f/pages/007.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p007-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1397646,
+            "y": 0.4988647,
+            "w": 0.0168307,
+            "h": 0.0248865
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-police-officers-0cb24a9f/pages/008.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p008-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1478141,
+            "y": 0.77488,
+            "w": 0.0153667,
+            "h": 0.0248865
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-police-officers-0cb24a9f/pages/009.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p009-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1163484,
+            "y": 0.5588188,
+            "w": 0.0182943,
+            "h": 0.0237552
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-police-officers-0cb24a9f/pages/010.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p010-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1243979,
+            "y": 0.5735242,
+            "w": 0.0182938,
+            "h": 0.0248865
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-police-officers-0cb24a9f/pages/011.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p011-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.117812,
+            "y": 0.6346095,
+            "w": 0.016099,
+            "h": 0.0248873
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-police-officers-0cb24a9f/pages/012.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p012-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1251297,
+            "y": 0.7285,
+            "w": 0.017562,
+            "h": 0.023756
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

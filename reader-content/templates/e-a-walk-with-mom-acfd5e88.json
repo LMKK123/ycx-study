@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "bookId": "e-a-walk-with-mom-acfd5e88",
+  "title": "A Walk With Mom",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-a-walk-with-mom-acfd5e88/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "A Walk With Mom",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1975309,
+            "y": 0.1423611,
+            "w": 0.5099302,
+            "h": 0.1548611
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-a-walk-with-mom-acfd5e88/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "A Walk With Mom",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1969941,
+            "y": 0.0638889,
+            "w": 0.589372,
+            "h": 0.1545139
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p003",
+      "imagePath": "public/raz-reader/library/books/e-a-walk-with-mom-acfd5e88/pages/003.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p003-aligned-03",
+          "english": "Sam and Mom took a walk on Mother's Day. Spring was in the air. Summer was not far behind.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.7107639,
+            "w": 0.6596887,
+            "h": 0.1725694
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-a-walk-with-mom-acfd5e88/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "\"What is that?\" he asked. \"A wild rose,\" she said.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1282877,
+            "y": 0.8086806,
+            "w": 0.5797101,
+            "h": 0.0767361
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-a-walk-with-mom-acfd5e88/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "\"What is that?\" he asked. \"A wild turkey,\" she said.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1175523,
+            "y": 0.8086806,
+            "w": 0.5797101,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-a-walk-with-mom-acfd5e88/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "\"What is that?\" he asked. \"A wild plum tree,\" she said.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.129898,
+            "y": 0.8086806,
+            "w": 0.6382179,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-a-walk-with-mom-acfd5e88/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "\"What is that?\" he asked. \"A wild mushroom,\" she said.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1175523,
+            "y": 0.8086806,
+            "w": 0.6586151,
+            "h": 0.0767361
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-a-walk-with-mom-acfd5e88/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "\"What is that?\" he asked. \"A wild horse,\" she said.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1282877,
+            "y": 0.8086806,
+            "w": 0.5797101,
+            "h": 0.0767361
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-a-walk-with-mom-acfd5e88/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "\"What is that?\" he asked. \"A wild strawberry,\" she said.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1175523,
+            "y": 0.8086806,
+            "w": 0.668277,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-a-walk-with-mom-acfd5e88/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "Sam picked the ripe, red fruit. \"Happy Mother's Day,\" he said.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1223833,
+            "y": 0.8086806,
+            "w": 0.7133655,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-a-walk-with-mom-acfd5e88/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "Mom smiled and popped the strawberry in her mouth.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.129898,
+            "y": 0.809375,
+            "w": 0.6768653,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-a-walk-with-mom-acfd5e88/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "She closed her eyes. \"It tastes like summer,\" she said.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1223833,
+            "y": 0.8086806,
+            "w": 0.7305421,
+            "h": 0.0767361
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

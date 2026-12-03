@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-all-kinds-of-musical-instruments-33b10f8e",
+  "title": "All Kinds of Musical Instruments",
+  "level": "E",
+  "revision": "6431963e839cca9bd99dfcbfb9ce5d97e9976eae94e7b7fea046e5c7af6c2ef3",
+  "imageRevision": "0a30030ca3e10eb41ab5fc408f7cbda31f0c40167b7f511fecd13adc4e65991e",
+  "source": "All Kinds of Musical Instruments.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.1733763,
+            "y": 0.1138889,
+            "w": 0.6188943,
+            "h": 0.2190972
+          },
+          "audio": "library/audio/d5199f0c4fd062ff65b3fbfd93a3dc9e69532423c98d5a2c7860b99926a1b28c.mp3",
+          "audioName": "All Kinds of Musical Instruments.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 3.19,
+          "text": "All Kinds of Musical Instruments"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.1851852,
+            "y": 0.0875,
+            "w": 0.6167472,
+            "h": 0.2138889
+          },
+          "audio": "library/audio/d5199f0c4fd062ff65b3fbfd93a3dc9e69532423c98d5a2c7860b99926a1b28c.mp3",
+          "audioName": "All Kinds of Musical Instruments.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 3.19,
+          "text": "All Kinds of Musical Instruments"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.1551261,
+            "y": 0.7732639,
+            "w": 0.6092324,
+            "h": 0.1177083
+          },
+          "audio": "library/audio/d5199f0c4fd062ff65b3fbfd93a3dc9e69532423c98d5a2c7860b99926a1b28c.mp3",
+          "audioName": "All Kinds of Musical Instruments.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 7.4,
+          "end": 15.92,
+          "text": "Focus Question What are some different ways to play musical instruments?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.7107639,
+            "w": 0.6505636,
+            "h": 0.1805556
+          },
+          "audio": "library/audio/d5199f0c4fd062ff65b3fbfd93a3dc9e69532423c98d5a2c7860b99926a1b28c.mp3",
+          "audioName": "All Kinds of Musical Instruments.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 15.92,
+          "end": 25.51,
+          "text": "There are four main groups of instruments. There are many kinds of instruments in each group."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.809375,
+            "w": 0.6731079,
+            "h": 0.0739583
+          },
+          "audio": "library/audio/d5199f0c4fd062ff65b3fbfd93a3dc9e69532423c98d5a2c7860b99926a1b28c.mp3",
+          "audioName": "All Kinds of Musical Instruments.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 25.51,
+          "end": 29.66,
+          "text": "harp These instruments use strings to make sounds."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.8076389,
+            "w": 0.610306,
+            "h": 0.0881944
+          },
+          "audio": "library/audio/d5199f0c4fd062ff65b3fbfd93a3dc9e69532423c98d5a2c7860b99926a1b28c.mp3",
+          "audioName": "All Kinds of Musical Instruments.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 29.66,
+          "end": 33.95,
+          "text": "Use a bow or your fingers to play them."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8090278,
+            "w": 0.7139023,
+            "h": 0.0822917
+          },
+          "audio": "library/audio/d5199f0c4fd062ff65b3fbfd93a3dc9e69532423c98d5a2c7860b99926a1b28c.mp3",
+          "audioName": "All Kinds of Musical Instruments.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 33.95,
+          "end": 39.11,
+          "text": "These instruments use air from your mouth to make sounds."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1320451,
+            "y": 0.8583333,
+            "w": 0.6629093,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/d5199f0c4fd062ff65b3fbfd93a3dc9e69532423c98d5a2c7860b99926a1b28c.mp3",
+          "audioName": "All Kinds of Musical Instruments.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 39.11,
+          "end": 41.89,
+          "text": "Blow into them to play them."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.809375,
+            "w": 0.6929683,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/d5199f0c4fd062ff65b3fbfd93a3dc9e69532423c98d5a2c7860b99926a1b28c.mp3",
+          "audioName": "All Kinds of Musical Instruments.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 41.89,
+          "end": 47.33,
+          "text": "trumpet These instruments use moving air and lips to make sounds."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.129898,
+            "y": 0.809375,
+            "w": 0.4589372,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/d5199f0c4fd062ff65b3fbfd93a3dc9e69532423c98d5a2c7860b99926a1b28c.mp3",
+          "audioName": "All Kinds of Musical Instruments.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 47.33,
+          "end": 51.21,
+          "text": "Make your lips buzz to play them."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.809375,
+            "w": 0.6419753,
+            "h": 0.0739583
+          },
+          "audio": "library/audio/d5199f0c4fd062ff65b3fbfd93a3dc9e69532423c98d5a2c7860b99926a1b28c.mp3",
+          "audioName": "All Kinds of Musical Instruments.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 51.21,
+          "end": 55.94,
+          "text": "bongo drums These instruments use sticks or hands to make sounds."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.8583333,
+            "w": 0.5147611,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/d5199f0c4fd062ff65b3fbfd93a3dc9e69532423c98d5a2c7860b99926a1b28c.mp3",
+          "audioName": "All Kinds of Musical Instruments.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 55.94,
+          "end": 59.1,
+          "text": "Hit them to play them."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.809375,
+            "w": 0.582394,
+            "h": 0.0739583
+          },
+          "audio": "library/audio/d5199f0c4fd062ff65b3fbfd93a3dc9e69532423c98d5a2c7860b99926a1b28c.mp3",
+          "audioName": "All Kinds of Musical Instruments.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 59.1,
+          "end": 63.08,
+          "text": "You can play instruments to make music!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.1663983,
+            "y": 0.3208333,
+            "w": 0.675255,
+            "h": 0.4329861
+          },
+          "audio": "library/audio/d5199f0c4fd062ff65b3fbfd93a3dc9e69532423c98d5a2c7860b99926a1b28c.mp3",
+          "audioName": "All Kinds of Musical Instruments.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 63.08,
+          "end": 89.24,
+          "text": "All Kinds of Musical Instruments Connections Writing and Art If you could play any musical instrument, which instrument would you play and why? Draw a picture and write about it. Math What shapes do you see when looking at the musical instruments in this book? Share your answers with a partner. A-z"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/d5199f0c4fd062ff65b3fbfd93a3dc9e69532423c98d5a2c7860b99926a1b28c.mp3",
+  "fullAudioName": "All Kinds of Musical Instruments.mp3",
+  "cover": "library/books/e-all-kinds-of-musical-instruments-33b10f8e/cover.webp"
+}

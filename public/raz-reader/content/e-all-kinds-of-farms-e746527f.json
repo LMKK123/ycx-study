@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "bookId": "e-all-kinds-of-farms-e746527f",
+  "pages": [
+    {
+      "pageId": "p001",
+      "segments": [
+        {
+          "hotspotId": "p001-a001",
+          "english": "All Kinds of Farms",
+          "chinese": "各种各样的农场",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "segments": [
+        {
+          "hotspotId": "p002-a001",
+          "english": "All Kinds of Farms",
+          "chinese": "各种各样的农场",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "segments": [
+        {
+          "hotspotId": "p004-a001",
+          "english": "Cows live on farms. Milk comes from cows. People drink milk.",
+          "chinese": "奶牛生活在农场里。牛奶来自奶牛。人们喝牛奶。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "segments": [
+        {
+          "hotspotId": "p005-a001",
+          "english": "People make cheese and butter from milk.",
+          "chinese": "人们用牛奶制作奶酪和黄油。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "segments": [
+        {
+          "hotspotId": "p006-a001",
+          "english": "Sheep live on farms. Wool comes from sheep. People make clothes from wool.",
+          "chinese": "绵羊生活在农场里。羊毛来自绵羊。人们用羊毛做衣服。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "segments": [
+        {
+          "hotspotId": "p007-a001",
+          "english": "Chickens live on farms. Eggs come from chickens. People eat eggs for breakfast.",
+          "chinese": "鸡生活在农场里。鸡蛋来自鸡。人们早餐吃鸡蛋。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "segments": [
+        {
+          "hotspotId": "p008-a001",
+          "english": "Apples grow on farms. People eat apples.",
+          "chinese": "苹果生长在农场里。人们吃苹果。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "segments": [
+        {
+          "hotspotId": "p009-a001",
+          "english": "Other fruits grow on farms, too. People eat fruits.",
+          "chinese": "其他水果也生长在农场里。人们吃水果。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "segments": [
+        {
+          "hotspotId": "p010-a001",
+          "english": "Sugarcane grows on farms. Sugar comes from sugarcane. Sugar makes foods sweet.",
+          "chinese": "甘蔗生长在农场里。糖来自甘蔗。糖使食物变甜。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "segments": [
+        {
+          "hotspotId": "p011-a001",
+          "english": "Cotton grows on farms. People use cotton to make clothing. Shirts, pants, and socks are made from cotton.",
+          "chinese": "棉花生长在农场里。人们用棉花制作衣物。衬衫、裤子和袜子都是棉花做的。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "segments": [
+        {
+          "hotspotId": "p012-a001",
+          "english": "What did you use today that came from a farm?",
+          "chinese": "你今天用过的什么东西来自农场？",
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

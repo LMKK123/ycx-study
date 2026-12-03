@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "bookId": "e-doctor-jen-bb039138",
+  "title": "Doctor Jen",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-doctor-jen-bb039138/pages/001.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p001-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2107448,
+            "y": 0.2024871,
+            "w": 0.0139031,
+            "h": 0.022624
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-doctor-jen-bb039138/pages/002.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p002-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2034271,
+            "y": 0.1097262,
+            "w": 0.016099,
+            "h": 0.0214976
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p003",
+      "imagePath": "public/raz-reader/library/books/e-doctor-jen-bb039138/pages/003.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p003-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1200073,
+            "y": 0.6549718,
+            "w": 0.0153672,
+            "h": 0.0214928
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-doctor-jen-bb039138/pages/004.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p004-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309839,
+            "y": 0.6538406,
+            "w": 0.0139031,
+            "h": 0.022624
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-doctor-jen-bb039138/pages/005.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p005-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1207391,
+            "y": 0.6572343,
+            "w": 0.0160984,
+            "h": 0.022624
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-doctor-jen-bb039138/pages/006.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p006-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1287885,
+            "y": 0.6549718,
+            "w": 0.0160984,
+            "h": 0.0237552
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-doctor-jen-bb039138/pages/007.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p007-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1207391,
+            "y": 0.6504469,
+            "w": 0.0160984,
+            "h": 0.0248865
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-doctor-jen-bb039138/pages/008.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p008-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1258615,
+            "y": 0.6583655,
+            "w": 0.0160984,
+            "h": 0.0237552
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-doctor-jen-bb039138/pages/009.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p009-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1185438,
+            "y": 0.7285,
+            "w": 0.016099,
+            "h": 0.0248873
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-doctor-jen-bb039138/pages/010.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p010-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1280568,
+            "y": 0.5056514,
+            "w": 0.0160984,
+            "h": 0.0214936
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

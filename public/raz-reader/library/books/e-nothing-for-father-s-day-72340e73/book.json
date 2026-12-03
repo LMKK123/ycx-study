@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "id": "e-nothing-for-father-s-day-72340e73",
+  "title": "Nothing for Father's Day",
+  "level": "E",
+  "revision": "e5e2aa57e77d0fd70a4a289a718aef9d9aa97538d9a4ad58e4d886dc7930402a",
+  "source": "E.PDF/Nothing for Father's Day.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-nothing-for-father-s-day-72340e73/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1156167,
+            "y": 0.1674155,
+            "w": 0.0139036,
+            "h": 0.0203623
+          },
+          "audio": "library/audio/ae0f4f763d4eeb600a33e766e0a389a0838af16df708646c6a0d33909b6d78e3.mp3",
+          "audioName": "raz_nothingforfathersday_le10_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-nothing-for-father-s-day-72340e73/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.1141536,
+            "y": 0.0927617,
+            "w": 0.0146349,
+            "h": 0.0192271
+          },
+          "audio": "library/audio/ae0f4f763d4eeb600a33e766e0a389a0838af16df708646c6a0d33909b6d78e3.mp3",
+          "audioName": "raz_nothingforfathersday_le10_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-nothing-for-father-s-day-72340e73/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1207391,
+            "y": 0.614248,
+            "w": 0.0146354,
+            "h": 0.0214928
+          },
+          "audio": "library/audio/f0e2c5fcd30db92514032c8312f9d226f58e1bbe3b8baf6a9d962f9b1ac7776d.mp3",
+          "audioName": "raz_nothingforfathersday_le10_p3_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-nothing-for-father-s-day-72340e73/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.127325,
+            "y": 0.6289541,
+            "w": 0.0160984,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/a5d481a5464b2a65ffa731ce334e9463d713dbe0b11bf71e6f5cc792b4e882d7.mp3",
+          "audioName": "raz_nothingforfathersday_le10_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-nothing-for-father-s-day-72340e73/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1222026,
+            "y": 0.6346095,
+            "w": 0.0146349,
+            "h": 0.0226248
+          },
+          "audio": "library/audio/0792cd3115c495c224debdc14e87f8bfe42a0e12f029904c21aa35b98039135c.mp3",
+          "audioName": "raz_nothingforfathersday_le10_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-nothing-for-father-s-day-72340e73/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1295203,
+            "y": 0.6334783,
+            "w": 0.0160984,
+            "h": 0.023756
+          },
+          "audio": "library/audio/ee9d1ae2c8383035e368eeb4a90a339cd77737a7834c78103ea4c609502ffea9.mp3",
+          "audioName": "raz_nothingforfathersday_le10_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-nothing-for-father-s-day-72340e73/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1236661,
+            "y": 0.6357407,
+            "w": 0.0160984,
+            "h": 0.023756
+          },
+          "audio": "library/audio/b6d81cd1f302b6aadd888dc99a541cd268ac20c3adaed32cb6e44758ac9fc9c9.mp3",
+          "audioName": "raz_nothingforfathersday_le10_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-nothing-for-father-s-day-72340e73/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1302521,
+            "y": 0.7092697,
+            "w": 0.0160984,
+            "h": 0.0248865
+          },
+          "audio": "library/audio/83c49184fcc8010ce354546bf8018acdc7967525b7a4167f8086b69312c164ce.mp3",
+          "audioName": "raz_nothingforfathersday_le10_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-nothing-for-father-s-day-72340e73/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1185438,
+            "y": 0.6357407,
+            "w": 0.0153672,
+            "h": 0.0248873
+          },
+          "audio": "library/audio/452f2aa274e8d83508001f1bbea8ba3ac0f7b9d20f769cb39f7116e2f5e6a523.mp3",
+          "audioName": "raz_nothingforfathersday_le10_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-nothing-for-father-s-day-72340e73/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1295203,
+            "y": 0.701351,
+            "w": 0.017562,
+            "h": 0.0248873
+          },
+          "audio": "library/audio/71b2bb36cca070f7a0379f9fe284f9d92d9be4189278e6e9b5a9a5615ce5ea7b.mp3",
+          "audioName": "raz_nothingforfathersday_le10_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-nothing-for-father-s-day-72340e73/pages/011.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/9172ac1a8bd3cddc1ae33ff00f99a8ffc28428ae2f0db3ed181917b2b0a516e6.mp3",
+  "fullAudioName": "Nothing for Father's Day.mp3",
+  "cover": "library/books/e-nothing-for-father-s-day-72340e73/cover.webp"
+}

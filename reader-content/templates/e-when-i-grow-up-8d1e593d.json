@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "bookId": "e-when-i-grow-up-8d1e593d",
+  "title": "When I Grow Up",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-when-i-grow-up-8d1e593d/pages/001.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p001-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1695297,
+            "y": 0.1850564,
+            "w": 0.017562,
+            "h": 0.0237585
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-when-i-grow-up-8d1e593d/pages/002.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p002-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1712302,
+            "y": 0.113124,
+            "w": 0.0168302,
+            "h": 0.023752
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p003",
+      "imagePath": "public/raz-reader/library/books/e-when-i-grow-up-8d1e593d/pages/003.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p003-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1058802,
+            "y": 0.6696771,
+            "w": 0.0182937,
+            "h": 0.0248865
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-when-i-grow-up-8d1e593d/pages/004.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p004-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1156167,
+            "y": 0.5984106,
+            "w": 0.0168307,
+            "h": 0.023756
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-when-i-grow-up-8d1e593d/pages/005.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p005-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1031771,
+            "y": 0.596149,
+            "w": 0.0168302,
+            "h": 0.0260177
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-when-i-grow-up-8d1e593d/pages/006.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p006-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1141536,
+            "y": 0.5950177,
+            "w": 0.0190255,
+            "h": 0.0248865
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-when-i-grow-up-8d1e593d/pages/007.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p007-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1053724,
+            "y": 0.6708084,
+            "w": 0.0182937,
+            "h": 0.0237552
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-when-i-grow-up-8d1e593d/pages/008.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p008-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1134219,
+            "y": 0.5904928,
+            "w": 0.0182937,
+            "h": 0.0248865
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-when-i-grow-up-8d1e593d/pages/009.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p009-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1053724,
+            "y": 0.5882303,
+            "w": 0.0160984,
+            "h": 0.0248865
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-when-i-grow-up-8d1e593d/pages/010.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p010-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1134219,
+            "y": 0.5882303,
+            "w": 0.0190255,
+            "h": 0.0237552
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

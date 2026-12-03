@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "id": "e-tiny-tugboat-24689106",
+  "title": "Tiny Tugboat",
+  "level": "E",
+  "revision": "5ce993f400be047de428cfc20b07ba25060b1824c41d0156c91eeb48c6e2576d",
+  "imageRevision": "e24bd84c6a715464c6c02225537e9b1dfd55c1477a47d56b3eed747045cd8319",
+  "source": "Tiny Tugboat.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-tiny-tugboat-24689106/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.2742888,
+            "y": 0.7267361,
+            "w": 0.5931294,
+            "h": 0.0864583
+          },
+          "audio": "library/audio/8b135d08f78b6fb1118d3225e9bc1b6ef1bab8452dcf54b04c626068d51faa8a.mp3",
+          "audioName": "Tiny Tugboat.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 1.35,
+          "text": "Tiny Tugboat"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-tiny-tugboat-24689106/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.2324208,
+            "y": 0.065625,
+            "w": 0.4793344,
+            "h": 0.1770833
+          },
+          "audio": "library/audio/8b135d08f78b6fb1118d3225e9bc1b6ef1bab8452dcf54b04c626068d51faa8a.mp3",
+          "audioName": "Tiny Tugboat.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 1.35,
+          "text": "Tiny Tugboat"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-tiny-tugboat-24689106/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-aligned-03",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.7597222,
+            "w": 0.5990338,
+            "h": 0.1315972
+          },
+          "audio": "library/audio/8b135d08f78b6fb1118d3225e9bc1b6ef1bab8452dcf54b04c626068d51faa8a.mp3",
+          "audioName": "Tiny Tugboat.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 3 页原音",
+          "start": 8.66,
+          "end": 16.81,
+          "text": "Ships and boats are stuck in the bay! cry •"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-tiny-tugboat-24689106/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1234568,
+            "y": 0.8086806,
+            "w": 0.7273215,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/8b135d08f78b6fb1118d3225e9bc1b6ef1bab8452dcf54b04c626068d51faa8a.mp3",
+          "audioName": "Tiny Tugboat.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 16.81,
+          "end": 24.2,
+          "text": "\"I can help!\" says Tiny Tugboat. Tiny Tugboat goes to work."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-tiny-tugboat-24689106/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.7111111,
+            "w": 0.6044015,
+            "h": 0.171875
+          },
+          "audio": "library/audio/8b135d08f78b6fb1118d3225e9bc1b6ef1bab8452dcf54b04c626068d51faa8a.mp3",
+          "audioName": "Tiny Tugboat.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 24.2,
+          "end": 33.29,
+          "text": "Tiny Tugboat pulls out a sailboat. The other ships and boats are still stuck."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-tiny-tugboat-24689106/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.7111111,
+            "w": 0.6044015,
+            "h": 0.1722222
+          },
+          "audio": "library/audio/8b135d08f78b6fb1118d3225e9bc1b6ef1bab8452dcf54b04c626068d51faa8a.mp3",
+          "audioName": "Tiny Tugboat.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 33.29,
+          "end": 43.15,
+          "text": "Tiny Tugboat pulls out a motorboat. The other ships and boats are still stuck."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-tiny-tugboat-24689106/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.7111111,
+            "w": 0.6044015,
+            "h": 0.171875
+          },
+          "audio": "library/audio/8b135d08f78b6fb1118d3225e9bc1b6ef1bab8452dcf54b04c626068d51faa8a.mp3",
+          "audioName": "Tiny Tugboat.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 43.15,
+          "end": 52.85,
+          "text": "Tiny Tugboat pulls out a fishing boat. The other ships and boats are still stuck."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-tiny-tugboat-24689106/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.7111111,
+            "w": 0.6044015,
+            "h": 0.1722222
+          },
+          "audio": "library/audio/8b135d08f78b6fb1118d3225e9bc1b6ef1bab8452dcf54b04c626068d51faa8a.mp3",
+          "audioName": "Tiny Tugboat.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 52.85,
+          "end": 62.86,
+          "text": "Tiny Tugboat pulls out a cruise ship. The other ships and boats are still stuck."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-tiny-tugboat-24689106/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.7111111,
+            "w": 0.6044015,
+            "h": 0.171875
+          },
+          "audio": "library/audio/8b135d08f78b6fb1118d3225e9bc1b6ef1bab8452dcf54b04c626068d51faa8a.mp3",
+          "audioName": "Tiny Tugboat.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 62.86,
+          "end": 72.24,
+          "text": "Tiny Tugboat pulls out a pirate ship. The other ships and boats are still stuck."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-tiny-tugboat-24689106/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.809375,
+            "w": 0.5061728,
+            "h": 0.0739583
+          },
+          "audio": "library/audio/8b135d08f78b6fb1118d3225e9bc1b6ef1bab8452dcf54b04c626068d51faa8a.mp3",
+          "audioName": "Tiny Tugboat.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 72.24,
+          "end": 76.59,
+          "text": "Tiny Tugboat pulls out a submarine."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-tiny-tugboat-24689106/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.52657,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/8b135d08f78b6fb1118d3225e9bc1b6ef1bab8452dcf54b04c626068d51faa8a.mp3",
+          "audioName": "Tiny Tugboat.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 76.59,
+          "end": 80.32,
+          "text": "All the ships and boats are finally free!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-tiny-tugboat-24689106/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1239936,
+            "y": 0.8086806,
+            "w": 0.47343,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/8b135d08f78b6fb1118d3225e9bc1b6ef1bab8452dcf54b04c626068d51faa8a.mp3",
+          "audioName": "Tiny Tugboat.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 80.32,
+          "end": 83.82,
+          "text": "\"I need a nap!\" says Tiny Tugboat."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-tiny-tugboat-24689106/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/8b135d08f78b6fb1118d3225e9bc1b6ef1bab8452dcf54b04c626068d51faa8a.mp3",
+  "fullAudioName": "Tiny Tugboat.mp3",
+  "cover": "library/books/e-tiny-tugboat-24689106/cover.webp"
+}

@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "bookId": "e-the-class-pet-3a494cde",
+  "title": "The Class Pet",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-the-class-pet-3a494cde/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "The Class Pet",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.215781,
+            "y": 0.1225694,
+            "w": 0.554482,
+            "h": 0.1545139
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-the-class-pet-3a494cde/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "The Class Pet",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.215781,
+            "y": 0.0621528,
+            "w": 0.554482,
+            "h": 0.1545139
+          },
+          "chunks": []
+        },
+        {
+          "hotspotId": "p002-aligned-03",
+          "english": "Focus Question How do Kate and Kat help their class?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2818035,
+            "y": 0.7527778,
+            "w": 0.4229737,
+            "h": 0.1177083
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-the-class-pet-3a494cde/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "Kate and Kat were good at solving problems.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1315083,
+            "y": 0.809375,
+            "w": 0.5695115,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-the-class-pet-3a494cde/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "Their class had a problem. Who would feed the class fish during school breaks?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.7604167,
+            "w": 0.6967257,
+            "h": 0.1309028
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-the-class-pet-3a494cde/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "The teacher had a problem. Too many kids wanted to help feed Fred !",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.129898,
+            "y": 0.7604167,
+            "w": 0.6972625,
+            "h": 0.1225694
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-the-class-pet-3a494cde/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "Nicole wanted to help. \"I'll feed Fred,\" said Nicole.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1239936,
+            "y": 0.809375,
+            "w": 0.6210413,
+            "h": 0.0760417
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-the-class-pet-3a494cde/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "Matt wanted to help. \"I'll feed Fred,\" said Matt.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1116479,
+            "y": 0.809375,
+            "w": 0.5818572,
+            "h": 0.0760417
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-the-class-pet-3a494cde/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "Billy wanted to help. \"I'll feed Fred,\" said Billy.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1234568,
+            "y": 0.809375,
+            "w": 0.5598497,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-the-class-pet-3a494cde/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "Melissa wanted to help. \"I'll feed Fred,\" said Melissa.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1111111,
+            "y": 0.809375,
+            "w": 0.6409018,
+            "h": 0.0760417
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-the-class-pet-3a494cde/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "Kate and Kat had an idea. Their idea could solve the problem.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.7604167,
+            "w": 0.610306,
+            "h": 0.0736111
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-the-class-pet-3a494cde/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "Winter Nicole Spr;n, Break...billy Break... Melissm — \"Each of you can take a turn,\" Kat said. \"Fred will have a new home each break,\" Kate said.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.108964,
+            "y": 0.7104167,
+            "w": 0.7004831,
+            "h": 0.175
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p013",
+      "imagePath": "public/raz-reader/library/books/e-the-class-pet-3a494cde/pages/013.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p013-aligned-13",
+          "english": "\"That's a great idea!\" said the class.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1239936,
+            "y": 0.8086806,
+            "w": 0.4868492,
+            "h": 0.0746528
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p014",
+      "imagePath": "public/raz-reader/library/books/e-the-class-pet-3a494cde/pages/014.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p014-aligned-14",
+          "english": "The Class Pet Connections Writing Think about a time when you had a problem. Write about the problem and how it was solved. Science and Art Make a poster explaining how to care for a pet. Include words and pictures on your poster. Share it with your class. A-z",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1674718,
+            "y": 0.3086806,
+            "w": 0.582394,
+            "h": 0.4739583
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

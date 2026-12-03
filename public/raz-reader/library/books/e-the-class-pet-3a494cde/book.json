@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-the-class-pet-3a494cde",
+  "title": "The Class Pet",
+  "level": "E",
+  "revision": "48f8af1a88edd9b5f97ab9eaeca40138e78362098658f9409efa0a20456fe461",
+  "imageRevision": "fe9d5e1146d61ff9d179b2eeb159271f615d4f786f616d9cf5b1586e2c067b56",
+  "source": "The Class Pet.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-the-class-pet-3a494cde/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.215781,
+            "y": 0.1225694,
+            "w": 0.554482,
+            "h": 0.1545139
+          },
+          "audio": "library/audio/975b37b11a392bf08af4990298bdd9fc06e9304c67a4488ec4a07d69ef259ac3.mp3",
+          "audioName": "The Class Pet.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 1.61,
+          "text": "The Class Pet"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-the-class-pet-3a494cde/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.215781,
+            "y": 0.0621528,
+            "w": 0.554482,
+            "h": 0.1545139
+          },
+          "audio": "library/audio/975b37b11a392bf08af4990298bdd9fc06e9304c67a4488ec4a07d69ef259ac3.mp3",
+          "audioName": "The Class Pet.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 1.61,
+          "text": "The Class Pet"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.2818035,
+            "y": 0.7527778,
+            "w": 0.4229737,
+            "h": 0.1177083
+          },
+          "audio": "library/audio/975b37b11a392bf08af4990298bdd9fc06e9304c67a4488ec4a07d69ef259ac3.mp3",
+          "audioName": "The Class Pet.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 14.52,
+          "end": 21.28,
+          "text": "Focus Question How do Kate and Kat help their class?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-the-class-pet-3a494cde/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-the-class-pet-3a494cde/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.809375,
+            "w": 0.5695115,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/975b37b11a392bf08af4990298bdd9fc06e9304c67a4488ec4a07d69ef259ac3.mp3",
+          "audioName": "The Class Pet.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 21.28,
+          "end": 25.94,
+          "text": "Kate and Kat were good at solving problems."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-the-class-pet-3a494cde/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.7604167,
+            "w": 0.6967257,
+            "h": 0.1309028
+          },
+          "audio": "library/audio/975b37b11a392bf08af4990298bdd9fc06e9304c67a4488ec4a07d69ef259ac3.mp3",
+          "audioName": "The Class Pet.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 25.94,
+          "end": 35.67,
+          "text": "Their class had a problem. Who would feed the class fish during school breaks?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-the-class-pet-3a494cde/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.129898,
+            "y": 0.7604167,
+            "w": 0.6972625,
+            "h": 0.1225694
+          },
+          "audio": "library/audio/975b37b11a392bf08af4990298bdd9fc06e9304c67a4488ec4a07d69ef259ac3.mp3",
+          "audioName": "The Class Pet.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 35.67,
+          "end": 44.26,
+          "text": "The teacher had a problem. Too many kids wanted to help feed Fred !"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-the-class-pet-3a494cde/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1239936,
+            "y": 0.809375,
+            "w": 0.6210413,
+            "h": 0.0760417
+          },
+          "audio": "library/audio/975b37b11a392bf08af4990298bdd9fc06e9304c67a4488ec4a07d69ef259ac3.mp3",
+          "audioName": "The Class Pet.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 44.26,
+          "end": 51.26,
+          "text": "Nicole wanted to help. \"I'll feed Fred,\" said Nicole."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-the-class-pet-3a494cde/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1116479,
+            "y": 0.809375,
+            "w": 0.5818572,
+            "h": 0.0760417
+          },
+          "audio": "library/audio/975b37b11a392bf08af4990298bdd9fc06e9304c67a4488ec4a07d69ef259ac3.mp3",
+          "audioName": "The Class Pet.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 51.26,
+          "end": 58.1,
+          "text": "Matt wanted to help. \"I'll feed Fred,\" said Matt."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-the-class-pet-3a494cde/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1234568,
+            "y": 0.809375,
+            "w": 0.5598497,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/975b37b11a392bf08af4990298bdd9fc06e9304c67a4488ec4a07d69ef259ac3.mp3",
+          "audioName": "The Class Pet.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 58.1,
+          "end": 65.05,
+          "text": "Billy wanted to help. \"I'll feed Fred,\" said Billy."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-the-class-pet-3a494cde/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1111111,
+            "y": 0.809375,
+            "w": 0.6409018,
+            "h": 0.0760417
+          },
+          "audio": "library/audio/975b37b11a392bf08af4990298bdd9fc06e9304c67a4488ec4a07d69ef259ac3.mp3",
+          "audioName": "The Class Pet.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 65.05,
+          "end": 72.17,
+          "text": "Melissa wanted to help. \"I'll feed Fred,\" said Melissa."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-the-class-pet-3a494cde/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.7604167,
+            "w": 0.610306,
+            "h": 0.0736111
+          },
+          "audio": "library/audio/975b37b11a392bf08af4990298bdd9fc06e9304c67a4488ec4a07d69ef259ac3.mp3",
+          "audioName": "The Class Pet.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 72.17,
+          "end": 78.12,
+          "text": "Kate and Kat had an idea. Their idea could solve the problem."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-the-class-pet-3a494cde/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.108964,
+            "y": 0.7104167,
+            "w": 0.7004831,
+            "h": 0.175
+          },
+          "audio": "library/audio/975b37b11a392bf08af4990298bdd9fc06e9304c67a4488ec4a07d69ef259ac3.mp3",
+          "audioName": "The Class Pet.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 78.12,
+          "end": 91.0,
+          "text": "Winter Nicole Spr;n, Break...billy Break... Melissm — \"Each of you can take a turn,\" Kat said. \"Fred will have a new home each break,\" Kate said."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-the-class-pet-3a494cde/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.1239936,
+            "y": 0.8086806,
+            "w": 0.4868492,
+            "h": 0.0746528
+          },
+          "audio": "library/audio/975b37b11a392bf08af4990298bdd9fc06e9304c67a4488ec4a07d69ef259ac3.mp3",
+          "audioName": "The Class Pet.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 91.0,
+          "end": 95.88,
+          "text": "\"That's a great idea!\" said the class."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-the-class-pet-3a494cde/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.1674718,
+            "y": 0.3086806,
+            "w": 0.582394,
+            "h": 0.4739583
+          },
+          "audio": "library/audio/975b37b11a392bf08af4990298bdd9fc06e9304c67a4488ec4a07d69ef259ac3.mp3",
+          "audioName": "The Class Pet.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 95.88,
+          "end": 127.04,
+          "text": "The Class Pet Connections Writing Think about a time when you had a problem. Write about the problem and how it was solved. Science and Art Make a poster explaining how to care for a pet. Include words and pictures on your poster. Share it with your class. A-z"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/975b37b11a392bf08af4990298bdd9fc06e9304c67a4488ec4a07d69ef259ac3.mp3",
+  "fullAudioName": "The Class Pet.mp3",
+  "cover": "library/books/e-the-class-pet-3a494cde/cover.webp"
+}

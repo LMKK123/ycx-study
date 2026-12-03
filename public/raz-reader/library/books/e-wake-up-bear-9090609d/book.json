@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "id": "e-wake-up-bear-9090609d",
+  "title": "Wake Up, Bear!",
+  "level": "E",
+  "revision": "a97b40cd92753637056d6e79eb72a84bd460fa89273a5fbcace68ec8d7bcd747",
+  "imageRevision": "997a5e47dd7f2a2131972c1b804c07346fefb7cf5caba44132cca05557e7511d",
+  "source": "Wake Up, Bear!.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-wake-up-bear-9090609d/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.3091787,
+            "y": 0.2236111,
+            "w": 0.3327966,
+            "h": 0.0631944
+          },
+          "audio": "library/audio/3e8a786bad506f413cf6c9dc3284382a88aee1fa7530a39ae2837ba0e0139fb2.mp3",
+          "audioName": "Wake Up, Bear!.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 2.37,
+          "text": "Wake Up, Bear!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-wake-up-bear-9090609d/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.215781,
+            "y": 0.0635417,
+            "w": 0.5534085,
+            "h": 0.1548611
+          },
+          "audio": "library/audio/3e8a786bad506f413cf6c9dc3284382a88aee1fa7530a39ae2837ba0e0139fb2.mp3",
+          "audioName": "Wake Up, Bear!.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 2.37,
+          "text": "Wake Up, Bear!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-wake-up-bear-9090609d/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-aligned-03",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.7111111,
+            "w": 0.466452,
+            "h": 0.1802083
+          },
+          "audio": "library/audio/3e8a786bad506f413cf6c9dc3284382a88aee1fa7530a39ae2837ba0e0139fb2.mp3",
+          "audioName": "Wake Up, Bear!.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 3 页原音",
+          "start": 9.06,
+          "end": 18.99,
+          "text": "Bear slept all winter. Now spring is here. The Sun is shining. Wake up, Bear!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-wake-up-bear-9090609d/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.8090278,
+            "w": 0.6725711,
+            "h": 0.0822917
+          },
+          "audio": "library/audio/3e8a786bad506f413cf6c9dc3284382a88aee1fa7530a39ae2837ba0e0139fb2.mp3",
+          "audioName": "Wake Up, Bear!.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 18.99,
+          "end": 27.02,
+          "text": "Bear feels the warm sunlight. She is still so sleepy."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-wake-up-bear-9090609d/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.8090278,
+            "w": 0.5813205,
+            "h": 0.0822917
+          },
+          "audio": "library/audio/3e8a786bad506f413cf6c9dc3284382a88aee1fa7530a39ae2837ba0e0139fb2.mp3",
+          "audioName": "Wake Up, Bear!.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 27.02,
+          "end": 31.22,
+          "text": "The flowers are growing. Wake up, Bear!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-wake-up-bear-9090609d/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.8090278,
+            "w": 0.6945786,
+            "h": 0.0822917
+          },
+          "audio": "library/audio/3e8a786bad506f413cf6c9dc3284382a88aee1fa7530a39ae2837ba0e0139fb2.mp3",
+          "audioName": "Wake Up, Bear!.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 31.22,
+          "end": 38.31,
+          "text": "Bear smells the sweet flowers. She is still so sleepy."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-wake-up-bear-9090609d/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.5115405,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/3e8a786bad506f413cf6c9dc3284382a88aee1fa7530a39ae2837ba0e0139fb2.mp3",
+          "audioName": "Wake Up, Bear!.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 38.31,
+          "end": 42.72,
+          "text": "The bees are buzzing. Wake up, Bear!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-wake-up-bear-9090609d/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.809375,
+            "w": 0.6800859,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/3e8a786bad506f413cf6c9dc3284382a88aee1fa7530a39ae2837ba0e0139fb2.mp3",
+          "audioName": "Wake Up, Bear!.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 42.72,
+          "end": 49.16,
+          "text": "Bear hears the buzzing bees. She is still so sleepy."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-wake-up-bear-9090609d/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.4981213,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/3e8a786bad506f413cf6c9dc3284382a88aee1fa7530a39ae2837ba0e0139fb2.mp3",
+          "audioName": "Wake Up, Bear!.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 49.16,
+          "end": 53.29,
+          "text": "The birds are singing. Wake up, Bear!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-wake-up-bear-9090609d/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.8086806,
+            "w": 0.6231884,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/3e8a786bad506f413cf6c9dc3284382a88aee1fa7530a39ae2837ba0e0139fb2.mp3",
+          "audioName": "Wake Up, Bear!.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 53.29,
+          "end": 59.66,
+          "text": "Bear hears the birds' song. She is still so sleepy."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-wake-up-bear-9090609d/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.7107639,
+            "w": 0.6274826,
+            "h": 0.1805556
+          },
+          "audio": "library/audio/3e8a786bad506f413cf6c9dc3284382a88aee1fa7530a39ae2837ba0e0139fb2.mp3",
+          "audioName": "Wake Up, Bear!.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 59.66,
+          "end": 68.5,
+          "text": "Little Cub has never seen the spring. He wants to leave the den. Wake up, Bear!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-wake-up-bear-9090609d/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1207729,
+            "y": 0.6621528,
+            "w": 0.5088567,
+            "h": 0.2208333
+          },
+          "audio": "library/audio/3e8a786bad506f413cf6c9dc3284382a88aee1fa7530a39ae2837ba0e0139fb2.mp3",
+          "audioName": "Wake Up, Bear!.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 68.5,
+          "end": 79.28,
+          "text": "Bear yawns and OpenS her eyes. \"Time to show my cub the world,\" Bear says. She is wide awake!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-wake-up-bear-9090609d/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/3e8a786bad506f413cf6c9dc3284382a88aee1fa7530a39ae2837ba0e0139fb2.mp3",
+  "fullAudioName": "Wake Up, Bear!.mp3",
+  "cover": "library/books/e-wake-up-bear-9090609d/cover.webp"
+}

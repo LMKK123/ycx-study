@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 1,
+  "id": "e-city-animals-19689f8f",
+  "title": "City Animals",
+  "level": "E",
+  "revision": "cf5c8590ee1e456a1f4fe1c4e69e437c3b2b631e579bc4dfbb4098287a6d71cd",
+  "source": "E.PDF/City Animals.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-city-animals-19689f8f/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1280568,
+            "y": 0.1911755,
+            "w": 0.0146349,
+            "h": 0.0203607
+          },
+          "audio": "library/audio/4fb96f9716c0cdfa2bbed96b23ba94ca03cf7076202978a508a95c659da2468b.mp3",
+          "audioName": "raz_cityanimals_le11_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-city-animals-19689f8f/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.1134219,
+            "y": 0.1108615,
+            "w": 0.0146349,
+            "h": 0.0214895
+          },
+          "audio": "library/audio/4fb96f9716c0cdfa2bbed96b23ba94ca03cf7076202978a508a95c659da2468b.mp3",
+          "audioName": "raz_cityanimals_le11_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-city-animals-19689f8f/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1236661,
+            "y": 0.7183196,
+            "w": 0.0139031,
+            "h": 0.0203615
+          },
+          "audio": "library/audio/b346450aab7faf4a3c3ae78a7205d2067da9fc6c1eb4f7fd5e7e15339c5d6b50.mp3",
+          "audioName": "raz_cityanimals_le11_p3_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-city-animals-19689f8f/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1361063,
+            "y": 0.7205821,
+            "w": 0.0146349,
+            "h": 0.0192303
+          },
+          "audio": "library/audio/00b8ae4cb6dd953469038da189fff9d97177955962c38c624f71467a6d83b52e.mp3",
+          "audioName": "raz_cityanimals_le11_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-city-animals-19689f8f/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1251297,
+            "y": 0.7217134,
+            "w": 0.0139031,
+            "h": 0.0214928
+          },
+          "audio": "library/audio/3d5b42e123f77014ca4d924c327db83ee142da7b1b107d9a1d5615c8bbb35392.mp3",
+          "audioName": "raz_cityanimals_le11_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-city-animals-19689f8f/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1324474,
+            "y": 0.7194509,
+            "w": 0.0139031,
+            "h": 0.0203615
+          },
+          "audio": "library/audio/2424d7564023f8f6b75a5f80e627f3001012a114ab178129e69cfd581d780370.mp3",
+          "audioName": "raz_cityanimals_le11_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-city-animals-19689f8f/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1243979,
+            "y": 0.7160572,
+            "w": 0.0131714,
+            "h": 0.0203615
+          },
+          "audio": "library/audio/6278d54edc53542ccb92b63e0f0da61a53a7ae83a271cb677577b2c270e3e777.mp3",
+          "audioName": "raz_cityanimals_le11_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-city-animals-19689f8f/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1302521,
+            "y": 0.7239758,
+            "w": 0.0146349,
+            "h": 0.0192303
+          },
+          "audio": "library/audio/74d2628f1ab70ba18ec0ae075da441beb83bd38299b335a9642ad4cb22196e48.mp3",
+          "audioName": "raz_cityanimals_le11_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-city-animals-19689f8f/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1280568,
+            "y": 0.7171884,
+            "w": 0.0131714,
+            "h": 0.0214928
+          },
+          "audio": "library/audio/ca36dd7a589bc46090467d4020d96d66decfc130ad3b134b0a4d007eb6327fea.mp3",
+          "audioName": "raz_cityanimals_le11_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-city-animals-19689f8f/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1287885,
+            "y": 0.7194509,
+            "w": 0.0160984,
+            "h": 0.022624
+          },
+          "audio": "library/audio/bfa9d79b71e2e8b434bc19b800ce4aeba41e7e2d802cc430691d58a2e7282c43.mp3",
+          "audioName": "raz_cityanimals_le11_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-city-animals-19689f8f/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.1243979,
+            "y": 0.7228446,
+            "w": 0.0153667,
+            "h": 0.0214928
+          },
+          "audio": "library/audio/3f988a61eaa8dc7c39b0719595ac84ad627eb725b35fce735773cda07a1ef3bf.mp3",
+          "audioName": "raz_cityanimals_le11_p11_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-city-animals-19689f8f/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.1309839,
+            "y": 0.7228446,
+            "w": 0.0146349,
+            "h": 0.022624
+          },
+          "audio": "library/audio/e3c99efdd407f16f9be92fd077f4b69dc0d4be017fd99c19f67fc9248b02e59a.mp3",
+          "audioName": "raz_cityanimals_le11_p12_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-city-animals-19689f8f/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [
+        {
+          "type": "unsupported-swf",
+          "pdfPage": 13,
+          "annotation": 0,
+          "assets": [
+            "rk_000027_listen.swf"
+          ]
+        }
+      ],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [
+    {
+      "type": "unsupported-swf",
+      "pdfPage": 13,
+      "annotation": 0,
+      "assets": [
+        "rk_000027_listen.swf"
+      ]
+    }
+  ],
+  "fullAudio": "library/audio/6f4e50739964c37eaf8e5d0e8e417a3ff0b37ef4afadab3248d13ac783be04c3.mp3",
+  "fullAudioName": "City Animals.mp3",
+  "cover": "library/books/e-city-animals-19689f8f/cover.webp"
+}

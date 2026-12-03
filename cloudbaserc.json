@@ -1,0 +1,14 @@
+{
+  "envId": "ycx-d0gvm56pa0e15ba9d",
+  "region": "ap-shanghai",
+  "hosting": [
+    {
+      "name": "study-helper",
+      "root": ".",
+      "framework": "vite-react",
+      "buildCommand": "npm run build:cloudbase",
+      "outputDir": "dist-cloudbase",
+      "deployPath": "/"
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-kaden-s-kwanzaa-db119cb8",
+  "title": "Kaden's Kwanzaa",
+  "level": "E",
+  "revision": "00af668dda1690665378a7f7a17520ab1531ef0bf3e9f42e16691bcaab9ad0cd",
+  "imageRevision": "ac89e827dfd0cbd989936edc25c9e0e79544433a4b1af74885477beb2b1ffd17",
+  "source": "Kaden's Kwanzaa.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-kaden-s-kwanzaa-db119cb8/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.1588835,
+            "y": 0.1194444,
+            "w": 0.5968867,
+            "h": 0.1444444
+          },
+          "audio": "library/audio/96bb0aa2bd50ec554cc8ccdeb050e09cdae21944ce77d9a217d5926d4a068bfc.mp3",
+          "audioName": "Kaden's Kwanzaa.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 1.87,
+          "text": "Kaden's Kwanzaa"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-kaden-s-kwanzaa-db119cb8/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.1588835,
+            "y": 0.0611111,
+            "w": 0.6698873,
+            "h": 0.1416667
+          },
+          "audio": "library/audio/96bb0aa2bd50ec554cc8ccdeb050e09cdae21944ce77d9a217d5926d4a068bfc.mp3",
+          "audioName": "Kaden's Kwanzaa.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 1.87,
+          "text": "Kaden's Kwanzaa"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.2469136,
+            "y": 0.7510417,
+            "w": 0.4911433,
+            "h": 0.1107639
+          },
+          "audio": "library/audio/96bb0aa2bd50ec554cc8ccdeb050e09cdae21944ce77d9a217d5926d4a068bfc.mp3",
+          "audioName": "Kaden's Kwanzaa.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 11.46,
+          "end": 17.54,
+          "text": "Focus Question How does Kaden's family celebrate Kwanzaa?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-kaden-s-kwanzaa-db119cb8/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-kaden-s-kwanzaa-db119cb8/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.809375,
+            "w": 0.7144391,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/96bb0aa2bd50ec554cc8ccdeb050e09cdae21944ce77d9a217d5926d4a068bfc.mp3",
+          "audioName": "Kaden's Kwanzaa.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 17.54,
+          "end": 24.89,
+          "text": "My name is Kaden. My family celebrates Kwanzaa."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-kaden-s-kwanzaa-db119cb8/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8090278,
+            "w": 0.5147611,
+            "h": 0.0822917
+          },
+          "audio": "library/audio/96bb0aa2bd50ec554cc8ccdeb050e09cdae21944ce77d9a217d5926d4a068bfc.mp3",
+          "audioName": "Kaden's Kwanzaa.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 24.89,
+          "end": 31.18,
+          "text": "Kwanzaa is an African American holiday."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-kaden-s-kwanzaa-db119cb8/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.8090278,
+            "w": 0.5587762,
+            "h": 0.0739583
+          },
+          "audio": "library/audio/96bb0aa2bd50ec554cc8ccdeb050e09cdae21944ce77d9a217d5926d4a068bfc.mp3",
+          "audioName": "Kaden's Kwanzaa.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 31.18,
+          "end": 38.28,
+          "text": "My family lights candles. We celebrate Kwanzaa!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-kaden-s-kwanzaa-db119cb8/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.7600694,
+            "w": 0.5496511,
+            "h": 0.1229167
+          },
+          "audio": "library/audio/96bb0aa2bd50ec554cc8ccdeb050e09cdae21944ce77d9a217d5926d4a068bfc.mp3",
+          "audioName": "Kaden's Kwanzaa.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 38.28,
+          "end": 47.4,
+          "text": "My family drinks from a special cup. We celebrate Kwanzaa!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-kaden-s-kwanzaa-db119cb8/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.8090278,
+            "w": 0.5491143,
+            "h": 0.0739583
+          },
+          "audio": "library/audio/96bb0aa2bd50ec554cc8ccdeb050e09cdae21944ce77d9a217d5926d4a068bfc.mp3",
+          "audioName": "Kaden's Kwanzaa.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 47.4,
+          "end": 55.0,
+          "text": "My family tells stories. We celebrate Kwanzaa!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-kaden-s-kwanzaa-db119cb8/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8090278,
+            "w": 0.5968867,
+            "h": 0.0739583
+          },
+          "audio": "library/audio/96bb0aa2bd50ec554cc8ccdeb050e09cdae21944ce77d9a217d5926d4a068bfc.mp3",
+          "audioName": "Kaden's Kwanzaa.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 55.0,
+          "end": 62.31,
+          "text": "My family works together. We celebrate Kwanzaa!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-kaden-s-kwanzaa-db119cb8/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.8090278,
+            "w": 0.5491143,
+            "h": 0.0739583
+          },
+          "audio": "library/audio/96bb0aa2bd50ec554cc8ccdeb050e09cdae21944ce77d9a217d5926d4a068bfc.mp3",
+          "audioName": "Kaden's Kwanzaa.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 62.31,
+          "end": 69.63,
+          "text": "My family shares a gift. We celebrate Kwanzaa!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-kaden-s-kwanzaa-db119cb8/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8090278,
+            "w": 0.5496511,
+            "h": 0.0739583
+          },
+          "audio": "library/audio/96bb0aa2bd50ec554cc8ccdeb050e09cdae21944ce77d9a217d5926d4a068bfc.mp3",
+          "audioName": "Kaden's Kwanzaa.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 69.63,
+          "end": 77.02,
+          "text": "My family makes crafts. We celebrate Kwanzaa!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-kaden-s-kwanzaa-db119cb8/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.8090278,
+            "w": 0.5491143,
+            "h": 0.0739583
+          },
+          "audio": "library/audio/96bb0aa2bd50ec554cc8ccdeb050e09cdae21944ce77d9a217d5926d4a068bfc.mp3",
+          "audioName": "Kaden's Kwanzaa.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 77.02,
+          "end": 85.29,
+          "text": "My family eats a feast. We celebrate Kwanzaa!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-kaden-s-kwanzaa-db119cb8/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.7604167,
+            "w": 0.7171229,
+            "h": 0.1309028
+          },
+          "audio": "library/audio/96bb0aa2bd50ec554cc8ccdeb050e09cdae21944ce77d9a217d5926d4a068bfc.mp3",
+          "audioName": "Kaden's Kwanzaa.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 85.29,
+          "end": 94.86,
+          "text": "Kwanzaa is a time to celebrate our African heritage. Happy Kwanzaa!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-kaden-s-kwanzaa-db119cb8/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.1674718,
+            "y": 0.2944444,
+            "w": 0.6602254,
+            "h": 0.3954861
+          },
+          "audio": "library/audio/96bb0aa2bd50ec554cc8ccdeb050e09cdae21944ce77d9a217d5926d4a068bfc.mp3",
+          "audioName": "Kaden's Kwanzaa.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 94.86,
+          "end": 123.92,
+          "text": "Kaden's Kwanzaa Connections Writing Create a poster showing some ways people celebrate Kwanzaa. Social Studies How is Kwanzaa the same as another holiday you know? How is it different? Create a Venn diagram to compare the holidays. A-z"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/96bb0aa2bd50ec554cc8ccdeb050e09cdae21944ce77d9a217d5926d4a068bfc.mp3",
+  "fullAudioName": "Kaden's Kwanzaa.mp3",
+  "cover": "library/books/e-kaden-s-kwanzaa-db119cb8/cover.webp"
+}

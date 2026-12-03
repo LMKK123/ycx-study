@@ -1,0 +1,21 @@
+.exercise-english-entry{display:grid;gap:12px;min-width:0}
+.exercise-fill-label{font-size:14px;font-weight:600;color:#35405a}
+.exercise-fill-slots{display:flex;flex-wrap:wrap;gap:10px;min-width:0}
+.exercise-fill-slot{display:grid;place-items:center;min-width:72px;min-height:48px;padding:4px 12px;box-sizing:border-box;border:1px solid #d7dfed;border-radius:10px;background:#fff;color:#223453;font-size:19px;font-weight:600;white-space:pre-wrap;overflow-wrap:anywhere}
+.exercise-fill-slot.current{border-color:#7395f2;box-shadow:0 0 0 2px #7395f233}
+.exercise-english-entry.answer-revealed .exercise-fill-slot{color:#278457;border-color:#77a88b;background:#f5faf6;box-shadow:none}
+.exercise-english-entry>small{color:#66728b;font-size:13px}
+.exercise-english-keyboard{display:grid;gap:8px;background:#edf1f8;border:1px solid #dce3ef;border-radius:18px;padding:10px;max-width:640px;width:100%;box-sizing:border-box}
+.exercise-keyboard-row{display:flex;justify-content:center;gap:5px;min-width:0}
+.exercise-english-entry .exercise-english-keyboard button{flex:1 1 0;min-width:0;max-width:54px;box-sizing:border-box;min-height:44px;padding:7px 0;border:1px solid #d7dfed;border-radius:8px;background:#fff;color:#223453;font-family:inherit;font-size:18px;font-weight:600;line-height:1.2;touch-action:manipulation;cursor:pointer;box-shadow:0 2px 0 #d7dfed}
+.exercise-english-entry .exercise-english-keyboard button:active{background:#dce7ff;box-shadow:none;transform:translateY(1px)}
+.exercise-english-entry .exercise-english-keyboard button:focus-visible{outline:3px solid #7395f2;outline-offset:1px}
+.exercise-english-entry .exercise-keyboard-tools button{max-width:none;font-size:15px;white-space:nowrap}
+.exercise-english-entry .exercise-keyboard-tools button[aria-label="下一个空"]{flex:1.4 1 0;font-size:12px}
+.exercise-english-entry .exercise-keyboard-tools .exercise-keyboard-space{flex:2}
+.exercise-english-entry .exercise-keyboard-tools .exercise-keyboard-submit{background:#456be0;color:white}
+.exercise-english-entry .exercise-keyboard-tools button[aria-pressed=true]{background:#d6e1ff;border-color:#7395f2}
+.exercise-english-entry .exercise-english-keyboard button:disabled{opacity:.45;cursor:default}
+.exercise-keyboard-extra{flex-wrap:wrap}
+.exercise-english-entry .exercise-keyboard-extra button{flex:0 0 36px}
+@media(max-width:420px){.exercise-english-keyboard{padding:8px 5px;gap:7px}.exercise-keyboard-row{gap:3px}.exercise-english-entry .exercise-english-keyboard button{font-size:16px}.exercise-english-entry .exercise-keyboard-tools button{font-size:13px}}

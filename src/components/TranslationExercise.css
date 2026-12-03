@@ -1,0 +1,17 @@
+.translation-exercise { width: 100%; box-sizing: border-box; max-width: 760px; margin: 24px auto; display: grid; gap: 14px; }
+.translation-exercise label { font-weight: 700; color: #334155; }
+.translation-exercise textarea { width: 100%; box-sizing: border-box; min-height: 130px; resize: vertical; font: inherit; font-size: 18px; line-height: 1.65; padding: 18px; border: 2px solid #cbd5e1; border-radius: 16px; background: white; color: #172033; }
+.translation-exercise textarea:focus { outline: 3px solid #dbeafe; border-color: #3b82f6; }
+.translation-hit { color: #078444; }
+.translation-miss { color: #c62828; text-decoration: underline; text-decoration-style: wavy; text-underline-offset: 5px; }
+.translation-result { background: #f8fafc; padding: 18px; border-radius: 16px; line-height: 1.7; }
+.translation-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.translation-tags > span { border-radius: 16px; padding: 3px 10px; background: #e7f2ec; font-size: 14px; }
+.translation-tags > .translation-miss { background: #fee2e2; text-decoration: none; }
+.translation-admin { padding: 20px; display: grid; gap: 16px; }
+.translation-admin article { padding: 16px; border: 1px solid #dbe3ed; border-radius: 12px; overflow-wrap: anywhere; }
+.translation-admin label { display: flex; align-items: center; gap: 10px; padding: 8px 0; }
+.translation-admin button { justify-self: start; }
+.translation-sync { padding: 12px 16px; background: #fff7dc; border-radius: 12px; margin: 12px 0; }
+
+.translation-history > span { display: block; margin: 6px 0; }

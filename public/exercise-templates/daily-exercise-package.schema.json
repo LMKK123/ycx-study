@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "学习助手今日练习包 v1",
+  "type": "object",
+  "required": ["version", "kind", "title", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "const": 1 },
+    "kind": { "const": "daily-exercise-package" },
+    "title": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "description": { "type": "string" },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 200,
+      "items": {
+        "oneOf": [
+          { "$ref": "#/$defs/studyCard" },
+          { "$ref": "questions.schema.json#/$defs/question" }
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "studyCard": {
+      "type": "object",
+      "required": ["type"],
+      "anyOf": [
+        { "required": ["caption"], "properties": { "caption": { "minLength": 1 } } },
+        { "required": ["wordPairs"], "properties": { "wordPairs": { "minItems": 1 } } }
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "study_card" },
+        "caption": { "type": "string" },
+        "readAloud": { "$ref": "questions.schema.json#/$defs/readAloud" },
+        "autoPlay": { "$ref": "questions.schema.json#/$defs/autoPlay" },
+        "wordPairs": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "required": ["left", "right", "chinese"],
+            "additionalProperties": false,
+            "properties": {
+              "left": { "type": "string", "minLength": 1 },
+              "right": { "type": "string", "minLength": 1 },
+              "chinese": { "type": "string", "minLength": 1 },
+              "phonetic": { "type": "string", "minLength": 1, "maxLength": 200 },
+              "pronunciationWord": { "type": "string", "pattern": "^[A-Za-z]+(?:[-'][A-Za-z]+)*$" },
+              "readAloud": { "$ref": "questions.schema.json#/$defs/readAloud" },
+              "autoPlay": { "$ref": "questions.schema.json#/$defs/autoPlay" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

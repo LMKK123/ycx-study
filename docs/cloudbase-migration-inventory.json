@@ -1,0 +1,458 @@
+{
+  "checked_date": "2026-10-14",
+  "status": "migration_complete_original_domain_verified",
+  "source": {
+    "provider": "Supabase",
+    "project_name": "ycx",
+    "project_id": "eyhtewzfkvzcdssrikdr",
+    "region": "ap-southeast-1",
+    "postgres_major": 17
+  },
+  "target": {
+    "provider": "Tencent CloudBase",
+    "recommended_region": "ap-shanghai",
+    "recommended_database_mode": "PostgreSQL",
+    "environment_id": "ycx-d0gvm56pa0e15ba9d",
+    "authorization_configured": true,
+    "region": "ap-shanghai",
+    "database_mode_verified": true
+  },
+  "inventory": {
+    "tables": [
+      {
+        "rls": true,
+        "name": "app_secret",
+        "bytes": 32768,
+        "estimated_rows": -1
+      },
+      {
+        "rls": true,
+        "name": "app_users",
+        "bytes": 32768,
+        "estimated_rows": -1
+      },
+      {
+        "rls": true,
+        "name": "exercise_attempts",
+        "bytes": 827392,
+        "estimated_rows": 771
+      },
+      {
+        "rls": true,
+        "name": "exercise_daily_records",
+        "bytes": 368640,
+        "estimated_rows": 327
+      },
+      {
+        "rls": true,
+        "name": "exercise_daily_reviews",
+        "bytes": 32768,
+        "estimated_rows": -1
+      },
+      {
+        "rls": true,
+        "name": "exercise_questions",
+        "bytes": 180224,
+        "estimated_rows": 143
+      },
+      {
+        "rls": true,
+        "name": "exercise_sets",
+        "bytes": 65536,
+        "estimated_rows": -1
+      },
+      {
+        "rls": true,
+        "name": "exercise_study_cards",
+        "bytes": 49152,
+        "estimated_rows": 8
+      },
+      {
+        "rls": true,
+        "name": "flowers",
+        "bytes": 32768,
+        "estimated_rows": 3
+      },
+      {
+        "rls": true,
+        "name": "knowledge_points",
+        "bytes": 81920,
+        "estimated_rows": 5
+      },
+      {
+        "rls": true,
+        "name": "learner_word_states",
+        "bytes": 417792,
+        "estimated_rows": 841
+      },
+      {
+        "rls": true,
+        "name": "study_growth",
+        "bytes": 3375104,
+        "estimated_rows": 4
+      },
+      {
+        "rls": true,
+        "name": "study_growth_sessions",
+        "bytes": 65536,
+        "estimated_rows": 51
+      },
+      {
+        "rls": true,
+        "name": "study_profiles",
+        "bytes": 90112,
+        "estimated_rows": -1
+      },
+      {
+        "rls": true,
+        "name": "study_room_members",
+        "bytes": 32768,
+        "estimated_rows": -1
+      },
+      {
+        "rls": true,
+        "name": "study_room_messages",
+        "bytes": 49152,
+        "estimated_rows": -1
+      },
+      {
+        "rls": true,
+        "name": "study_room_reads",
+        "bytes": 32768,
+        "estimated_rows": -1
+      },
+      {
+        "rls": true,
+        "name": "tasks",
+        "bytes": 147456,
+        "estimated_rows": 43
+      },
+      {
+        "rls": true,
+        "name": "word_books",
+        "bytes": 49152,
+        "estimated_rows": 1
+      },
+      {
+        "rls": true,
+        "name": "word_import_jobs",
+        "bytes": 49152,
+        "estimated_rows": 3
+      },
+      {
+        "rls": true,
+        "name": "word_quiz_questions",
+        "bytes": 4784128,
+        "estimated_rows": 7215
+      },
+      {
+        "rls": true,
+        "name": "word_quiz_sessions",
+        "bytes": 131072,
+        "estimated_rows": 150
+      },
+      {
+        "rls": true,
+        "name": "word_review_logs",
+        "bytes": 9748480,
+        "estimated_rows": 5149
+      },
+      {
+        "rls": true,
+        "name": "words",
+        "bytes": 753664,
+        "estimated_rows": 804
+      }
+    ],
+    "storage": [
+      {
+        "id": "media",
+        "public": true
+      }
+    ],
+    "accounts": 5,
+    "functions": [
+      {
+        "name": "check_admin",
+        "language": "sql",
+        "arguments": "candidate_username text, candidate_password text"
+      },
+      {
+        "name": "create_app_user",
+        "language": "plpgsql",
+        "arguments": "admin_username text, admin_password text, new_username text, new_password text"
+      },
+      {
+        "name": "create_growth_session",
+        "language": "plpgsql",
+        "arguments": "candidate_username text, candidate_password text"
+      },
+      {
+        "name": "delete_app_user",
+        "language": "plpgsql",
+        "arguments": "admin_username text, admin_password text, target_username text"
+      },
+      {
+        "name": "get_daily_word_candidates",
+        "language": "sql",
+        "arguments": "p_user text, p_token text, p_date text, p_ids text[]"
+      },
+      {
+        "name": "get_study_avatar",
+        "language": "plpgsql",
+        "arguments": "p_user text, p_token text, p_target text"
+      },
+      {
+        "name": "get_study_growth",
+        "language": "plpgsql",
+        "arguments": "p_user text, p_token text"
+      },
+      {
+        "name": "get_study_room",
+        "language": "plpgsql",
+        "arguments": "p_user text, p_token text, p_day text, p_target text"
+      },
+      {
+        "name": "join_initial_study_room",
+        "language": "plpgsql",
+        "arguments": ""
+      },
+      {
+        "name": "list_app_users",
+        "language": "sql",
+        "arguments": ""
+      },
+      {
+        "name": "post_study_message",
+        "language": "plpgsql",
+        "arguments": "p_user text, p_token text, p_body text, p_teacher boolean, p_password text, p_target text"
+      },
+      {
+        "name": "read_study_room",
+        "language": "plpgsql",
+        "arguments": "p_user text, p_token text, p_last_id bigint"
+      },
+      {
+        "name": "require_admin",
+        "language": "plpgsql",
+        "arguments": "admin_username text, admin_password text"
+      },
+      {
+        "name": "require_growth_session",
+        "language": "plpgsql",
+        "arguments": "p_user text, p_token text"
+      },
+      {
+        "name": "save_study_growth_secure",
+        "language": "plpgsql",
+        "arguments": "p_user text, p_token text, p_revision integer, p_data jsonb"
+      },
+      {
+        "name": "set_app_password",
+        "language": "plpgsql",
+        "arguments": "admin_username text, admin_password text, target_username text, new_password text"
+      },
+      {
+        "name": "set_study_avatar",
+        "language": "plpgsql",
+        "arguments": "p_user text, p_token text, p_avatar text, p_target text"
+      },
+      {
+        "name": "start_daily_word_group",
+        "language": "sql",
+        "arguments": "p_user text, p_token text, p_date text, p_group integer, p_ids text[], p_questions jsonb"
+      },
+      {
+        "name": "study_checkin_streak",
+        "language": "plpgsql",
+        "arguments": "p_user text, p_day text"
+      },
+      {
+        "name": "study_room_for",
+        "language": "sql",
+        "arguments": "p_user text"
+      },
+      {
+        "name": "update_question_stats",
+        "language": "plpgsql",
+        "arguments": ""
+      },
+      {
+        "name": "verify_login",
+        "language": "sql",
+        "arguments": "candidate_username text, candidate_password text"
+      },
+      {
+        "name": "verify_password",
+        "language": "sql",
+        "arguments": "candidate text"
+      }
+    ],
+    "extensions": [
+      {
+        "name": "plpgsql",
+        "version": "1.0"
+      },
+      {
+        "name": "pg_stat_statements",
+        "version": "1.11"
+      },
+      {
+        "name": "uuid-ossp",
+        "version": "1.1"
+      },
+      {
+        "name": "pgcrypto",
+        "version": "1.3"
+      },
+      {
+        "name": "supabase_vault",
+        "version": "0.3.1"
+      }
+    ],
+    "native_auth_users": 0
+  },
+  "private_schemas": [
+    {
+      "name": "study_word_private",
+      "function_count": 4
+    }
+  ],
+  "table_row_counts_at_preflight": [
+    {
+      "name": "public.tasks",
+      "rows": 65
+    },
+    {
+      "name": "public.knowledge_points",
+      "rows": 5
+    },
+    {
+      "name": "public.flowers",
+      "rows": 3
+    },
+    {
+      "name": "public.app_secret",
+      "rows": 1
+    },
+    {
+      "name": "public.word_books",
+      "rows": 4
+    },
+    {
+      "name": "public.words",
+      "rows": 884
+    },
+    {
+      "name": "public.learner_word_states",
+      "rows": 849
+    },
+    {
+      "name": "public.word_quiz_sessions",
+      "rows": 169
+    },
+    {
+      "name": "public.word_quiz_questions",
+      "rows": 7330
+    },
+    {
+      "name": "public.word_review_logs",
+      "rows": 5500
+    },
+    {
+      "name": "public.word_import_jobs",
+      "rows": 18
+    },
+    {
+      "name": "public.app_users",
+      "rows": 5
+    },
+    {
+      "name": "public.exercise_sets",
+      "rows": 15
+    },
+    {
+      "name": "public.exercise_questions",
+      "rows": 158
+    },
+    {
+      "name": "public.exercise_attempts",
+      "rows": 864
+    },
+    {
+      "name": "public.exercise_study_cards",
+      "rows": 8
+    },
+    {
+      "name": "public.exercise_daily_records",
+      "rows": 399
+    },
+    {
+      "name": "public.exercise_daily_reviews",
+      "rows": 0
+    },
+    {
+      "name": "public.study_growth",
+      "rows": 4
+    },
+    {
+      "name": "public.study_growth_sessions",
+      "rows": 55
+    },
+    {
+      "name": "public.study_profiles",
+      "rows": 2
+    },
+    {
+      "name": "public.study_room_members",
+      "rows": 3
+    },
+    {
+      "name": "public.study_room_messages",
+      "rows": 1
+    },
+    {
+      "name": "public.study_room_reads",
+      "rows": 2
+    }
+  ],
+  "media": {
+    "bucket": "media",
+    "objects": 32,
+    "total_bytes": 26755217
+  },
+  "notes": [
+    "Preflight inventory is historical; verified_snapshot contains final verified counts.",
+    "Private source backups, password hashes and session hashes are confined to Git-ignored .tmp/cloudbase-migration.",
+    "Original hosting domain retained; no Cloudflare proxy deployed.",
+    "Official MCP configured; current transport disconnected, final environment operations completed with authenticated official CLI."
+  ],
+  "migration_scope": "Preserve all existing accounts, business data and uploaded files",
+  "verified_snapshot": {
+    "Date": "2026-10-14",
+    "Tables": 24,
+    "Rows": 16344,
+    "Accounts": 5,
+    "OriginalSessions": 55,
+    "Files": 32,
+    "MediaBytes": 26755217,
+    "TableChecks": "All 24 current source/target checksums matched; UTC, C sort, media URL normalization",
+    "FileChecks": "SHA-256",
+    "ProductionUrl": "https://ycx.lununl.cn",
+    "ProductionDeployment": "739c2d83-719c-4329-9d12-0f888716dd49",
+    "ProductionLogin": "Verified: original domain login, reload session, completed cloud sync, reader images and audio",
+    "PlanUpgradeExecuted": false,
+    "UserUpgradedPlan": "baas_personal",
+    "ProbeCleanupVerified": true,
+    "SafeDomains": [
+      "ycx.lununl.cn",
+      "kids-practice.pages.dev"
+    ],
+    "InitialSnapshotRows": 16343,
+    "ImportedReviewDeltaRows": 1,
+    "SynchronizedWordStateRows": 1,
+    "DefaultHostingFiles": 1763,
+    "DefaultHostingBytes": 231766432,
+    "BrowserValidationNetwork": "Public endpoint resolution in isolated test browser; system proxy/DNS unchanged"
+  }
+}

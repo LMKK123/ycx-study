@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-ava-is-a-vegan-13508f9c",
+  "title": "Ava Is a Vegan",
+  "level": "E",
+  "revision": "55c3a6e639abfcc2ab4fa7788055575e7aa03ce07620446dc847bc5337ee10bd",
+  "imageRevision": "159234fa433242d4ae4bb9370931dc37ca0127b30bb0305be6610afa17b1b7ea",
+  "source": "Ava Is a Vegan.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-ava-is-a-vegan-13508f9c/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.18,
+            "y": 0.16,
+            "w": 0.65,
+            "h": 0.16
+          },
+          "audio": "library/audio/e7261f7f73b001577d542b787a1011e0ca48a7e0880c5ede83d2491377562370.mp3",
+          "audioName": "Ava Is a Vegan.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 2.43,
+          "text": "Ava Is a Vegan"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-ava-is-a-vegan-13508f9c/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.1864583,
+            "y": 0.1207729,
+            "w": 0.6166667,
+            "h": 0.1449275
+          },
+          "audio": "library/audio/e7261f7f73b001577d542b787a1011e0ca48a7e0880c5ede83d2491377562370.mp3",
+          "audioName": "Ava Is a Vegan.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 2.43,
+          "text": "Ava Is a Vegan"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.2663194,
+            "y": 0.7707998,
+            "w": 0.4538194,
+            "h": 0.115942
+          },
+          "audio": "library/audio/e7261f7f73b001577d542b787a1011e0ca48a7e0880c5ede83d2491377562370.mp3",
+          "audioName": "Ava Is a Vegan.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 10.1,
+          "end": 18.24,
+          "text": "Focus Question What does it mean to be a vegan?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-ava-is-a-vegan-13508f9c/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-ava-is-a-vegan-13508f9c/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1430556,
+            "y": 0.8105207,
+            "w": 0.6659722,
+            "h": 0.0515298
+          },
+          "audio": "library/audio/e7261f7f73b001577d542b787a1011e0ca48a7e0880c5ede83d2491377562370.mp3",
+          "audioName": "Ava Is a Vegan.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 18.24,
+          "end": 24.73,
+          "text": "Ava and I eat fruits, vegetables, and grains."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-ava-is-a-vegan-13508f9c/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1513889,
+            "y": 0.8110574,
+            "w": 0.4920139,
+            "h": 0.0515298
+          },
+          "audio": "library/audio/e7261f7f73b001577d542b787a1011e0ca48a7e0880c5ede83d2491377562370.mp3",
+          "audioName": "Ava Is a Vegan.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 24.73,
+          "end": 30.33,
+          "text": "I also eat meat, dairy, and eggs."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-ava-is-a-vegan-13508f9c/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1430556,
+            "y": 0.8110574,
+            "w": 0.6090278,
+            "h": 0.0515298
+          },
+          "audio": "library/audio/e7261f7f73b001577d542b787a1011e0ca48a7e0880c5ede83d2491377562370.mp3",
+          "audioName": "Ava Is a Vegan.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 30.33,
+          "end": 36.38,
+          "text": "Ava does not eat meat, dairy, and eggs."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-ava-is-a-vegan-13508f9c/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1510417,
+            "y": 0.7353731,
+            "w": 0.6732639,
+            "h": 0.1266774
+          },
+          "audio": "library/audio/e7261f7f73b001577d542b787a1011e0ca48a7e0880c5ede83d2491377562370.mp3",
+          "audioName": "Ava Is a Vegan.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 36.38,
+          "end": 46.9,
+          "text": "Ava is a vegan. Vegans do not eat food made from animals."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-ava-is-a-vegan-13508f9c/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1430556,
+            "y": 0.7348363,
+            "w": 0.65625,
+            "h": 0.1277509
+          },
+          "audio": "library/audio/e7261f7f73b001577d542b787a1011e0ca48a7e0880c5ede83d2491377562370.mp3",
+          "audioName": "Ava Is a Vegan.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 46.9,
+          "end": 58.33,
+          "text": "Ava and I like many of the same foods. We like some of them made different ways."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-ava-is-a-vegan-13508f9c/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1510417,
+            "y": 0.8105207,
+            "w": 0.3659722,
+            "h": 0.0391841
+          },
+          "audio": "library/audio/e7261f7f73b001577d542b787a1011e0ca48a7e0880c5ede83d2491377562370.mp3",
+          "audioName": "Ava Is a Vegan.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 58.33,
+          "end": 62.57,
+          "text": "Ava and I like fried rice."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-ava-is-a-vegan-13508f9c/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1430556,
+            "y": 0.7348363,
+            "w": 0.4618056,
+            "h": 0.1272142
+          },
+          "audio": "library/audio/e7261f7f73b001577d542b787a1011e0ca48a7e0880c5ede83d2491377562370.mp3",
+          "audioName": "Ava Is a Vegan.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 62.57,
+          "end": 70.88,
+          "text": "Ava likes tofu in hers. I like chicken and egg in mine."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-ava-is-a-vegan-13508f9c/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1590278,
+            "y": 0.8174987,
+            "w": 0.3454861,
+            "h": 0.0499195
+          },
+          "audio": "library/audio/e7261f7f73b001577d542b787a1011e0ca48a7e0880c5ede83d2491377562370.mp3",
+          "audioName": "Ava Is a Vegan.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 70.88,
+          "end": 74.95,
+          "text": "Ava and I like burgers. IO"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-ava-is-a-vegan-13508f9c/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.084375,
+            "y": 0.7348363,
+            "w": 0.5427083,
+            "h": 0.1272142
+          },
+          "audio": "library/audio/e7261f7f73b001577d542b787a1011e0ca48a7e0880c5ede83d2491377562370.mp3",
+          "audioName": "Ava Is a Vegan.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 74.95,
+          "end": 85.34,
+          "text": "Ava likes hers made of black beans. I like mine made of ground beef."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-ava-is-a-vegan-13508f9c/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.0920139,
+            "y": 0.7353731,
+            "w": 0.6892361,
+            "h": 0.1272142
+          },
+          "audio": "library/audio/e7261f7f73b001577d542b787a1011e0ca48a7e0880c5ede83d2491377562370.mp3",
+          "audioName": "Ava Is a Vegan.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 85.34,
+          "end": 95.34,
+          "text": "Ava and I like oatmeal. We both like peanut butter and bananas in it!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-ava-is-a-vegan-13508f9c/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.0857639,
+            "y": 0.2345679,
+            "w": 0.6961806,
+            "h": 0.5158347
+          },
+          "audio": "library/audio/e7261f7f73b001577d542b787a1011e0ca48a7e0880c5ede83d2491377562370.mp3",
+          "audioName": "Ava Is a Vegan.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 95.34,
+          "end": 125.56,
+          "text": "Ava Is a Vegan Connections Writing and Art What is your favorite food to eat? Draw a picture and write about whether the food is likely to be Ava's favorite too and why or why not. Health What are the five food groups? Name a food from each food group. Discuss with a partner which foods fit a vegan diet. RGding A-Z"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/e7261f7f73b001577d542b787a1011e0ca48a7e0880c5ede83d2491377562370.mp3",
+  "fullAudioName": "Ava Is a Vegan.mp3",
+  "cover": "library/books/e-ava-is-a-vegan-13508f9c/cover.webp"
+}

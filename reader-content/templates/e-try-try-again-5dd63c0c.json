@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "bookId": "e-try-try-again-5dd63c0c",
+  "title": "Try, Try Again",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-try-try-again-5dd63c0c/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "Try, Try Again",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.3209877,
+            "y": 0.2236111,
+            "w": 0.4406871,
+            "h": 0.0847222
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-try-try-again-5dd63c0c/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "Try, Try Again",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2801932,
+            "y": 0.0631944,
+            "w": 0.4288782,
+            "h": 0.1770833
+          },
+          "chunks": []
+        },
+        {
+          "hotspotId": "p002-aligned-03",
+          "english": "Focus Question How does Sonia change during the story?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1551261,
+            "y": 0.7513889,
+            "w": 0.6312399,
+            "h": 0.1177083
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-try-try-again-5dd63c0c/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "Sonia studied the monkey bars. She wanted to make it all the way across.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.7597222,
+            "w": 0.7155126,
+            "h": 0.1315972
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-try-try-again-5dd63c0c/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "Sonia watched Aiden make it. She tried too, but failed.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1433172,
+            "y": 0.8086806,
+            "w": 0.6918948,
+            "h": 0.0767361
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-try-try-again-5dd63c0c/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "Sonia watched Ruby make it. She tried too, but failed.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.6672034,
+            "h": 0.0767361
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-try-try-again-5dd63c0c/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "Oil Sonia watched Pedro make it. She tried too, but failed.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1594203,
+            "y": 0.8041667,
+            "w": 0.691358,
+            "h": 0.0857639
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-try-try-again-5dd63c0c/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "Sonia watched Hannah make it. She tried too, but failed.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.7219538,
+            "h": 0.0767361
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-try-try-again-5dd63c0c/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "Sonia watched Derek make it. She tried too, but failed.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1433172,
+            "y": 0.8086806,
+            "w": 0.6940419,
+            "h": 0.0767361
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-try-try-again-5dd63c0c/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "Sonia watched Josie make it. She tried too, but failed.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.6736447,
+            "h": 0.0767361
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-try-try-again-5dd63c0c/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "Every time Sonia tried, her muscles got a little stronger.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.143854,
+            "y": 0.8086806,
+            "w": 0.6484165,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-try-try-again-5dd63c0c/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "One day, Sonia made it across at last. Zaki tried too, but failed.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.7597222,
+            "w": 0.7176597,
+            "h": 0.1256944
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p013",
+      "imagePath": "public/raz-reader/library/books/e-try-try-again-5dd63c0c/pages/013.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p013-aligned-13",
+          "english": "Sonia helped him up. \"Try, try again,\" Sonia said.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1261406,
+            "y": 0.8086806,
+            "w": 0.6162104,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p014",
+      "imagePath": "public/raz-reader/library/books/e-try-try-again-5dd63c0c/pages/014.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p014-aligned-14",
+          "english": "Try, Try Again Connections Writing and Art How would you help Sonia? Draw a picture and write about it. Math To make it across the monkey bars, Sonia has to grab ten bars. If Sonia crosses the monkey bars six times, how many bars will she grab in all? Tell a friend how you found your answer. A-z",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1674718,
+            "y": 0.2645833,
+            "w": 0.6725711,
+            "h": 0.4347222
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

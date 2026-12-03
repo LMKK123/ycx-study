@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "id": "e-in-the-mountains-3464ef86",
+  "title": "In the Mountains",
+  "level": "E",
+  "revision": "e02e65ed1723d94f898136ac28dafea33c2b4e3956d23a699a218dcd3136994b",
+  "source": "E.PDF/In the Mountains.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-in-the-mountains-3464ef86/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.2710548,
+            "y": 0.1153854,
+            "w": 0.0279799,
+            "h": 0.0192292
+          },
+          "audio": "library/audio/8fb4a1bcb9d38b859cd2fba8682e8c059c245c43b867aca8cf43b06a91406289.mp3",
+          "audioName": "raz_inthemountains_le25_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-in-the-mountains-3464ef86/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.258814,
+            "y": 0.0690052,
+            "w": 0.0297279,
+            "h": 0.0203594
+          },
+          "audio": "library/audio/8fb4a1bcb9d38b859cd2fba8682e8c059c245c43b867aca8cf43b06a91406289.mp3",
+          "audioName": "raz_inthemountains_le25_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-in-the-mountains-3464ef86/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1311554,
+            "y": 0.6821234,
+            "w": 0.0297287,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/bb37893b6247e555994cb15941254a1b46f29d6615f77d462e1191e1cd72139b.mp3",
+          "audioName": "raz_inthemountains_le25_p3_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-in-the-mountains-3464ef86/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1433969,
+            "y": 0.6855172,
+            "w": 0.0314775,
+            "h": 0.020362
+          },
+          "audio": "library/audio/aa10510728edf8197be35218e478caa7ae803583547804afd36834febabde5b2.mp3",
+          "audioName": "raz_inthemountains_le25_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-in-the-mountains-3464ef86/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1335725,
+            "y": 0.6854776,
+            "w": 0.028496,
+            "h": 0.0172813
+          },
+          "audio": "library/audio/60203c3f9e13555c6c2b52f9d4e8988138c304ca75b5eafa479223e47d9634fb.mp3",
+          "audioName": "raz_inthemountains_le25_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-in-the-mountains-3464ef86/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1478205,
+            "y": 0.6843255,
+            "w": 0.0302762,
+            "h": 0.0172813
+          },
+          "audio": "library/audio/6a98f8359f4e7dee06f8618aaaa3d581b21e4931b2d7483f98deecce5b3790c1.mp3",
+          "audioName": "raz_inthemountains_le25_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-in-the-mountains-3464ef86/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1371345,
+            "y": 0.6843255,
+            "w": 0.0284952,
+            "h": 0.020737
+          },
+          "audio": "library/audio/2fd83f54119488841c62dfaf65093459fdd2000c467b1ca53943910535711d81.mp3",
+          "audioName": "raz_inthemountains_le25_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-in-the-mountains-3464ef86/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1442585,
+            "y": 0.6843255,
+            "w": 0.0284952,
+            "h": 0.0195849
+          },
+          "audio": "library/audio/3f43c178e4b1f7aceda67fcc27410cff493f911400cba5395e258d944c8731c5.mp3",
+          "audioName": "raz_inthemountains_le25_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-in-the-mountains-3464ef86/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1353535,
+            "y": 0.6808693,
+            "w": 0.0302762,
+            "h": 0.0218896
+          },
+          "audio": "library/audio/996b12f05a27b67ed7c35bd5ebca4efc59768366e4688d42ba19febf95d43c6f.mp3",
+          "audioName": "raz_inthemountains_le25_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-in-the-mountains-3464ef86/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1424775,
+            "y": 0.6831734,
+            "w": 0.0284952,
+            "h": 0.0195854
+          },
+          "audio": "library/audio/c1fc2710b866ffaaba24b644c35c62acf22064b0074e1e29b11be15c3e4247a0.mp3",
+          "audioName": "raz_inthemountains_le25_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-in-the-mountains-3464ef86/pages/011.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/b98c59218c5d7593a793d6d5cf0cb69cc6b35fdf05b7b2125a584ef2629049d8.mp3",
+  "fullAudioName": "In the Mountains.mp3",
+  "cover": "library/books/e-in-the-mountains-3464ef86/cover.webp"
+}

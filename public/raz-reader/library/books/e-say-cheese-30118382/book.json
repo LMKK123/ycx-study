@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-say-cheese-30118382",
+  "title": "Say Cheese",
+  "level": "E",
+  "revision": "1272d4593dfbad9665a5c1b33a4c0cd370282fd075ae1458625f2b5b267043d3",
+  "imageRevision": "48d879db47a31a51701df81661abba06a1ee52b4763149c3928de8e3589764e9",
+  "source": "Say Cheese.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-say-cheese-30118382/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.3891573,
+            "y": 0.1131944,
+            "w": 0.2114868,
+            "h": 0.0864583
+          },
+          "audio": "library/audio/5c42e32c4a0440eb7ffc77d58de793ab51ae7224192b4ea63b1b8b225f3388e4.mp3",
+          "audioName": "Say Cheese.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 1.39,
+          "text": "Say Cheese"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-say-cheese-30118382/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.22,
+            "y": 0.067,
+            "w": 0.55,
+            "h": 0.17
+          },
+          "audio": "library/audio/5c42e32c4a0440eb7ffc77d58de793ab51ae7224192b4ea63b1b8b225f3388e4.mp3",
+          "audioName": "Say Cheese.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 1.39,
+          "text": "Say Cheese"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.155,
+            "y": 0.75,
+            "w": 0.66,
+            "h": 0.115
+          },
+          "audio": "library/audio/5c42e32c4a0440eb7ffc77d58de793ab51ae7224192b4ea63b1b8b225f3388e4.mp3",
+          "audioName": "Say Cheese.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 4.36,
+          "end": 10.68,
+          "text": "Focus Question What are the steps for making cheese?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-say-cheese-30118382/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-say-cheese-30118382/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1733763,
+            "y": 0.3319444,
+            "w": 0.6623725,
+            "h": 0.540625
+          },
+          "audio": "library/audio/5c42e32c4a0440eb7ffc77d58de793ab51ae7224192b4ea63b1b8b225f3388e4.mp3",
+          "audioName": "Say Cheese.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 10.68,
+          "end": 33.76,
+          "text": "What You Need to Make Cheese 2 cups of milk LI teaspoons of lemon juice or vinegar a pinch of salt cheesecloth or thin washcloth strainer wooden spoon stainless steel pot plastic wrap"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-say-cheese-30118382/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.7597222,
+            "w": 0.5308642,
+            "h": 0.1315972
+          },
+          "audio": "library/audio/5c42e32c4a0440eb7ffc77d58de793ab51ae7224192b4ea63b1b8b225f3388e4.mp3",
+          "audioName": "Say Cheese.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 33.76,
+          "end": 40.75,
+          "text": "•Vjfii. Want to make cheese? Ask an adult for help. Fill a pot with milk."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-say-cheese-30118382/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.7111111,
+            "w": 0.6881374,
+            "h": 0.171875
+          },
+          "audio": "library/audio/5c42e32c4a0440eb7ffc77d58de793ab51ae7224192b4ea63b1b8b225f3388e4.mp3",
+          "audioName": "Say Cheese.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 40.75,
+          "end": 48.74,
+          "text": "Have your helper put the pot on the burner. Have your helper turn on the stove."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-say-cheese-30118382/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.8086806,
+            "w": 0.5877617,
+            "h": 0.0746528
+          },
+          "audio": "library/audio/5c42e32c4a0440eb7ffc77d58de793ab51ae7224192b4ea63b1b8b225f3388e4.mp3",
+          "audioName": "Say Cheese.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 48.74,
+          "end": 55.55,
+          "text": "Stir the salt into the milk. Stir until the milk bubbles."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-say-cheese-30118382/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1417069,
+            "y": 0.70625,
+            "w": 0.6044015,
+            "h": 0.1881944
+          },
+          "audio": "library/audio/5c42e32c4a0440eb7ffc77d58de793ab51ae7224192b4ea63b1b8b225f3388e4.mp3",
+          "audioName": "Say Cheese.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 55.55,
+          "end": 63.64,
+          "text": "Have your helper turn off the stove. Stir the lemon juice into the pot."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-say-cheese-30118382/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.809375,
+            "w": 0.5845411,
+            "h": 0.0736111
+          },
+          "audio": "library/audio/5c42e32c4a0440eb7ffc77d58de793ab51ae7224192b4ea63b1b8b225f3388e4.mp3",
+          "audioName": "Say Cheese.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 63.64,
+          "end": 68.89,
+          "text": "Line a strainer with cloth. Wait ten minutes."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-say-cheese-30118382/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.7111111,
+            "w": 0.7219538,
+            "h": 0.1802083
+          },
+          "audio": "library/audio/5c42e32c4a0440eb7ffc77d58de793ab51ae7224192b4ea63b1b8b225f3388e4.mp3",
+          "audioName": "Say Cheese.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 68.89,
+          "end": 81.14,
+          "text": "The curds, or chunks, in the pot will become cheese. Empty the pot into the strainer. Drain the whey, or the liquid."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-say-cheese-30118382/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.809375,
+            "w": 0.6833065,
+            "h": 0.0736111
+          },
+          "audio": "library/audio/5c42e32c4a0440eb7ffc77d58de793ab51ae7224192b4ea63b1b8b225f3388e4.mp3",
+          "audioName": "Say Cheese.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 81.14,
+          "end": 88.46,
+          "text": "Press the curds into the cloth. Make the curds into a ball."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-say-cheese-30118382/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.4288782,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/5c42e32c4a0440eb7ffc77d58de793ab51ae7224192b4ea63b1b8b225f3388e4.mp3",
+          "audioName": "Say Cheese.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 88.46,
+          "end": 92.65,
+          "text": "Wrap the ball. Put it in the fridge."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-say-cheese-30118382/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.809375,
+            "w": 0.4272678,
+            "h": 0.0739583
+          },
+          "audio": "library/audio/5c42e32c4a0440eb7ffc77d58de793ab51ae7224192b4ea63b1b8b225f3388e4.mp3",
+          "audioName": "Say Cheese.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 92.65,
+          "end": 95.44,
+          "text": "Yu m! You made Cheese."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-say-cheese-30118382/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.1674718,
+            "y": 0.3052083,
+            "w": 0.6655931,
+            "h": 0.35625
+          },
+          "audio": "library/audio/5c42e32c4a0440eb7ffc77d58de793ab51ae7224192b4ea63b1b8b225f3388e4.mp3",
+          "audioName": "Say Cheese.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 95.44,
+          "end": 117.36,
+          "text": "Say Connections Writing and Art What is your favorite food to eat with cheese? Draw a picture and write about it. Social Studies What are three safety rules you should follow when cooking? Share your ideas with a partner. A-z"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/5c42e32c4a0440eb7ffc77d58de793ab51ae7224192b4ea63b1b8b225f3388e4.mp3",
+  "fullAudioName": "Say Cheese.mp3",
+  "cover": "library/books/e-say-cheese-30118382/cover.webp"
+}

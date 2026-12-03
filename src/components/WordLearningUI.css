@@ -1,0 +1,80 @@
+.word-learning-page .word-fit-text { min-width: 0; max-width: 100%; white-space: nowrap; overflow-wrap: normal; text-wrap: nowrap; }
+.word-fit-text > span { display: inline-block; white-space: nowrap; }
+.word-learning-page .word-group-progress { display: flex; gap: 8px; max-width: 620px; margin: 24px auto; }
+.word-group-progress-segment { flex: 1; min-width: 0; height: 10px; overflow: hidden; border-radius: 999px; background: #dbeafe; }
+.word-group-progress-fill { height: 100%; border-radius: inherit; background: #3b82f6; transition: width .25s ease; }
+@media (prefers-reduced-motion: reduce) { .word-group-progress-fill { transition: none; } }
+.word-learning-page .recognition-word { min-width: 0; max-width: 100%; }
+.word-learning-page .recognition-word > button { flex-shrink: 0; }
+.word-learning-page .meaning-options .meaning-option-text { color: inherit; font-size: inherit; }
+.word-learning-page .recognition-correction { margin-top: 24px; }
+.word-learning-page .recognition-correction p { margin: 0 0 28px; }
+.word-learning-page .recognition-result { display: flex; align-items: center; justify-content: center; gap: 12px; }
+.recognition-feedback-label { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.word-learning-page .recognition-correction-text { display: inline-block; max-width: 100%; color: #326da7; font-size: clamp(26px, 4vw, 36px); font-weight: 700; line-height: 1.6; overflow-wrap: anywhere; transform-origin: top left; }
+.word-learning-page .recognition-result .recognition-correction-text { min-width: 0; flex: 0 1 auto; }
+.recognition-result-icon { width: 32px; height: 32px; flex: 0 0 32px; }
+.recognition-correction.is-correct .recognition-result-icon { color: #15803d; }
+.recognition-correction.is-incorrect .recognition-result-icon { color: #dc2626; }
+.recognition-next-slot { min-height: 48px; }
+.word-learning-page .recognition-next { min-height: 48px; min-width: 140px; font-size: 16px; }
+
+.word-prestudy { max-width: 680px; margin: 20px auto; }
+.word-prestudy .word-prestudy-copy { width: 100%; min-width: 0; }
+.word-learning-page .word-prestudy .word-prestudy-copy h1 { font-size: clamp(48px, 9vw, 96px); white-space: nowrap; text-wrap: nowrap; overflow-wrap: normal; }
+.word-learning-page .word-prestudy .word-prestudy-copy p { font-size: clamp(26px, 5vw, 42px); font-weight: 800; }
+.word-prestudy .word-prestudy-copy > button { margin-top: 20px; }
+
+.word-learning-page .word-matching { max-width: 740px; margin: 16px auto; padding: 28px; border-radius: 24px; background: #f5f6f8; color: #202126; }
+.word-matching-round { margin-bottom: 8px; color: #5264a0; font-size: 13px; font-weight: 700; }
+.word-matching h1 { font-size: 30px; margin: 0 0 6px; }
+.word-matching > p { color: #797e87; font-size: 16px; line-height: 1.7; margin: 0 0 20px; }
+.word-matching-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.word-matching-column { display: grid; grid-auto-rows: 1fr; gap: 10px; min-width: 0; }
+.word-learning-page .word-matching-column button { position: relative; display: flex; align-items: center; justify-content: center; min-width: 0; width: 100%; min-height: 62px; border: 2px solid #e8e9ed; border-radius: 16px; background: #fff; color: #34373d; padding: 10px 14px; font-size: 20px; line-height: 1.5; box-shadow: 0 3px 9px #19265009; overflow-wrap: anywhere; }
+.word-matching-column .word-fit-text { display: block; width: 100%; }
+.word-learning-page .word-matching-column button.selected, .word-learning-page .word-matching-column button.paired { border-color: #214bff; color: #214bff; background: #eef2ff; }
+.word-learning-page .word-matching-column button.has-pair-number { padding-left: 32px; }
+.word-matching-pair-number { position: absolute; left: 7px; top: 50%; transform: translateY(-50%); display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: currentColor; font: 700 12px/1 system-ui; }
+.word-matching-pair-number > span { color: white; }
+.word-learning-page .word-matching-column button.pair-correct { border-color: #2ac59c; color: #139d7a; background: #e5faf3; }
+.word-learning-page .word-matching-column button.pair-wrong { border-color: #ec6665; color: #bd4746; background: #fff0ef; animation: word-pair-shake .36s ease-in-out; }
+.word-learning-page .word-matching-column button:disabled { opacity: 1; cursor: default; }
+.word-matching-status { min-height: 40px; display: flex; align-items: center; margin: 10px 0 8px; color: #7c8590; font-size: 14px; }
+.word-matching-success { display: block; width: 100%; border-radius: 12px; padding: 8px 12px; background: #e0f8f1; color: #25b997; font-size: 18px; }
+.word-matching-action { min-height: 48px; }
+.word-learning-page :is(.word-matching-continue, .word-matching-submit, .word-matching-retry) { width: 100%; min-height: 48px; padding: 10px 16px; border-radius: 14px; background: #214bff; color: #fff; font-size: 18px; font-weight: 700; }
+.word-learning-page .word-matching-submit:disabled { background: #e0e4ed; color: #818a9b; cursor: not-allowed; }
+.word-matching button:focus-visible { outline: 3px solid #96adff; outline-offset: 2px; }
+@keyframes word-pair-shake { 0%,100% { transform: translateX(0); } 25%,75% { transform: translateX(-4px); } 50% { transform: translateX(4px); } }
+@media (max-width: 600px) {
+  .word-learning-page .word-matching { padding: 16px 12px; }
+  .word-matching-columns { gap: 10px; }
+  .word-matching-column { gap: 8px; }
+  .word-learning-page .word-matching-column button { min-height: 54px; padding: 8px; font-size: 17px; border-radius: 14px; }
+  .word-matching h1 { font-size: 25px; }
+  .word-matching > p { font-size: 14px; margin-bottom: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { .word-learning-page .word-matching-column button.pair-wrong { animation: none; } }
+
+/* Hand drawn recall flow */
+.word-sketch-pad { max-width: 520px; margin: 18px auto; padding: 22px; border-radius: 24px; background: #f7fbff; box-shadow: 0 8px 24px rgba(45, 83, 140, .12); text-align: center; }
+.word-sketch-progress { margin: 0 0 14px; color: #687a98; font-size: 14px; line-height: 1.6; }
+.word-sketch-heading { display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 14px; }
+.word-sketch-heading h2 { margin: 0; color: #1e3a67; font-size: clamp(30px, 8vw, 48px); }
+.word-sketch-heading small { color: #71809b; }
+.word-sketch-canvas { display: block; width: min(100%, 280px); aspect-ratio: 1; margin: 0 auto; border: 3px solid #b9d0ed; border-radius: 18px; background: #fff; touch-action: none; }
+.word-sketch-meaning { min-height: 28px; margin: 14px 0; color: #3f5f8a; font-size: 20px; font-weight: 700; }
+.word-sketch-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
+.word-sketch-actions button { min-height: 42px; padding: 8px 15px; border-radius: 12px; background: #e8f1ff; color: #315a91; font-weight: 700; }
+.word-sketch-actions .primary-btn { background: #3b82f6; color: #fff; }
+.word-sketch-actions button:disabled { opacity: .45; cursor: not-allowed; }
+.word-sketch-error { margin: 12px 0 0; color: #c13d4a; font-size: 13px; }
+.recognition-sketch, .recognition-answer-sketch { display: block; width: min(100%, 180px); aspect-ratio: 1; margin: 12px auto; border: 2px solid #c9d8ef; border-radius: 14px; object-fit: contain; background: #fff; }
+.meaning-options.image-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.meaning-options.image-grid button { min-height: 130px; padding: 8px; }
+.meaning-option-image { display: block; width: 100%; height: 112px; object-fit: contain; border-radius: 10px; background: #fff; }
+.recognition-rescue { position: fixed; right: 16px; bottom: calc(20px + env(safe-area-inset-bottom)); z-index: 20; width: 136px; margin: 0; padding: 8px; border: 2px solid #ffd166; border-radius: 16px; background: #fffdf2; box-shadow: 0 8px 22px rgba(53, 61, 90, .22); animation: sketch-rescue-in .2s ease-out; }
+.recognition-rescue img { display: block; width: 100%; aspect-ratio: 1; object-fit: contain; border-radius: 10px; background: #fff; }
+.recognition-rescue figcaption { margin-top: 5px; color: #8a6810; font-size: 12px; text-align: center; }
+@keyframes sketch-rescue-in { from { opacity: 0; transform: translateY(8px) scale(.94); } to { opacity: 1; transform: none; } }

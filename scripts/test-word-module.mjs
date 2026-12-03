@@ -1,5 +1,6 @@
 import { buildQuestionOptions, NONE_OF_THE_ABOVE } from '../src/lib/wordQuiz.js'
 import { calculateNextInterval, updateWordMemory } from '../src/lib/sspScheduler.js'
+import { sessionRetryNeeded } from '../src/lib/wordPractice.js'
 import { parsePastedWords, validateWordRows } from '../src/lib/wordImport.js'
 import { getStudyDate, toStudyKey } from '../src/utils/date.js'
 
@@ -42,6 +43,13 @@ assert(first.next_review_date === '2026-08-08', '新词首次复习应安排在�
 assert(second.halflife_days > first.halflife_days, '答对后半衰期应增加')
 assert(missed.difficulty === second.difficulty + 2, '答错后难度应增加 2')
 assert(calculateNextInterval(second.halflife_days) >= 1, '复习间隔不能小于一天')
+assert(calculateNextInterval(5000) > 21, '稳定的旧词允许超过三周再复习')
+assert(calculateNextInterval(100000) === 999, '复习间隔上限应为 999 天')
+
+// dhp-web-v2：同日重考不走半衰期增长，只安排次日复习。
+const sameDayRetry = updateWordMemory(second, true, new Date('2026-08-08T09:00:00+08:00'))
+assert(sameDayRetry.halflife_days === second.halflife_days, '同日重考不应增长半衰期')
+assert(sameDayRetry.next_review_date === '2026-08-09', '同日重考应安排在次日复习')
 
 const beforeCutoff = new Date(2026, 7, 8, 3, 59, 59)
 const atCutoff = new Date(2026, 7, 8, 4, 0, 0)
@@ -55,6 +63,14 @@ const beforeCutoffReview = updateWordMemory(
   new Date(2026, 7, 8, 3, 0, 0)
 )
 assert(beforeCutoffReview.next_review_date === '2026-08-08', '凌晨 4 点前学习的次日复习日期错误')
+
+// 错词穿插重考：连续答对两次才算过关。
+const attempt = (wordId, isCorrect) => ({ wordId, selectedIndex: 0, isCorrect })
+assert(sessionRetryNeeded([attempt('w', true)], 'w') === false, '首次答对不需要重考')
+assert(sessionRetryNeeded([attempt('w', false)], 'w') === true, '答错后需要重考')
+assert(sessionRetryNeeded([attempt('w', false), attempt('w', true)], 'w') === true, '答错后只连续对一次仍需再考')
+assert(sessionRetryNeeded([attempt('w', false), attempt('w', true), attempt('w', true)], 'w') === false, '连续答对两次即过关')
+assert(sessionRetryNeeded([attempt('w', false), attempt('w', true), attempt('w', false), attempt('w', true)], 'w') === true, '中途答错应重新计数')
 
 const tab = String.fromCharCode(9)
 const newline = String.fromCharCode(10)

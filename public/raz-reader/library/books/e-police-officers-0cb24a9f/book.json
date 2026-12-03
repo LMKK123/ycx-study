@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 1,
+  "id": "e-police-officers-0cb24a9f",
+  "title": "Police Officers",
+  "level": "E",
+  "revision": "0681297500c7408df506c699258e9c9b63a9e9d8dfeba88560995c5b86f51471",
+  "source": "E.PDF/Police Officers.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-police-officers-0cb24a9f/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1975734,
+            "y": 0.1821256,
+            "w": 0.017562,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/9297dabfa9d2d36e3d74cecc0babc856fa1dbfd23e7ba117d31b17205e4a0a07.mp3",
+          "audioName": "raz_policeofficers_le26_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-police-officers-0cb24a9f/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.2005,
+            "y": 0.0904992,
+            "w": 0.0168307,
+            "h": 0.023752
+          },
+          "audio": "library/audio/9297dabfa9d2d36e3d74cecc0babc856fa1dbfd23e7ba117d31b17205e4a0a07.mp3",
+          "audioName": "raz_policeofficers_le26_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-police-officers-0cb24a9f/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.0885422,
+            "y": 0.3337077,
+            "w": 0.0146349,
+            "h": 0.0260177
+          },
+          "audio": "library/audio/e23214ba01091a2035d5f0f0f8e4dc89db1ecc45337fef964e4a9973164d2550.mp3",
+          "audioName": "raz_policeofficers_le26_p3_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-police-officers-0cb24a9f/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1507411,
+            "y": 0.51357,
+            "w": 0.017562,
+            "h": 0.0294114
+          },
+          "audio": "library/audio/289bf16da28fac33677e29bb681162fc936854e988e75453c655a2b229efad70.mp3",
+          "audioName": "raz_policeofficers_le26_p4_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-police-officers-0cb24a9f/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.0863469,
+            "y": 0.306558,
+            "w": 0.0160984,
+            "h": 0.0260185
+          },
+          "audio": "library/audio/c1dc68be0d9a1a2d08c90f99af455c94dddabb6002c2fa35972ba4827e44b3af.mp3",
+          "audioName": "raz_policeofficers_le26_p5_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-police-officers-0cb24a9f/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1265932,
+            "y": 0.6515781,
+            "w": 0.0168302,
+            "h": 0.027149
+          },
+          "audio": "library/audio/ae04bfc3a4b1b115ea43a1d85b5addf229deedd4aada76b241c01b1c8989f2a7.mp3",
+          "audioName": "raz_policeofficers_le26_p6_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-police-officers-0cb24a9f/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1397646,
+            "y": 0.4988647,
+            "w": 0.0168307,
+            "h": 0.0248865
+          },
+          "audio": "library/audio/48568cd8177877b74799304975a74fbf3dc2bc516d670ff515a8b98c7b6b8ae0.mp3",
+          "audioName": "raz_policeofficers_le26_p7_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-police-officers-0cb24a9f/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1478141,
+            "y": 0.77488,
+            "w": 0.0153667,
+            "h": 0.0248865
+          },
+          "audio": "library/audio/1e276f8dd8c87c4d0ad289108bfe8fcc2ff72b40f5314c5e351473b224530175.mp3",
+          "audioName": "raz_policeofficers_le26_p8_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-police-officers-0cb24a9f/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1163484,
+            "y": 0.5588188,
+            "w": 0.0182943,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/8e55a84a23568512dfd5df44f3a661e847fae0c52ac8e1566f79d081d1cb72bb.mp3",
+          "audioName": "raz_policeofficers_le26_p9_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-police-officers-0cb24a9f/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1243979,
+            "y": 0.5735242,
+            "w": 0.0182938,
+            "h": 0.0248865
+          },
+          "audio": "library/audio/28dacef15a78572ee058d3e4ccf349c88cb1e9a0d57d267e43953ef2f48c8bda.mp3",
+          "audioName": "raz_policeofficers_le26_p10_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-police-officers-0cb24a9f/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.117812,
+            "y": 0.6346095,
+            "w": 0.016099,
+            "h": 0.0248873
+          },
+          "audio": "library/audio/4b0e62f058d304cc28b822fc1af59acefad8e80a2c1b7385d08451386e5d414f.mp3",
+          "audioName": "raz_policeofficers_le26_p11_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-police-officers-0cb24a9f/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.1251297,
+            "y": 0.7285,
+            "w": 0.017562,
+            "h": 0.023756
+          },
+          "audio": "library/audio/5505459e4aba2beb0f847cb8415153d2631a45c50f0087653610e30c1407834a.mp3",
+          "audioName": "raz_policeofficers_le26_p12_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-police-officers-0cb24a9f/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [
+        {
+          "type": "unsupported-swf",
+          "pdfPage": 13,
+          "annotation": 0,
+          "assets": [
+            "rk_000624_listen.swf"
+          ]
+        }
+      ],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [
+    {
+      "type": "unsupported-swf",
+      "pdfPage": 13,
+      "annotation": 0,
+      "assets": [
+        "rk_000624_listen.swf"
+      ]
+    }
+  ],
+  "fullAudio": "library/audio/67410f2cf84964dc31f89528e8a4a0b72030811d9ef4946106ac3076be7ee3d8.mp3",
+  "fullAudioName": "Police Officers.mp3",
+  "cover": "library/books/e-police-officers-0cb24a9f/cover.webp"
+}

@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "e-the-contest-fc6b9dd7",
+  "title": "The Contest",
+  "level": "E",
+  "revision": "8ebff6128180638e8f999ebe6f2660a8c1e71d1b26357b7585f559be870d4643",
+  "source": "E.PDF/The Contest.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-the-contest-fc6b9dd7/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.2056224,
+            "y": 0.1742029,
+            "w": 0.017562,
+            "h": 0.0248905
+          },
+          "audio": "library/audio/62411dcea7620a404fc1cd1ef5d6ab6c40b8ab5e87cfc302cd37821047922e9a.mp3",
+          "audioName": "raz_thecontest_le17_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-the-contest-fc6b9dd7/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.1983052,
+            "y": 0.0938889,
+            "w": 0.0197573,
+            "h": 0.0248873
+          },
+          "audio": "library/audio/62411dcea7620a404fc1cd1ef5d6ab6c40b8ab5e87cfc302cd37821047922e9a.mp3",
+          "audioName": "raz_thecontest_le17_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-the-contest-fc6b9dd7/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1265932,
+            "y": 0.698091,
+            "w": 0.0190255,
+            "h": 0.0294114
+          },
+          "audio": "library/audio/90f074716ce0f7f06d0462a6e4faf97f8206a2eb4c3c53293b52eb40677f35f8.mp3",
+          "audioName": "raz_thecontest_le17_p3_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-the-contest-fc6b9dd7/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1148854,
+            "y": 0.6515781,
+            "w": 0.0182938,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/39c7f8eb863748e5068fcddd2b155f38ecefe5b89d8edc7362d61c8c7d53890d.mp3",
+          "audioName": "raz_thecontest_le17_p4_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-the-contest-fc6b9dd7/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1163484,
+            "y": 0.7341562,
+            "w": 0.0182943,
+            "h": 0.0260177
+          },
+          "audio": "library/audio/fb43cb4343544ab8a946f4a2f79ced774185c549fea5c02a18cb77195a5a46cc.mp3",
+          "audioName": "raz_thecontest_le17_p5_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-the-contest-fc6b9dd7/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.127325,
+            "y": 0.6628897,
+            "w": 0.0190255,
+            "h": 0.0226248
+          },
+          "audio": "library/audio/0d03a470b90c54b31b48ba992bd56cbd0024a959466fd48086754171ecb6053f.mp3",
+          "audioName": "raz_thecontest_le17_p6_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-the-contest-fc6b9dd7/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1185438,
+            "y": 0.7273688,
+            "w": 0.0182937,
+            "h": 0.0260185
+          },
+          "audio": "library/audio/6bd1e6a93a82b7b68b7bbcb351cd337e2b9c068a2cde4b6b7bc020bdde9a1dc9.mp3",
+          "audioName": "raz_thecontest_le17_p7_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-the-contest-fc6b9dd7/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1258615,
+            "y": 0.6561031,
+            "w": 0.0190255,
+            "h": 0.0248865
+          },
+          "audio": "library/audio/e82d7eb71a9bd02eac6b13d05ae2abfe358ca7f5e61de89d9afe49524c58d353.mp3",
+          "audioName": "raz_thecontest_le17_p8_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-the-contest-fc6b9dd7/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1229344,
+            "y": 0.7318937,
+            "w": 0.017562,
+            "h": 0.0226248
+          },
+          "audio": "library/audio/38b450a0cba5bcfb0f5d9e44274416ba1a5c785feaf88555f7dbda6e14f5f285.mp3",
+          "audioName": "raz_thecontest_le17_p9_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-the-contest-fc6b9dd7/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1280568,
+            "y": 0.7285,
+            "w": 0.0182937,
+            "h": 0.023756
+          },
+          "audio": "library/audio/6cc566c9a1e0f26abe2e60eb2576ee74204ded00959255131357aa0998e51a3c.mp3",
+          "audioName": "raz_thecontest_le17_p10_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-the-contest-fc6b9dd7/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.1075677,
+            "y": 0.7273688,
+            "w": 0.0212208,
+            "h": 0.0260185
+          },
+          "audio": "library/audio/0fe2d5defce0d7aa2ab4527c9de07b960a50ad034c45642687091cc2b3e37f2e.mp3",
+          "audioName": "raz_thecontest_le17_p11_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-the-contest-fc6b9dd7/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.1126901,
+            "y": 0.7273688,
+            "w": 0.0204891,
+            "h": 0.0271498
+          },
+          "audio": "library/audio/13d5bbb9ecd4436957f4b18f51ea1d9d3b2e432f9e1f29ba892537dc999ad2f9.mp3",
+          "audioName": "raz_thecontest_le17_p12_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-the-contest-fc6b9dd7/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/28b0737ac68a9341d0282bf08fb1ef1d91272ab7dd260f98bc6976f6cf733c87.mp3",
+  "fullAudioName": "The Contest.mp3",
+  "cover": "library/books/e-the-contest-fc6b9dd7/cover.webp"
+}

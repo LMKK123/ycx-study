@@ -1,8 +1,9 @@
-// Supabase-backed task data layer. All data lives in the `tasks` table
+// CloudBase-backed task data layer. All data lives in the `tasks` table
 // and uploaded media in the `media` storage bucket.
-import { supabase, MEDIA_BUCKET } from '../lib/supabase'
+import { database, MEDIA_BUCKET } from '../lib/cloudbase'
 import { requireCurrentUser } from '../lib/auth'
 import { toKey, fromKey, addDays } from '../utils/date'
+import { trackCloudOperation } from './cloudSync'
 
 // Spaced-repetition memory curve (in days from the origin day).
 export const MEMORY_DAYS = [1, 2, 4, 7, 15]
@@ -37,7 +38,7 @@ function fromRow(r) {
 
 export async function getTasks(dateKey) {
   const userId = requireCurrentUser()
-  const { data, error } = await supabase
+  const { data, error } = await database
     .from('tasks')
     .select('*')
     .eq('user_id', userId)
@@ -98,11 +99,14 @@ export async function addTask(dateKey, { title, note, memoryEnabled, media }) {
     }]
   }
 
-  const { error } = await supabase.from('tasks').insert(rows)
+  const { error } = await database.from('tasks').insert(rows)
   if (error) throw error
 }
 
 export async function updateTask(id, patch) {
+  return trackCloudOperation(requireCurrentUser(), `task:${id}`, () => saveTask(id, patch))
+}
+async function saveTask(id, patch) {
   const userId = requireCurrentUser()
   const row = {}
   if ('completed' in patch) row.completed = patch.completed
@@ -112,7 +116,7 @@ export async function updateTask(id, patch) {
     row.media_url = patch.media?.[0]?.url || null
     row.media_type = patch.media?.[0]?.type || null
   }
-  const { error } = await supabase.from('tasks').update(row).eq('user_id', userId).eq('id', id)
+  const { error } = await database.from('tasks').update(row).eq('user_id', userId).eq('id', id)
   if (error) throw error
 }
 
@@ -124,7 +128,7 @@ export async function updateTaskDetails(id, { title, note }) {
   if (typeof title === 'string') row.title = title.trim()
   if (typeof note === 'string') row.note = note.trim()
   if (Object.keys(row).length === 0) return
-  const { error } = await supabase.from('tasks').update(row).eq('user_id', userId).eq('id', id)
+  const { error } = await database.from('tasks').update(row).eq('user_id', userId).eq('id', id)
   if (error) throw error
 }
 
@@ -132,14 +136,14 @@ export async function deleteTask(task) {
   const userId = requireCurrentUser()
   // Deleting a memory origin removes the whole review group.
   if (task.memoryEnabled && task.memoryGroupId) {
-    const { error } = await supabase
+    const { error } = await database
       .from('tasks')
       .delete()
       .eq('user_id', userId)
       .eq('memory_group_id', task.memoryGroupId)
     if (error) throw error
   } else {
-    const { error } = await supabase.from('tasks').delete().eq('user_id', userId).eq('id', task.id)
+    const { error } = await database.from('tasks').delete().eq('user_id', userId).eq('id', task.id)
     if (error) throw error
   }
 }
@@ -149,16 +153,19 @@ export async function uploadMedia(taskId, file, index = 0) {
   const type = file.type.startsWith('video') ? 'video' : 'image'
   const ext = (file.name.split('.').pop() || 'dat').toLowerCase()
   const path = `${userId}/${taskId}-${Date.now()}-${index}.${ext}`
-  const { error } = await supabase.storage
+  const { error } = await database.storage
     .from(MEDIA_BUCKET)
     .upload(path, file, { upsert: true, contentType: file.type })
   if (error) throw error
-  const { data } = supabase.storage.from(MEDIA_BUCKET).getPublicUrl(path)
+  const { data } = database.storage.from(MEDIA_BUCKET).getPublicUrl(path)
   return { url: data.publicUrl, type }
 }
 
 // Upload several files (images/videos mixed) and return the media list.
 export async function uploadMediaFiles(taskId, files) {
+  return trackCloudOperation(requireCurrentUser(), `media:${taskId}`, () => uploadFiles(taskId, files))
+}
+async function uploadFiles(taskId, files) {
   const list = []
   for (let i = 0; i < files.length; i++) {
     list.push(await uploadMedia(taskId, files[i], i))
@@ -169,7 +176,7 @@ export async function uploadMediaFiles(taskId, files) {
 // Memory overview: group memory-enabled tasks and report completion per day.
 export async function getMemoryOverview() {
   const userId = requireCurrentUser()
-  const { data, error } = await supabase
+  const { data, error } = await database
     .from('tasks')
     .select('*')
     .eq('user_id', userId)

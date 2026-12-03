@@ -1,10 +1,34 @@
-import { supabase } from '../lib/supabase'
+import { database } from '../lib/cloudbase'
 import { requireCurrentUser } from '../lib/auth'
-import { updateWordMemory } from '../lib/sspScheduler'
+import { isCurrentWordMemory, memoryAnswerTime, scheduleWordMemory } from '../lib/wordMemory'
+import { loadWordMemoryBaselines } from './wordMemory'
+import { selectDueWords } from '../lib/wordScheduling'
 import { buildQuestionOptions } from '../lib/wordQuiz'
+import {
+  createWordReinforcementQuestion,
+  getWordPracticeProgress,
+  isWordReinforcementQuestion
+} from '../lib/wordPractice'
+
+import { getStudyDate, toKey, toStudyKey } from '../utils/date'
+import { getGrowth, updateGrowth } from './growth'
+import { clozeContext } from '../lib/twoPassWords'
+import { getDailyWordCandidates } from './wordLoading'
+import { WORD_DAY_PASS_RULE, WORD_KNOWLEDGE_PARAMETERS, WORD_KNOWLEDGE_VERSION } from '../lib/wordKnowledge'
+import { WORD_GROUP_SIZE } from '../lib/learningPlan'
 
 const learnerId = () => requireCurrentUser()
-const MAX_REVIEW_SESSION = 50
+
+// Queue/session views only need display + quiz fields; skip tags etc.
+const QUEUE_WORD_COLUMNS = 'id, book_id, spelling, chinese, part_of_speech, phonetic, audio_url, source_order'
+
+// Same-day queue data is reused between the dashboard and session start so a
+// single click no longer runs the heaviest query multiple times.
+let queueCache = null
+
+export function invalidateQueueCache() {
+  queueCache = null
+}
 
 function genId(prefix) {
   const random = globalThis.crypto?.randomUUID?.() || `${Date.now()}-${Math.random().toString(36).slice(2, 10)}`
@@ -14,7 +38,7 @@ function genId(prefix) {
 function schemaError(error) {
   if (!error) return error
   if (error.code === '42P01' || error.code === 'PGRST205' || /does not exist|schema cache/i.test(error.message || '')) {
-    return new Error('单词模块数据库还没有初始化，请先运行最新版 supabase_setup.sql')
+    return new Error('单词模块数据库还没有初始化，请在 CloudBase 初始化最新版单词数据表')
   }
   return error
 }
@@ -71,12 +95,12 @@ function toState(row, wordId = null) {
 function startOfNextDateKey(dateKey) {
   const [y, m, d] = dateKey.split('-').map(Number)
   const date = new Date(y, m - 1, d + 1)
-  return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`
+  return toKey(date)
 }
 
 export async function getWordBooks() {
   const userId = learnerId()
-  const { data: bookRows, error } = await supabase
+  const { data: bookRows, error } = await database
     .from('word_books')
     .select('*')
     .eq('user_id', userId)
@@ -84,7 +108,7 @@ export async function getWordBooks() {
   throwIf(error)
   if (!bookRows?.length) return []
 
-  const { data: wordRows, error: wordError } = await supabase
+  const { data: wordRows, error: wordError } = await database
     .from('words')
     .select('book_id, active')
     .eq('user_id', userId)
@@ -99,6 +123,7 @@ export async function getWordBooks() {
 
 export async function createWordBook(name, dailyNewLimit = 10) {
   const userId = learnerId()
+  invalidateQueueCache()
   const cleanName = String(name || '').trim()
   if (!cleanName) throw new Error('请输入单词本名称')
   const row = {
@@ -108,31 +133,33 @@ export async function createWordBook(name, dailyNewLimit = 10) {
     daily_new_limit: Math.min(100, Math.max(1, Number(dailyNewLimit) || 10)),
     active: true
   }
-  const { data, error } = await supabase.from('word_books').insert(row).select().single()
+  const { data, error } = await database.from('word_books').insert(row).select().single()
   throwIf(error)
   return fromBook(data)
 }
 
 export async function updateWordBook(id, patch) {
   const userId = learnerId()
+  invalidateQueueCache()
   const row = {}
   if (typeof patch.name === 'string') row.name = patch.name.trim()
   if ('dailyNewLimit' in patch) row.daily_new_limit = Math.min(100, Math.max(1, Number(patch.dailyNewLimit) || 10))
   if ('active' in patch) row.active = !!patch.active
-  const { error } = await supabase.from('word_books').update(row).eq('user_id', userId).eq('id', id)
+  const { error } = await database.from('word_books').update(row).eq('user_id', userId).eq('id', id)
   throwIf(error)
 }
 
 export async function deleteWordBook(id) {
   const userId = learnerId()
-  const { error } = await supabase.from('word_books').delete().eq('user_id', userId).eq('id', id)
+  invalidateQueueCache()
+  const { error } = await database.from('word_books').delete().eq('user_id', userId).eq('id', id)
   throwIf(error)
 }
 
 export async function getBookWords(bookId) {
   if (!bookId) return []
   const userId = learnerId()
-  const { data, error } = await supabase
+  const { data, error } = await database
     .from('words')
     .select('*')
     .eq('user_id', userId)
@@ -145,6 +172,7 @@ export async function getBookWords(bookId) {
 
 export async function importWords(bookId, rows, fileName = '粘贴导入') {
   const userId = learnerId()
+  invalidateQueueCache()
   const validRows = (rows || []).filter((row) => row.valid !== false)
   if (!bookId) throw new Error('请先选择单词本')
   if (!validRows.length) throw new Error('没有可以导入的单词')
@@ -154,6 +182,7 @@ export async function importWords(bookId, rows, fileName = '粘贴导入') {
   let order = existing.reduce((max, word) => Math.max(max, word.sourceOrder || 0), 0)
   const skipped = []
   const inserts = []
+  const examples = {}
   for (const item of validRows) {
     const spelling = String(item.spelling || '').trim()
     const chinese = String(item.chinese || '').trim()
@@ -179,10 +208,17 @@ export async function importWords(bookId, rows, fileName = '粘贴导入') {
       active: true,
       source_order: order
     })
+    if (item.example?.trim()) {
+      if (!clozeContext({ spelling, chinese, example: item.example })) throw new Error(`“${spelling}”的例句没有包含完整目标词，请修改后再导入。`)
+      const exampleMeaning = item.exampleMeaning?.trim() || chinese
+      const exampleTranslation = item.exampleTranslation?.trim() || ''
+      if (exampleTranslation && exampleTranslation.split(exampleMeaning).length !== 2) throw new Error(`“${spelling}”的中文译文须恰好包含一次例句词义。`)
+      examples[inserts.at(-1).id] = { example: item.example.trim(), exampleMeaning, exampleTranslation }
+    }
   }
 
   const jobId = genId('import')
-  const { error: jobError } = await supabase.from('word_import_jobs').insert({
+  const { error: jobError } = await database.from('word_import_jobs').insert({
     id: jobId,
     user_id: userId,
     book_id: bookId,
@@ -196,16 +232,17 @@ export async function importWords(bookId, rows, fileName = '粘贴导入') {
 
   try {
     for (let i = 0; i < inserts.length; i += 200) {
-      const { error } = await supabase.from('words').insert(inserts.slice(i, i + 200))
+      const { error } = await database.from('words').insert(inserts.slice(i, i + 200))
       throwIf(error)
     }
-    await supabase.from('word_import_jobs').update({
+    if (Object.keys(examples).length) await updateGrowth(state => { state.wordExamples = { ...state.wordExamples, ...examples } })
+    await database.from('word_import_jobs').update({
       success_count: inserts.length,
       status: 'completed',
       completed_at: new Date().toISOString()
     }).eq('user_id', userId).eq('id', jobId)
   } catch (error) {
-    await supabase.from('word_import_jobs').update({
+    await database.from('word_import_jobs').update({
       status: 'failed',
       error_detail: error?.message || String(error),
       completed_at: new Date().toISOString()
@@ -218,6 +255,7 @@ export async function importWords(bookId, rows, fileName = '粘贴导入') {
 
 export async function updateWord(id, patch) {
   const userId = learnerId()
+  invalidateQueueCache()
   const row = {}
   if (typeof patch.spelling === 'string') {
     row.spelling = patch.spelling.trim()
@@ -229,67 +267,119 @@ export async function updateWord(id, patch) {
   if (typeof patch.audioUrl === 'string') row.audio_url = patch.audioUrl.trim() || null
   if (typeof patch.tags === 'string') row.tags = patch.tags.trim() || null
   if ('active' in patch) row.active = !!patch.active
-  const { error } = await supabase.from('words').update(row).eq('user_id', userId).eq('id', id)
+  const { error } = await database.from('words').update(row).eq('user_id', userId).eq('id', id)
   throwIf(error)
 }
 
 export async function deleteWord(id) {
   const userId = learnerId()
-  const { error } = await supabase.from('words').delete().eq('user_id', userId).eq('id', id)
+  invalidateQueueCache()
+  const { error } = await database.from('words').delete().eq('user_id', userId).eq('id', id)
   throwIf(error)
 }
 
 export async function resetWordProgress(wordId) {
-  const { error } = await supabase
-    .from('learner_word_states')
-    .delete()
-    .eq('learner_id', learnerId())
-    .eq('word_id', wordId)
-  throwIf(error)
+  return resetWordProgressBatch([wordId])
 }
 
-async function loadQueueData(dateKey) {
+export async function resetWordProgressBatch(wordIds) {
+  const ids = [...new Set((wordIds || []).filter(Boolean))]
+  if (!ids.length) return
+  invalidateQueueCache()
+  const resetAt = new Date().toISOString()
+  const user = learnerId()
+  await updateGrowth(state => {
+    const reset = new Set(ids)
+    const dayKey = toStudyKey()
+    const day = state.days[dayKey] ||= {}
+    day.wordProgress ||= {}
+    for (const wordId of ids) {
+      if (state.wordMemory) delete state.wordMemory[wordId]
+      if (state.wordKnowledge) delete state.wordKnowledge[wordId]
+      ;(state.wordKnowledgeResetAt ||= {})[wordId] = resetAt
+      day.wordProgress[wordId] = {
+        version: WORD_KNOWLEDGE_VERSION, passRule: WORD_DAY_PASS_RULE,
+        parameters: { ...WORD_KNOWLEDGE_PARAMETERS },
+        initialPrior: WORD_KNOWLEDGE_PARAMETERS.initial, posterior: WORD_KNOWLEDGE_PARAMETERS.initial,
+        prior: WORD_KNOWLEDGE_PARAMETERS.initial, score: WORD_KNOWLEDGE_PARAMETERS.initial * 100, errors: 0, attempts: 0,
+        firstSeen: false, secondSeen: false, passed: false
+      }
+    }
+    for (const day of Object.values(state.days)) {
+      for (const wordId of ids) if (day.wordResults?.[wordId]) day.wordResults[wordId].synced = true
+    }
+    const plan = day.wordPlan
+    if (plan?.groups?.length) {
+      plan.groups = plan.groups.map((sessionId, groupIndex) => {
+        if (!sessionId) return sessionId
+        const groupIds = plan.ids.slice(groupIndex * WORD_GROUP_SIZE, (groupIndex + 1) * WORD_GROUP_SIZE)
+        return groupIds.some(wordId => reset.has(wordId)) ? null : sessionId
+      })
+    }
+  })
+  for (let offset = 0; offset < ids.length; offset += 100) {
+    const { error } = await database.from('learner_word_states').delete()
+      .eq('learner_id', user).in('word_id', ids.slice(offset, offset + 100))
+    throwIf(error)
+  }
+}
+
+export async function getAllActiveWords(dateKey = toStudyKey()) {
+  invalidateQueueCache()
+  return (await loadQueueData(dateKey)).words
+}
+
+async function fetchQueueData(dateKey) {
   const userId = learnerId()
-  const { data: bookRows, error: bookError } = await supabase
-    .from('word_books')
-    .select('*')
-    .eq('user_id', userId)
-    .eq('active', true)
-    .order('created_at', { ascending: true })
-  throwIf(bookError)
-  const books = (bookRows || []).map((book) => fromBook(book))
-  if (!books.length) return { books, words: [], states: [], logs: [], newQueue: [], reviewQueue: [] }
-
-  const { data: wordRows, error: wordError } = await supabase
-    .from('words')
-    .select('*')
-    .eq('user_id', userId)
-    .eq('active', true)
-    .in('book_id', books.map((book) => book.id))
-    .order('source_order', { ascending: true })
-  throwIf(wordError)
-  const words = (wordRows || []).map(fromWord)
-  if (!words.length) return { books, words, states: [], logs: [], newQueue: [], reviewQueue: [] }
-
-  const wordIds = words.map((word) => word.id)
-  const [stateResult, logResult] = await Promise.all([
-    supabase
-      .from('learner_word_states')
+  // One parallel round trip: books + active words (needed columns only) +
+  // this learner's states (indexed by learner_id, no giant .in() URL) + today's logs.
+  const [bookResult, wordResult, stateResult, logResult, sessionResult] = await Promise.all([
+    database
+      .from('word_books')
       .select('*')
-      .eq('learner_id', learnerId())
-      .in('word_id', wordIds),
-    supabase
+      .eq('user_id', userId)
+      .eq('active', true)
+      .order('created_at', { ascending: true }),
+    database
+      .from('words')
+      .select(QUEUE_WORD_COLUMNS)
+      .eq('user_id', userId)
+      .eq('active', true)
+      .order('source_order', { ascending: true }),
+    database
+      .from('learner_word_states')
+      .select('word_id, status, next_review_date, last_review_at, halflife_days, difficulty, review_count, lapse_count')
+      .eq('learner_id', userId),
+    database
       .from('word_review_logs')
       .select('word_id, mode, is_correct')
-      .eq('learner_id', learnerId())
-      .eq('review_date', dateKey)
+      .eq('learner_id', userId)
+      .eq('review_date', dateKey),
+    database
+      .from('word_quiz_sessions')
+      .select('id, mode, status, word_quiz_questions(id, word_id, selected_option, is_correct)')
+      .eq('learner_id', userId)
+      .eq('session_date', dateKey)
   ])
+  throwIf(bookResult.error)
+  throwIf(wordResult.error)
   throwIf(stateResult.error)
   throwIf(logResult.error)
+  throwIf(sessionResult.error)
+
+  const books = (bookResult.data || []).map((book) => fromBook(book))
+  const bookIds = new Set(books.map((book) => book.id))
+  const words = (wordResult.data || []).map(fromWord).filter((word) => bookIds.has(word.bookId))
+  if (!words.length) return { books, words, states: [], logs: [], sessions: sessionResult.data || [], newQueue: [], reviewQueue: [] }
+
   const states = stateResult.data || []
   const logs = logResult.data || []
-  const stateByWord = new Map(states.map((state) => [state.word_id, state]))
+  const sessions = sessionResult.data || []
   const wordById = new Map(words.map((word) => [word.id, word]))
+  // States come back for the whole learner; keep only active words so the
+  // queue and admin counts stay scoped to enabled books.
+  const scopedStates = states.filter((state) => wordById.has(state.word_id))
+  const stateByWord = new Map(scopedStates.map((state) => [state.word_id, state]))
 
   const learnedTodayByBook = new Map()
   for (const log of logs) {
@@ -312,18 +402,20 @@ async function loadQueueData(dateKey) {
     newQueue.push(...candidates.slice(0, allowance))
   }
 
-  const reviewQueue = words
-    .filter((word) => {
-      const state = stateByWord.get(word.id)
-      return state && state.status === 'review' && state.next_review_date && state.next_review_date <= dateKey
-    })
-    .sort((a, b) => {
-      const aDate = stateByWord.get(a.id)?.next_review_date || ''
-      const bDate = stateByWord.get(b.id)?.next_review_date || ''
-      return aDate.localeCompare(bDate) || a.sourceOrder - b.sourceOrder
-    })
+  const reviewQueue = selectDueWords(words, scopedStates, dateKey)
 
-  return { books, words, states, logs, newQueue, reviewQueue }
+  return { books, words, states: scopedStates, logs, sessions, newQueue, reviewQueue }
+}
+
+async function loadQueueData(dateKey) {
+  const key = `${learnerId()}|${dateKey}`
+  if (queueCache?.key === key) return queueCache.promise
+  const promise = fetchQueueData(dateKey)
+  queueCache = { key, promise }
+  promise.catch(() => {
+    if (queueCache?.promise === promise) queueCache = null
+  })
+  return promise
 }
 
 export async function getWordDashboard(dateKey) {
@@ -344,8 +436,30 @@ export async function getWordDashboard(dateKey) {
   }
 }
 
+export async function getWordPlanCandidates(dateKey, requiredIds = [], target = 55) {
+  const compact = requiredIds.length <= 110 ? await getDailyWordCandidates(dateKey, requiredIds) : null
+  // The compact RPC is capped at 55 candidates per queue. Larger configured
+  // totals require the existing read-only full queue; never infer a new-word
+  // gap from a truncated review queue.
+  if (compact && target <= 55) {
+    const words = compact.words.map(fromWord)
+    const byId = new Map(words.map(word => [word.id, word]))
+    return {
+      words, states: [], logs: compact.logs || [],
+      newQueue: (compact.new_ids || []).map(id => byId.get(id)).filter(Boolean),
+      reviewQueue: (compact.review_ids || []).map(id => byId.get(id)).filter(Boolean),
+      reviewTotal: compact.review_total || 0
+    }
+  }
+  invalidateQueueCache()
+  const data = await loadQueueData(dateKey)
+  const states = new Map(data.states.map(state => [state.word_id, state]))
+  // The redesigned daily plan has one global new-word budget, not one per book.
+  return { ...data, newQueue: data.words.filter(word => !states.has(word.id) || states.get(word.id).status === 'new') }
+}
+
 async function getOpenSession(mode, dateKey) {
-  const { data, error } = await supabase
+  const { data, error } = await database
     .from('word_quiz_sessions')
     .select('*')
     .eq('learner_id', learnerId())
@@ -361,33 +475,22 @@ async function getOpenSession(mode, dateKey) {
 
 export async function getWordSession(sessionId) {
   const userId = learnerId()
-  const { data: session, error: sessionError } = await supabase
+  // Session + questions + words come back in a single nested query.
+  const { data: session, error: sessionError } = await database
     .from('word_quiz_sessions')
-    .select('*')
+    .select(`*, word_quiz_questions(*, word:words(${QUEUE_WORD_COLUMNS}))`)
     .eq('learner_id', userId)
     .eq('id', sessionId)
     .single()
   throwIf(sessionError)
-  const { data: questionRows, error: questionError } = await supabase
-    .from('word_quiz_questions')
-    .select('*')
-    .eq('session_id', sessionId)
-    .order('position', { ascending: true })
-  throwIf(questionError)
-  const wordIds = [...new Set((questionRows || []).map((question) => question.word_id))]
-  const { data: wordRows, error: wordError } = await supabase
-    .from('words')
-    .select('*')
-    .eq('user_id', userId)
-    .in('id', wordIds)
-  throwIf(wordError)
-  const wordById = new Map((wordRows || []).map((word) => [word.id, fromWord(word)]))
+  const questionRows = [...(session.word_quiz_questions || [])]
+    .sort((a, b) => a.position - b.position)
   return {
     id: session.id,
     mode: session.mode,
     date: session.session_date,
     status: session.status,
-    questions: (questionRows || []).map((question) => ({
+    questions: questionRows.map((question) => ({
       id: question.id,
       sessionId: question.session_id,
       wordId: question.word_id,
@@ -397,35 +500,131 @@ export async function getWordSession(sessionId) {
       selectedIndex: question.selected_option,
       isCorrect: question.is_correct,
       answeredAt: question.answered_at,
-      word: wordById.get(question.word_id)
+      word: question.word ? fromWord(question.word) : undefined
     }))
   }
 }
 
-export async function getOrCreateWordSession(mode, dateKey) {
-  const existing = await getOpenSession(mode, dateKey)
-  if (existing) return getWordSession(existing.id)
-
-  const queues = await loadQueueData(dateKey)
-  const selected = mode === 'review'
-    ? queues.reviewQueue.slice(0, MAX_REVIEW_SESSION)
-    : queues.newQueue
-  if (!selected.length) return null
-
-  const sessionId = genId('session')
-  const questions = selected.map((word, position) => {
-    const generated = buildQuestionOptions(word, queues.words)
+function buildSessionQuestions(words, allWords, sessionId, startPosition = 0) {
+  return words.map((word, index) => {
+    const generated = buildQuestionOptions(word, allWords)
     return {
       id: genId('question'),
       session_id: sessionId,
       word_id: word.id,
-      position,
+      position: startPosition + index,
       options: generated.options,
       correct_option: generated.correctIndex
     }
   })
+}
 
-  const { error: sessionError } = await supabase.from('word_quiz_sessions').insert({
+// Fallback when the queue data cannot be refreshed: reshuffle the original
+// options so the retry does not look identical at a glance.
+function reshuffleOptions(question) {
+  const correctText = question.options[question.correctIndex]
+  const options = [...question.options]
+  for (let i = options.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1))
+    ;[options[i], options[j]] = [options[j], options[i]]
+  }
+  return { options, correctIndex: options.indexOf(correctText) }
+}
+
+// 错词重新排队：重考题写入库后刷新页面也能继续考；在当次会话里的展示位置
+// 由前端穿插决定（隔几道题再考），position 只保证落库顺序不冲突。
+export async function createRetryQuestion(session, failedQuestion, dateKey, position = null) {
+  let generated
+  generated = reshuffleOptions(failedQuestion)
+  const nextPosition = Number.isInteger(position) && position >= 0
+    ? position
+    : session.questions.reduce(
+      (maximum, item) => Math.max(maximum, item.position),
+      -1
+    ) + 1
+  const row = {
+    id: genId('question'),
+    session_id: session.id,
+    word_id: failedQuestion.wordId,
+    position: nextPosition,
+    options: generated.options,
+    correct_option: generated.correctIndex
+  }
+  const { error } = await database.from('word_quiz_questions').insert(row)
+  throwIf(error)
+  return {
+    id: row.id,
+    sessionId: session.id,
+    wordId: failedQuestion.wordId,
+    position: nextPosition,
+    options: generated.options,
+    correctIndex: generated.correctIndex,
+    selectedIndex: null,
+    isCorrect: null,
+    answeredAt: null,
+    word: failedQuestion.word
+  }
+}
+
+// 单个单词的今日进度：今天被考察了几次、答对了几次。
+export async function getWordTodayAttempts(wordId, dateKey) {
+  const { data, error } = await database
+    .from('word_review_logs')
+    .select('is_correct')
+    .eq('learner_id', learnerId())
+    .eq('word_id', wordId)
+    .eq('review_date', dateKey)
+  throwIf(error)
+  const rows = data || []
+  return { answered: rows.length, correct: rows.filter((row) => row.is_correct).length }
+}
+
+async function fillOpenReviewSession(sessionId, dateKey, preloadedQueues = null) {
+  const [session, queues] = await Promise.all([
+    getWordSession(sessionId),
+    preloadedQueues || loadQueueData(dateKey)
+  ])
+  const existingWordIds = new Set(session.questions.map((question) => question.wordId))
+  const missingWords = queues.reviewQueue.filter((word) => !existingWordIds.has(word.id))
+  if (!missingWords.length) return session
+
+  const nextPosition = session.questions.reduce(
+    (maximum, question) => Math.max(maximum, question.position),
+    -1
+  ) + 1
+  const questions = buildSessionQuestions(
+    missingWords,
+    queues.words,
+    sessionId,
+    nextPosition
+  )
+  const { error } = await database.from('word_quiz_questions').insert(questions)
+  throwIf(error)
+  return getWordSession(sessionId)
+}
+
+export async function getOrCreateWordSession(mode, dateKey) {
+  // The queue data is needed for the dashboard afterwards anyway (cached),
+  // so fetching it alongside the open-session lookup costs nothing extra.
+  const [existing, queues] = await Promise.all([
+    getOpenSession(mode, dateKey),
+    loadQueueData(dateKey)
+  ])
+  if (existing) {
+    return mode === 'review'
+      ? fillOpenReviewSession(existing.id, dateKey, queues)
+      : getWordSession(existing.id)
+  }
+
+  const selected = mode === 'review'
+    ? queues.reviewQueue
+    : queues.newQueue
+  if (!selected.length) return null
+
+  const sessionId = genId('session')
+  const questions = buildSessionQuestions(selected, queues.words, sessionId)
+
+  const { error: sessionError } = await database.from('word_quiz_sessions').insert({
     id: sessionId,
     learner_id: learnerId(),
     mode,
@@ -433,26 +632,30 @@ export async function getOrCreateWordSession(mode, dateKey) {
     status: 'open'
   })
   throwIf(sessionError)
-  const { error: questionError } = await supabase.from('word_quiz_questions').insert(questions)
+  const { error: questionError } = await database.from('word_quiz_questions').insert(questions)
   if (questionError) {
-    await supabase.from('word_quiz_sessions').delete().eq('learner_id', learnerId()).eq('id', sessionId)
+    await database.from('word_quiz_sessions').delete().eq('learner_id', learnerId()).eq('id', sessionId)
     throw schemaError(questionError)
   }
   return getWordSession(sessionId)
 }
 
-export async function answerWordQuestion(question, mode, selectedIndex, dateKey) {
+export async function answerWordQuestion(question, mode, selectedIndex, dateKey, assisted = false) {
   if (question.answeredAt) return { correct: question.isCorrect }
-  const correct = selectedIndex === question.correctIndex
+  const user = learnerId()
+  const checkUser = () => { if (learnerId() !== user) throw new Error('账号已切换，请重新进入学习。') }
+  invalidateQueueCache()
+  const correct = selectedIndex === question.correctIndex && !assisted
   const answeredAt = new Date()
 
-  const { data: stateRow, error: stateError } = await supabase
+  const { data: stateRow, error: stateError } = await database
     .from('learner_word_states')
     .select('*')
     .eq('learner_id', learnerId())
     .eq('word_id', question.wordId)
     .maybeSingle()
   throwIf(stateError)
+  checkUser()
   const previous = toState(stateRow, question.wordId) || {
     learner_id: learnerId(),
     word_id: question.wordId,
@@ -460,49 +663,48 @@ export async function answerWordQuestion(question, mode, selectedIndex, dateKey)
     review_count: 0,
     lapse_count: 0
   }
-  const next = updateWordMemory(previous, correct, answeredAt)
+  const profile = await getGrowth()
+  checkUser()
+  const baseline = (await loadWordMemoryBaselines(profile, [question.wordId], { [question.wordId]: previous }))[question.wordId]
+  checkUser()
+  const saved = await updateGrowth(state => {
+    checkUser()
+    const day = state.days[dateKey] ||= {}
+    if (day.wordMemoryEvents?.[question.id]) return day.wordMemoryEvents[question.id]
+    const recent = Object.values(state.days).flatMap(d => [...Object.values(d.wordMemoryEvents || {}), ...Object.values(d.wordEvents || {})])
+      .filter(e => e.log.word_id === question.wordId && Date.parse(e.log.answered_at) <= +answeredAt)
+      .sort((a,b) => Date.parse(b.log.answered_at) - Date.parse(a.log.answered_at))[0]
+    const before = recent?.state?.last_review_at > (previous.last_review_at || '') ? recent.state : previous
+    const stored = state.wordMemory?.[question.wordId]
+    const card = [stored, baseline?.card].filter(c => isCurrentWordMemory(c) && (!memoryAnswerTime(c) || Date.parse(memoryAnswerTime(c)) <= +answeredAt))
+      .sort((a,b) => (Date.parse(memoryAnswerTime(b)) || 0) - (Date.parse(memoryAnswerTime(a)) || 0))[0] || stored
+    const errors = new Set([...Object.values(day.wordMemoryEvents || {}), ...Object.values(day.wordEvents || {})]
+      .filter(e => e.log.word_id === question.wordId && !e.log.is_correct).map(e => e.log.question_id)).size + (correct ? 0 : 1)
+    const memory = scheduleWordMemory(card, before, correct, errors, answeredAt)
+    if (stored && !isCurrentWordMemory(stored)) (state.wordMemoryArchive ||= {})[question.wordId] ||= { card: structuredClone(stored), archivedAt: answeredAt.toISOString() }
+    if (!memoryAnswerTime(stored) || Date.parse(memoryAnswerTime(stored)) <= +answeredAt) (state.wordMemory ||= {})[question.wordId] = memory.card
+    const event = { standalone: true, state: memory.state, log: {
+      id: `answer-${question.id}`, question_id: question.id, session_id: question.sessionId,
+      learner_id: user, word_id: question.wordId, mode, review_date: dateKey,
+      options: question.options, correct_option: question.correctIndex, selected_option: selectedIndex,
+      is_correct: correct, state_before: { ...before, fsrs: memory.observation.card_before },
+      state_after: { ...memory.state, fsrs: memory.card, rating: memory.rating, memory_observation: memory.observation },
+      algorithm_version: memory.state.algorithm_version, answered_at: answeredAt.toISOString()
+    } }
+    ;(day.wordMemoryEvents ||= {})[question.id] = event
+    return event
+  })
+  const next = saved.result.state
 
-  const { error: stateUpsertError } = await supabase
-    .from('learner_word_states')
-    .upsert(next, { onConflict: 'learner_id,word_id' })
-  throwIf(stateUpsertError)
+  const logRow = saved.result.log
+  const { projectWordEvent } = await import('./wordAnswerOutbox')
+  await projectWordEvent(saved.result)
 
-  const logRow = {
-    id: genId('answer'),
-    question_id: question.id,
-    session_id: question.sessionId,
-    learner_id: learnerId(),
-    word_id: question.wordId,
-    mode,
-    review_date: dateKey,
-    options: question.options,
-    correct_option: question.correctIndex,
-    selected_option: selectedIndex,
-    is_correct: correct,
-    state_before: stateRow || null,
-    state_after: next,
-    algorithm_version: next.algorithm_version,
-    answered_at: answeredAt.toISOString()
-  }
-  const { error: logError } = await supabase.from('word_review_logs').insert(logRow)
-  if (logError?.code !== '23505') throwIf(logError)
-
-  const { error: questionError } = await supabase
-    .from('word_quiz_questions')
-    .update({
-      selected_option: selectedIndex,
-      is_correct: correct,
-      answered_at: answeredAt.toISOString()
-    })
-    .eq('id', question.id)
-    .is('selected_option', null)
-  throwIf(questionError)
-
-  return { correct, nextState: next }
+  return { correct: logRow.is_correct, nextState: next }
 }
 
 export async function completeWordSession(sessionId) {
-  const { error } = await supabase
+  const { error } = await database
     .from('word_quiz_sessions')
     .update({ status: 'completed', completed_at: new Date().toISOString() })
     .eq('learner_id', learnerId())
@@ -513,7 +715,7 @@ export async function completeWordSession(sessionId) {
 export async function getWordAdminSummary(dateKey) {
   const queues = await loadQueueData(dateKey)
   const correct = queues.logs.filter((log) => log.is_correct).length
-  const { data: recentRows, error } = await supabase
+  const { data: recentRows, error } = await database
     .from('word_review_logs')
     .select('word_id, review_date, mode, is_correct, answered_at')
     .eq('learner_id', learnerId())
@@ -524,7 +726,7 @@ export async function getWordAdminSummary(dateKey) {
   const recentIds = [...new Set((recentRows || []).map((row) => row.word_id))]
   let wordById = new Map()
   if (recentIds.length) {
-    const { data: wordRows, error: wordError } = await supabase.from('words').select('*').eq('user_id', learnerId()).in('id', recentIds)
+    const { data: wordRows, error: wordError } = await database.from('words').select('*').eq('user_id', learnerId()).in('id', recentIds)
     throwIf(wordError)
     wordById = new Map((wordRows || []).map((row) => [row.id, fromWord(row)]))
   }
@@ -539,3 +741,127 @@ export async function getWordAdminSummary(dateKey) {
 }
 
 export { startOfNextDateKey }
+
+function dateKeyDaysAgo(days) {
+  const date = getStudyDate()
+  date.setDate(date.getDate() - days)
+  return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`
+}
+
+// Derive a coarse mastery level from the SSP state without touching the
+// algorithm: weak words are surfaced first, then progress by review depth.
+// dhp-web-v2 把目标保持率提到 0.9，半衰期对应的间隔整体变短，
+// "已掌握"的半衰期阈值随之从 14 天提高到 30 天（约对应 4~5 天间隔）。
+export function wordMasteryLevel(state) {
+  if (!state || !Number(state.review_count)) return 'untouched'
+  const reviews = Number(state.review_count || 0)
+  const lapses = Number(state.lapse_count || 0)
+  if (lapses >= 2 || lapses / reviews > 0.4) return 'weak'
+  if (reviews < 3) return 'learning'
+  if (Number(state.halflife_days || 0) >= 30) return 'mastered'
+  return 'consolidating'
+}
+
+export const MASTERY_LEVELS = [
+  { key: 'weak', label: '重新学习', emoji: '↻' },
+  { key: 'learning', label: '学习中', emoji: '🌱' },
+  { key: 'consolidating', label: '复习中', emoji: '🌿' },
+  { key: 'mastered', label: '稳定性较高', emoji: '🌳' },
+  { key: 'untouched', label: '未开始', emoji: '🪴' }
+]
+
+export async function getWordMasteryOverview(trendDays = 7) {
+  const userId = learnerId()
+  const sinceKey = dateKeyDaysAgo(trendDays - 1)
+  const [bookResult, wordResult, stateResult, logResult] = await Promise.all([
+    database
+      .from('word_books')
+      .select('id, name, active')
+      .eq('user_id', userId)
+      .order('created_at', { ascending: true }),
+    database
+      .from('words')
+      .select(QUEUE_WORD_COLUMNS)
+      .eq('user_id', userId)
+      .eq('active', true)
+      .order('source_order', { ascending: true }),
+    database
+      .from('learner_word_states')
+      .select('word_id, status, difficulty, halflife_days, last_review_at, next_review_date, review_count, lapse_count')
+      .eq('learner_id', userId),
+    database
+      .from('word_review_logs')
+      .select('word_id, review_date, mode, is_correct')
+      .eq('learner_id', userId)
+      .gte('review_date', sinceKey)
+  ])
+  throwIf(bookResult.error)
+  throwIf(wordResult.error)
+  throwIf(stateResult.error)
+  throwIf(logResult.error)
+
+  const stateByWord = new Map((stateResult.data || []).map((state) => [state.word_id, state]))
+  const memoryData = await (await import('./wordInsights')).getWordInsights()
+  const memoryByWord = new Map(memoryData.entries.map(entry => [entry.word.id, entry.memory]))
+
+  const entries = (wordResult.data || []).map(fromWord).map((word) => {
+    const state = stateByWord.get(word.id) || null
+    const memory = memoryByWord.get(word.id)
+    const level = memory?.phase === 'Relearning' ? 'weak' : memory?.phase === 'Learning' ? 'learning'
+      : memory?.phase === 'Review' ? memory.stabilityDays >= 30 ? 'mastered' : 'consolidating' : 'untouched'
+    const retention = memory?.recall == null ? null : Math.round(memory.recall * 100)
+    return {
+      word,
+      level,
+      retention,
+      memory,
+      reviewCount: Number(state?.review_count || 0),
+      lapseCount: Number(state?.lapse_count || 0),
+      nextReviewDate: state?.next_review_date || null,
+      lastReviewAt: state?.last_review_at || null
+    }
+  })
+
+  const emptyCounts = () => ({ weak: 0, learning: 0, consolidating: 0, mastered: 0, untouched: 0 })
+  const levelCounts = emptyCounts()
+  const bookMap = new Map((bookResult.data || []).map((book) => [
+    book.id,
+    { id: book.id, name: book.name, active: book.active !== false, total: 0, counts: emptyCounts() }
+  ]))
+  for (const entry of entries) {
+    levelCounts[entry.level] += 1
+    const book = bookMap.get(entry.word.bookId)
+    if (!book) continue
+    book.total += 1
+    book.counts[entry.level] += 1
+  }
+
+  const trendByDate = new Map()
+  for (let i = trendDays - 1; i >= 0; i--) {
+    const key = dateKeyDaysAgo(i)
+    trendByDate.set(key, { date: key, learnedIds: new Set(), reviewedIds: new Set(), answered: 0, correct: 0 })
+  }
+  for (const log of logResult.data || []) {
+    const day = trendByDate.get(log.review_date)
+    if (!day) continue
+    day.answered += 1
+    if (log.is_correct) day.correct += 1
+    if (log.mode === 'learn') day.learnedIds.add(log.word_id)
+    else day.reviewedIds.add(log.word_id)
+  }
+  const trend = [...trendByDate.values()].map((day) => ({
+    date: day.date,
+    learned: day.learnedIds.size,
+    reviewed: day.reviewedIds.size,
+    answered: day.answered,
+    accuracy: day.answered ? Math.round(day.correct / day.answered * 100) : null
+  }))
+
+  return {
+    entries,
+    levelCounts,
+    books: [...bookMap.values()].filter((book) => book.total > 0),
+    recalls: memoryData.recalls,
+    trend
+  }
+}

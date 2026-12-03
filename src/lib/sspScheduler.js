@@ -1,13 +1,26 @@
 // Lightweight browser-side adaptation of the DHP state update published in
-// SSP-MMC-Plus/SSP-MMC/DHP.cpp. Each learner-word pair owns an independent
-// difficulty and memory half-life.
+// SSP-MMC-Plus/SSP-MMC/DHP.cpp (KDD 2022《A Stochastic Shortest Path Algorithm
+// for Optimizing Spaced Repetition Scheduling》). Each learner-word pair owns
+// an independent difficulty and memory half-life.
+//
+// dhp-web-v2 调参依据（见 https://memodocs.maimemo.com/docs/paper ）：
+// - 目标保持率 0.85 → 0.9：与 FSRS/MMX 把稳定性定义为 R=0.9 处间隔的口径对齐，
+//   整体复习更靠前，避免"考得太晚"；
+// - 间隔上限与现行 FSRS 共用 999 天；这是产品上限，具体间隔由记忆状态推导；
+// - 单次答对半衰期增长封顶 2.5 倍：防止一次偶然答对就把单词排到很久以后；
+// - 同日重考不走 DHP 增长：间隔效应表明同日重复对长期记忆贡献有限（墨墨开源数据集
+//   也会剔除未按计划时间复习的记录），同日重考只安排次日复习。
 
 import { getStudyDate } from '../utils/date.js'
+import { WORD_MAX_INTERVAL_DAYS } from './wordMemoryPolicy.js'
 
-export const SSP_ALGORITHM_VERSION = 'dhp-web-v1'
-export const SSP_TARGET_RECALL = 0.85
+export const SSP_ALGORITHM_VERSION = 'dhp-web-v2'
+export const SSP_TARGET_RECALL = 0.9
 export const SSP_MIN_INTERVAL_DAYS = 1
-export const SSP_MAX_INTERVAL_DAYS = 60
+export const SSP_MAX_INTERVAL_DAYS = WORD_MAX_INTERVAL_DAYS
+const MAX_HALFLIFE_DAYS = Math.max(3650, SSP_MAX_INTERVAL_DAYS / -Math.log2(SSP_TARGET_RECALL))
+// 单次答对后半衰期最多增长的倍数，避免间隔一步跳得太远。
+export const SSP_MAX_HALFLIFE_GROWTH = 2.5
 export const SSP_INITIAL_DIFFICULTY = 5
 
 const DAY_MS = 86400000
@@ -47,9 +60,20 @@ export function calculateRecallProbability(elapsedDays, halflifeDays) {
 }
 
 export function calculateNextInterval(halflifeDays) {
-  const h = clamp(finite(Number(halflifeDays), 1), 0.2, 3650)
+  const h = clamp(finite(Number(halflifeDays), 1), 0.2, MAX_HALFLIFE_DAYS)
   const raw = Math.round(-h * Math.log2(SSP_TARGET_RECALL))
   return clamp(raw, SSP_MIN_INTERVAL_DAYS, SSP_MAX_INTERVAL_DAYS)
+}
+
+// Enforce only the shared maximum; a future review must not become due just
+// because three weeks have passed since its previous answer.
+export function effectiveDueDate(nextReviewDate, lastReviewAt, maxDays = SSP_MAX_INTERVAL_DAYS) {
+  if (!nextReviewDate) return null
+  if (!lastReviewAt) return nextReviewDate
+  const last = new Date(lastReviewAt)
+  if (Number.isNaN(last.getTime())) return nextReviewDate
+  const capped = localDateKey(addLocalDays(last, maxDays))
+  return nextReviewDate < capped ? nextReviewDate : capped
 }
 
 export function updateWordMemory(previous, correct, answeredAt = new Date()) {
@@ -85,25 +109,35 @@ export function updateWordMemory(previous, correct, answeredAt = new Date()) {
   }
 
   const last = new Date(previous.last_review_at)
-  const elapsedDays = Math.max(1, (now.getTime() - last.getTime()) / DAY_MS)
+  const elapsedDays = Math.max(0, (now.getTime() - last.getTime()) / DAY_MS)
   const oldHalflife = clamp(
     finite(Number(previous.halflife_days), calculateInitialHalflife(oldDifficulty)),
     0.2,
-    3650
+    MAX_HALFLIFE_DAYS
   )
-  const recallProbability = calculateRecallProbability(elapsedDays, oldHalflife)
-  const forgetting = clamp(1 - recallProbability, 0.01, 0.99)
 
   let difficulty = oldDifficulty
-  let halflife
-  if (correct) {
-    halflife = oldHalflife * (
-      1 + Math.exp(3.252) *
-      (difficulty ** -0.3855) *
-      (oldHalflife ** -0.1471) *
-      (forgetting ** 0.8214)
-    )
-  } else {
+  let halflife = oldHalflife
+  if (elapsedDays >= 1) {
+    const recallProbability = calculateRecallProbability(elapsedDays, oldHalflife)
+    const forgetting = clamp(1 - recallProbability, 0.01, 0.99)
+    if (correct) {
+      const growth = 1 + Math.exp(3.252) *
+        (difficulty ** -0.3855) *
+        (oldHalflife ** -0.1471) *
+        (forgetting ** 0.8214)
+      halflife = oldHalflife * Math.min(growth, SSP_MAX_HALFLIFE_GROWTH)
+    } else {
+      halflife = Math.exp(1.003) *
+        (difficulty ** -0.1524) *
+        (oldHalflife ** 0.2648) *
+        (forgetting ** -0.01736)
+      difficulty = clamp(difficulty + 2, 1, 18)
+    }
+  } else if (!correct) {
+    // 同日重考（错词当场重练）：不满足间隔条件，不计入 DHP 增长；
+    // 答对保持现有记忆、次日再考，答错按遗忘下调。
+    const forgetting = 0.99
     halflife = Math.exp(1.003) *
       (difficulty ** -0.1524) *
       (oldHalflife ** 0.2648) *
@@ -111,8 +145,11 @@ export function updateWordMemory(previous, correct, answeredAt = new Date()) {
     difficulty = clamp(difficulty + 2, 1, 18)
   }
 
-  halflife = clamp(finite(halflife, oldHalflife), 0.2, 3650)
-  const interval = calculateNextInterval(halflife)
+  halflife = clamp(finite(halflife, oldHalflife), 0.2, MAX_HALFLIFE_DAYS)
+  // 同日重考固定次日复习；跨天复习才按目标保持率推导间隔。
+  const interval = elapsedDays >= 1
+    ? calculateNextInterval(halflife)
+    : SSP_MIN_INTERVAL_DAYS
 
   return {
     learner_id: previous.learner_id || 'default',

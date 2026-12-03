@@ -1,0 +1,33 @@
+.student-collectibles-overlay { z-index: 1300; }
+.student-collectibles-overlay .collection-modal { width: min(1100px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); padding: 24px; overflow-y: auto; background: #faf9f5; color: #29332e; }
+.student-collectibles-heading, .student-collectibles-summary { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.student-collectibles-heading { margin-bottom: 22px; }
+.student-collectibles-heading small { font-size: 10px; letter-spacing: .16em; color: #758078; }
+.student-collectibles-heading h2 { margin: 6px 0 0; font-size: 24px; }
+.student-collectibles-summary strong, .student-collectibles-summary span { display: block; }
+.student-collectibles-summary span { margin-top: 5px; color: #68776c; font-size: 13px; }
+.student-collectibles-toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 18px; }
+.student-collectibles-toolbar > input { flex: 1 1 180px; min-width: 0; }
+.student-collectibles-toolbar label { display: flex; align-items: center; gap: 6px; font-size: 13px; }
+.student-collectibles-toolbar input:not([type=checkbox]) { border: 1px solid #d1d7ce; border-radius: 8px; padding: 9px; background: #fff; color: #29332e; }
+.student-collectibles-toolbar input[type=number] { width: 76px; }
+.student-collectibles-toolbar input[type=checkbox] { width: 16px; }
+.student-collectibles-note { color: #68776c; font-size: 12px; line-height: 1.7; margin: 14px 0 0; }
+.student-collectibles-error { color: #aa3e34; background: #fff0eb; border-radius: 8px; padding: 12px; font-size: 13px; }
+.student-collectibles-status { min-height: 20px; margin: 10px 0; color: #387347; font-size: 13px; }
+.student-collectibles-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+.student-collectible { min-width: 0; padding: 14px; background: #fff; border: 1px solid #dde1d8; border-radius: 12px; }
+.student-collectible-quality { font-size: 12px; }
+.student-collectible .collectible-art { display: block; width: 100%; height: 100px; object-fit: contain; margin: 8px 0; }
+.student-collectible h3 { font-size: 15px; margin: 0 0 6px; }
+.student-collectible p { font-size: 12px; color: #68776c; margin: 0 0 12px; }
+.student-collectible > div { display: flex; gap: 8px; }
+.student-collectible button { flex: 1; padding: 9px 4px; border-radius: 7px; background: #f1f2ed; color: #455149; font-size: 12px; }
+.student-collectible button:last-child { background: #e3eddf; color: #2d5638; }
+.student-collectible button:disabled { opacity: .4; cursor: not-allowed; }
+@media (max-width: 500px) {
+  .student-collectibles-overlay .collection-modal { width: calc(100vw - 16px); padding: 16px; }
+  .student-collectibles-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .student-collectible { padding: 10px; }
+  .student-collectible > div { flex-direction: column; gap: 5px; }
+}

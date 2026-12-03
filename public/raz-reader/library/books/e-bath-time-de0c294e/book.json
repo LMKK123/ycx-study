@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "id": "e-bath-time-de0c294e",
+  "title": "Bath Time",
+  "level": "E",
+  "revision": "cd505200c52df9fdea893dd9017cd34619adb169679599abf6ac9ad6d6adf8aa",
+  "imageRevision": "cac4261b94389f57200d34c71ea36a9379cbeda8e99f4489a35ee23e49f3e011",
+  "source": "Bath Time.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-bath-time-de0c294e/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.3204861,
+            "y": 0.1690821,
+            "w": 0.3541667,
+            "h": 0.1073537
+          },
+          "audio": "library/audio/9b083a31fadaf66cc36e8586efa520f2bc69e0535d9064bc533b05d2b01a4cfa.mp3",
+          "audioName": "Bath Time.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 1.03,
+          "text": "Bath Time"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-bath-time-de0c294e/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.3135417,
+            "y": 0.0848094,
+            "w": 0.3677083,
+            "h": 0.1111111
+          },
+          "audio": "library/audio/9b083a31fadaf66cc36e8586efa520f2bc69e0535d9064bc533b05d2b01a4cfa.mp3",
+          "audioName": "Bath Time.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 1.03,
+          "text": "Bath Time"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.3743056,
+            "y": 0.7707998,
+            "w": 0.2399306,
+            "h": 0.1100376
+          },
+          "audio": "library/audio/9b083a31fadaf66cc36e8586efa520f2bc69e0535d9064bc533b05d2b01a4cfa.mp3",
+          "audioName": "Bath Time.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 10.12,
+          "end": 16.52,
+          "text": "Focus Question What is bath time?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-bath-time-de0c294e/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-bath-time-de0c294e/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.14375,
+            "y": 0.6591519,
+            "w": 0.4760417,
+            "h": 0.2028986
+          },
+          "audio": "library/audio/9b083a31fadaf66cc36e8586efa520f2bc69e0535d9064bc533b05d2b01a4cfa.mp3",
+          "audioName": "Bath Time.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 16.52,
+          "end": 29.98,
+          "text": "P (11. O Mom says it is time for my bath. I get into the tub. 1 go SPLISH, SPLASH."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-bath-time-de0c294e/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1513889,
+            "y": 0.7353731,
+            "w": 0.5805556,
+            "h": 0.1266774
+          },
+          "audio": "library/audio/9b083a31fadaf66cc36e8586efa520f2bc69e0535d9064bc533b05d2b01a4cfa.mp3",
+          "audioName": "Bath Time.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 29.98,
+          "end": 39.72,
+          "text": "My little rubber duck gets into the tub. It goes QUACK, QUACK."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-bath-time-de0c294e/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.14375,
+            "y": 0.7348363,
+            "w": 0.4986111,
+            "h": 0.1272142
+          },
+          "audio": "library/audio/9b083a31fadaf66cc36e8586efa520f2bc69e0535d9064bc533b05d2b01a4cfa.mp3",
+          "audioName": "Bath Time.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 39.72,
+          "end": 49.94,
+          "text": "acob My little toy fish gets into the tub. It goes SWOOSH, SWOOSH."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-bath-time-de0c294e/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1513889,
+            "y": 0.7353731,
+            "w": 0.5690972,
+            "h": 0.1266774
+          },
+          "audio": "library/audio/9b083a31fadaf66cc36e8586efa520f2bc69e0535d9064bc533b05d2b01a4cfa.mp3",
+          "audioName": "Bath Time.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 49.94,
+          "end": 60.36,
+          "text": "My little toy tugboat gets into the tub. It goes TOOT, TOOT."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-bath-time-de0c294e/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1434028,
+            "y": 0.7353731,
+            "w": 0.5479167,
+            "h": 0.1272142
+          },
+          "audio": "library/audio/9b083a31fadaf66cc36e8586efa520f2bc69e0535d9064bc533b05d2b01a4cfa.mp3",
+          "audioName": "Bath Time.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 60.36,
+          "end": 69.56,
+          "text": "The big soap bubbles go up and up. They go POP, POP!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-bath-time-de0c294e/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1513889,
+            "y": 0.7348363,
+            "w": 0.4579861,
+            "h": 0.1272142
+          },
+          "audio": "library/audio/9b083a31fadaf66cc36e8586efa520f2bc69e0535d9064bc533b05d2b01a4cfa.mp3",
+          "audioName": "Bath Time.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 69.56,
+          "end": 76.64,
+          "text": "The soap slips out of my hand. It goes KERPLOP!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-bath-time-de0c294e/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.14375,
+            "y": 0.6586151,
+            "w": 0.4829861,
+            "h": 0.1943103
+          },
+          "audio": "library/audio/9b083a31fadaf66cc36e8586efa520f2bc69e0535d9064bc533b05d2b01a4cfa.mp3",
+          "audioName": "Bath Time.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 76.64,
+          "end": 87.41,
+          "text": "Mom says, \"It is time to get out.\" I get out of the tub. DRIP,"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-bath-time-de0c294e/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1513889,
+            "y": 0.7348363,
+            "w": 0.4621528,
+            "h": 0.1180891
+          },
+          "audio": "library/audio/9b083a31fadaf66cc36e8586efa520f2bc69e0535d9064bc533b05d2b01a4cfa.mp3",
+          "audioName": "Bath Time.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 87.41,
+          "end": 95.98,
+          "text": "The water goes out of the tub. GURGLE, GURGLE, GLUB. IO"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-bath-time-de0c294e/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.0680556,
+            "y": 0.2801932,
+            "w": 0.4510417,
+            "h": 0.4294149
+          },
+          "audio": "library/audio/9b083a31fadaf66cc36e8586efa520f2bc69e0535d9064bc533b05d2b01a4cfa.mp3",
+          "audioName": "Bath Time.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 95.98,
+          "end": 117.52,
+          "text": "Bath Time Connections Writing What do you do during bath time? Write about it. Health Pick one way you stay clean. Share your idea with a partner."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/9b083a31fadaf66cc36e8586efa520f2bc69e0535d9064bc533b05d2b01a4cfa.mp3",
+  "fullAudioName": "Bath Time.mp3",
+  "cover": "library/books/e-bath-time-de0c294e/cover.webp"
+}

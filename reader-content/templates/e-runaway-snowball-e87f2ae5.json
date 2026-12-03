@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "bookId": "e-runaway-snowball-e87f2ae5",
+  "title": "Runaway Snowball",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-runaway-snowball-e87f2ae5/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "Runaway Snowball",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2190016,
+            "y": 0.6694444,
+            "w": 0.545357,
+            "h": 0.0861111
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-runaway-snowball-e87f2ae5/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "Runaway Snowball",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2302738,
+            "y": 0.0631944,
+            "w": 0.531401,
+            "h": 0.1552083
+          },
+          "chunks": []
+        },
+        {
+          "hotspotId": "p002-aligned-03",
+          "english": "Focus Question What happens as the snowball rolls down the hill?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1551261,
+            "y": 0.7135417,
+            "w": 0.6146001,
+            "h": 0.1107639
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-runaway-snowball-e87f2ae5/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "Timothy rolls a giant snowball. It gets bigger and bigger.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.6935051,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-runaway-snowball-e87f2ae5/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "The snowball rolls away from Timothy. It gets bigger and bigger.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.7604167,
+            "w": 0.6044015,
+            "h": 0.1309028
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-runaway-snowball-e87f2ae5/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "The snowball rolls down the hill. It gets bigger and bigger.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.7224906,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-runaway-snowball-e87f2ae5/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "The snowball rolls over Marcie. It gets bigger and bigger.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.8090278,
+            "w": 0.6038647,
+            "h": 0.0822917
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-runaway-snowball-e87f2ae5/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "The snowball rolls over Leroy. It gets bigger and bigger.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.6811594,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-runaway-snowball-e87f2ae5/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "The snowball rolls over Sonya. It gets bigger and bigger.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.8090278,
+            "w": 0.6038647,
+            "h": 0.0822917
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-runaway-snowball-e87f2ae5/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "The snowball rolls over Mr. Gomez. It gets bigger and bigger.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.7600694,
+            "w": 0.6038647,
+            "h": 0.13125
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-runaway-snowball-e87f2ae5/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "The snowball rolls over It gets bigger and bigger.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.7604167,
+            "w": 0.6038647,
+            "h": 0.1309028
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-runaway-snowball-e87f2ae5/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "The snowball rolls over Skipper. It gets bigger and bigger.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.8086806,
+            "w": 0.7257112,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p013",
+      "imagePath": "public/raz-reader/library/books/e-runaway-snowball-e87f2ae5/pages/013.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p013-aligned-13",
+          "english": "The snowball breaks apart at the bottom of the hill. \"Let's do that again!\" the kids say.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1239936,
+            "y": 0.7600694,
+            "w": 0.7385937,
+            "h": 0.13125
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p014",
+      "imagePath": "public/raz-reader/library/books/e-runaway-snowball-e87f2ae5/pages/014.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p014-aligned-14",
+          "english": "Runaway Snowball Connections Writing Would you be able to roll a giant snowball during winter where you live? at least sentences explaining why or why not. Math What are your classmates' favorite activities to do in the winter? Create a graph displaying the results. A-Z",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.164788,
+            "y": 0.3086806,
+            "w": 0.6655931,
+            "h": 0.4329861
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

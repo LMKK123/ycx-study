@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "id": "e-grandparnets-day-a42ff383",
+  "title": "Grandparents Day",
+  "level": "E",
+  "revision": "29a5164ac8c9f81f47f3446aaafbdf63a6b0755734b9bccc33d230e6d0758fd2",
+  "imageRevision": "4ed87dcfdb44dca58f4cd0bb566b4ec23cf8d717713fa2c8e532433fc9eea82f",
+  "source": "E.PDF/Grandparnets Day.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-grandparnets-day-a42ff383/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1591353,
+            "y": 0.1040729,
+            "w": 0.0262311,
+            "h": 0.0169688
+          },
+          "audio": "library/audio/2985c69fc730dd6345b5822724e06a7213afe3855dc1dd379b3108c5d5f1be0b.mp3",
+          "audioName": "raz_grandparentsday_le43_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-grandparnets-day-a42ff383/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.1329042,
+            "y": 0.0622188,
+            "w": 0.0279799,
+            "h": 0.018099
+          },
+          "audio": "library/audio/2985c69fc730dd6345b5822724e06a7213afe3855dc1dd379b3108c5d5f1be0b.mp3",
+          "audioName": "raz_grandparentsday_le43_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-grandparnets-day-a42ff383/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1329042,
+            "y": 0.7805396,
+            "w": 0.0332262,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/4d961c65cceac25fd29ef9875d4d0e1886c8341c0d2981696ee5208dcafe2000.mp3",
+          "audioName": "raz_grandparentsday_le43_p3_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-grandparnets-day-a42ff383/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1416481,
+            "y": 0.7794083,
+            "w": 0.0332262,
+            "h": 0.0226245
+          },
+          "audio": "library/audio/b37eb27c6b391ad85b8b6548b35922495ecb9f6500166e6da463a44fa18f4d36.mp3",
+          "audioName": "raz_grandparentsday_le43_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-grandparnets-day-a42ff383/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1276578,
+            "y": 0.7839333,
+            "w": 0.034975,
+            "h": 0.020362
+          },
+          "audio": "library/audio/c4b4ad22535797628277da7558b4652cb3c8f06f9b751427ac9270c32b8468a4.mp3",
+          "audioName": "raz_grandparentsday_le43_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-grandparnets-day-a42ff383/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1451457,
+            "y": 0.7850646,
+            "w": 0.036723,
+            "h": 0.0214927
+          },
+          "audio": "library/audio/32c580b1da36df662a500057d7ba312cafaf5abf390ee05150e66c4f9e4747f3.mp3",
+          "audioName": "raz_grandparentsday_le43_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-grandparnets-day-a42ff383/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.125909,
+            "y": 0.7805396,
+            "w": 0.0367238,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/4a650745ddb9b2bcec8210aa1f64736b8f9954cd1b6a38e668ef4ab98a437043.mp3",
+          "audioName": "raz_grandparentsday_le43_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-grandparnets-day-a42ff383/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1433969,
+            "y": 0.7850646,
+            "w": 0.0314775,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/c9053018a943b7ace5d49e54bd32b7b1fb162b2744e76c2579032d0186c32e3e.mp3",
+          "audioName": "raz_grandparentsday_le43_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-grandparnets-day-a42ff383/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1241602,
+            "y": 0.7873271,
+            "w": 0.0384726,
+            "h": 0.0203615
+          },
+          "audio": "library/audio/9ed1b0237ede86b60fd7e17e0d02012a63d942029847e381aeaef9cd60d65e57.mp3",
+          "audioName": "raz_grandparentsday_le43_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-grandparnets-day-a42ff383/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1398994,
+            "y": 0.7828021,
+            "w": 0.0314775,
+            "h": 0.0214932
+          },
+          "audio": "library/audio/227e08e4951f0d35ad9604e0af5015ccd6c3c79adb10b492a73dea1990e546ae.mp3",
+          "audioName": "raz_grandparentsday_le43_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-grandparnets-day-a42ff383/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.125909,
+            "y": 0.7816708,
+            "w": 0.0332262,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/b42eaa7bd897ded841f92620df4147eba8844a07d95419f6153af1de6195021c.mp3",
+          "audioName": "raz_grandparentsday_le43_p11_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-grandparnets-day-a42ff383/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.1398994,
+            "y": 0.7828021,
+            "w": 0.034975,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/752507f9fea40b4fb5e6d45f6ad5df244e01a1bd8af9fc1a96d9302f9a2bd175.mp3",
+          "audioName": "raz_grandparentsday_le43_p12_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-grandparnets-day-a42ff383/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/06d8f3f3a84f67d05c326cb70ad97680d8521a620b8eeddd7440f3b1e2b1a7a8.mp3",
+  "fullAudioName": "Grandparents Day.mp3",
+  "cover": "library/books/e-grandparnets-day-a42ff383/cover.webp"
+}

@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "id": "e-hugs-c2d21acb",
+  "title": "Hugs",
+  "level": "E",
+  "revision": "1e357fc6dcc1125951838f85657e4e3c4ccd639c96da4d1769c062dd6158c981",
+  "source": "E.PDF/Hugs.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-hugs-c2d21acb/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.3746573,
+            "y": 0.1798631,
+            "w": 0.0139031,
+            "h": 0.0203615
+          },
+          "audio": "library/audio/1710a086e1ae189c66b628635bc6bf1dea32a44f11890dd15d25f55ec1aef134.mp3",
+          "audioName": "raz_hugs_le02_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-hugs-c2d21acb/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.3761208,
+            "y": 0.1029388,
+            "w": 0.0146349,
+            "h": 0.0214976
+          },
+          "audio": "library/audio/1710a086e1ae189c66b628635bc6bf1dea32a44f11890dd15d25f55ec1aef134.mp3",
+          "audioName": "raz_hugs_le02_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-hugs-c2d21acb/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1236661,
+            "y": 0.6266916,
+            "w": 0.0153667,
+            "h": 0.022624
+          },
+          "audio": "library/audio/2f9ccc994547e70268f7c052d2c1c6dfc91968a5651d695de3610f686f8c9555.mp3",
+          "audioName": "raz_hugs_le02_p3_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-hugs-c2d21acb/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1295203,
+            "y": 0.6199042,
+            "w": 0.0139031,
+            "h": 0.0214928
+          },
+          "audio": "library/audio/65efa734c1832a6edccb69fbe0a1c64f1693acdae0b8e09ee12127cedf4d18a3.mp3",
+          "audioName": "raz_hugs_le02_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-hugs-c2d21acb/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1222026,
+            "y": 0.6312158,
+            "w": 0.0139036,
+            "h": 0.0214936
+          },
+          "audio": "library/audio/7dbdcf64aac204774bb5d0fb749b94fbed00b1cbf5e38af4fa61335680e8bafc.mp3",
+          "audioName": "raz_hugs_le02_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-hugs-c2d21acb/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1295203,
+            "y": 0.6176417,
+            "w": 0.0146349,
+            "h": 0.0214928
+          },
+          "audio": "library/audio/59dbc806de555ea3e798e336c539b9d6b0b45200dfb01ab4b5e5736ab6522dd5.mp3",
+          "audioName": "raz_hugs_le02_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-hugs-c2d21acb/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1192755,
+            "y": 0.6334783,
+            "w": 0.0153672,
+            "h": 0.0214936
+          },
+          "audio": "library/audio/ecf97a313570a7ab3aed8005992aa890433d80c028160554bcb387eac3557d70.mp3",
+          "audioName": "raz_hugs_le02_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-hugs-c2d21acb/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1324474,
+            "y": 0.5373253,
+            "w": 0.0153667,
+            "h": 0.0226248
+          },
+          "audio": "library/audio/07873c296c945e346f00a8fce0a7debebd77c0f90a20950cb4c10c6fa2fdf925.mp3",
+          "audioName": "raz_hugs_le02_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-hugs-c2d21acb/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1163484,
+            "y": 0.7115322,
+            "w": 0.0153672,
+            "h": 0.0214928
+          },
+          "audio": "library/audio/37e907d2174379897b0858cd770490fada36c3975e9c6fb39296dcf9b57e65cc.mp3",
+          "audioName": "raz_hugs_le02_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-hugs-c2d21acb/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1346427,
+            "y": 0.6979573,
+            "w": 0.0168302,
+            "h": 0.0214936
+          },
+          "audio": "library/audio/af0dca65a2275385c07ac618c374a6fc150af73ab997c3aa5a1255d2b470ea95.mp3",
+          "audioName": "raz_hugs_le02_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-hugs-c2d21acb/pages/011.webp",
+      "hotspots": [],
+      "unsupportedMedia": [
+        {
+          "type": "unsupported-swf",
+          "pdfPage": 11,
+          "annotation": 0,
+          "assets": [
+            "rk_000028_listen.swf"
+          ]
+        }
+      ],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [
+    {
+      "type": "unsupported-swf",
+      "pdfPage": 11,
+      "annotation": 0,
+      "assets": [
+        "rk_000028_listen.swf"
+      ]
+    }
+  ],
+  "fullAudio": "library/audio/b86ea2b556dea7e0328561a347117a3e1ffc5ae0bf6f9b9508963c109c90ac26.mp3",
+  "fullAudioName": "Hugs.mp3",
+  "cover": "library/books/e-hugs-c2d21acb/cover.webp"
+}

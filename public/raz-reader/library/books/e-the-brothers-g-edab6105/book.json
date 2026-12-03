@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-the-brothers-g-edab6105",
+  "title": "The Brothers G",
+  "level": "E",
+  "revision": "551d081a32502bd26181dc3f3103b33996876222e42e46e5591f2e6cf94bf614",
+  "imageRevision": "ca2774a39ac9333f109d9d08e36e3cc4fc7654034ee71656a4a87e777ce49d79",
+  "source": "The Brothers G.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-the-brothers-g-edab6105/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.1782072,
+            "y": 0.1333333,
+            "w": 0.482555,
+            "h": 0.1538194
+          },
+          "audio": "library/audio/793f0b75b38c42844b13cb833047832716c129388ea2a3b3cf8b466b79b05920.mp3",
+          "audioName": "The Brothers G.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 1.83,
+          "text": "The Brothers G"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-the-brothers-g-edab6105/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.1782072,
+            "y": 0.0694444,
+            "w": 0.633387,
+            "h": 0.1559028
+          },
+          "audio": "library/audio/793f0b75b38c42844b13cb833047832716c129388ea2a3b3cf8b466b79b05920.mp3",
+          "audioName": "The Brothers G.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 1.83,
+          "text": "The Brothers G"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.1551261,
+            "y": 0.7510417,
+            "w": 0.6409018,
+            "h": 0.1177083
+          },
+          "audio": "library/audio/793f0b75b38c42844b13cb833047832716c129388ea2a3b3cf8b466b79b05920.mp3",
+          "audioName": "The Brothers G.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 11.06,
+          "end": 20.47,
+          "text": "Focus Question How is what Greg likes different from what George likes?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-the-brothers-g-edab6105/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-the-brothers-g-edab6105/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.7597222,
+            "w": 0.6108427,
+            "h": 0.1315972
+          },
+          "audio": "library/audio/793f0b75b38c42844b13cb833047832716c129388ea2a3b3cf8b466b79b05920.mp3",
+          "audioName": "The Brothers G.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 20.47,
+          "end": 32.1,
+          "text": "George and Greg are brothers. They both like the letter g."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-the-brothers-g-edab6105/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8086806,
+            "w": 0.5759528,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/793f0b75b38c42844b13cb833047832716c129388ea2a3b3cf8b466b79b05920.mp3",
+          "audioName": "The Brothers G.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 32.1,
+          "end": 41.91,
+          "text": "George likes the soft g. \"Gee, I do,\" says George."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-the-brothers-g-edab6105/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.113795,
+            "y": 0.8086806,
+            "w": 0.5356951,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/793f0b75b38c42844b13cb833047832716c129388ea2a3b3cf8b466b79b05920.mp3",
+          "audioName": "The Brothers G.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 41.91,
+          "end": 50.01,
+          "text": "Greg likes the hard g. \"Gosh, yes!\" says Greg."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-the-brothers-g-edab6105/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8086806,
+            "w": 0.5110038,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/793f0b75b38c42844b13cb833047832716c129388ea2a3b3cf8b466b79b05920.mp3",
+          "audioName": "The Brothers G.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 50.01,
+          "end": 57.37,
+          "text": "brG George likes oranges. Greg likes grapes."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-the-brothers-g-edab6105/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.8086806,
+            "w": 0.4959742,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/793f0b75b38c42844b13cb833047832716c129388ea2a3b3cf8b466b79b05920.mp3",
+          "audioName": "The Brothers G.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 57.37,
+          "end": 64.77,
+          "text": "George likes giraffes. Greg likes gorillas."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-the-brothers-g-edab6105/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8086806,
+            "w": 0.4567901,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/793f0b75b38c42844b13cb833047832716c129388ea2a3b3cf8b466b79b05920.mp3",
+          "audioName": "The Brothers G.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 64.77,
+          "end": 72.04,
+          "text": "George likes giants. Greg likes goblins."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-the-brothers-g-edab6105/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.8086806,
+            "w": 0.6162104,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/793f0b75b38c42844b13cb833047832716c129388ea2a3b3cf8b466b79b05920.mp3",
+          "audioName": "The Brothers G.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 72.04,
+          "end": 80.25,
+          "text": "co George likes gingerbread. Greg likes goggles."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-the-brothers-g-edab6105/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8086806,
+            "w": 0.4986581,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/793f0b75b38c42844b13cb833047832716c129388ea2a3b3cf8b466b79b05920.mp3",
+          "audioName": "The Brothers G.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 80.25,
+          "end": 89.58,
+          "text": "c o—on€-o.o George likes hair gel. Greg likes hair goop."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-the-brothers-g-edab6105/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.8086806,
+            "w": 0.4428341,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/793f0b75b38c42844b13cb833047832716c129388ea2a3b3cf8b466b79b05920.mp3",
+          "audioName": "The Brothers G.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 89.58,
+          "end": 96.79,
+          "text": "George likes gems. Greg likes gold."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-the-brothers-g-edab6105/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.8583333,
+            "w": 0.5925926,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/793f0b75b38c42844b13cb833047832716c129388ea2a3b3cf8b466b79b05920.mp3",
+          "audioName": "The Brothers G.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 96.79,
+          "end": 100.79,
+          "text": "They both look gorgeous!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-the-brothers-g-edab6105/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.1674718,
+            "y": 0.2527778,
+            "w": 0.5979603,
+            "h": 0.4666667
+          },
+          "audio": "library/audio/793f0b75b38c42844b13cb833047832716c129388ea2a3b3cf8b466b79b05920.mp3",
+          "audioName": "The Brothers G.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 100.79,
+          "end": 128.7,
+          "text": "The Brothers G Connections Writing Are you more like George or Greg? Write at least two sentences telling why. Math Write down all of the g words in the book. Sort them into two groups. Tell a partner how you sorted the words. A-z"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/793f0b75b38c42844b13cb833047832716c129388ea2a3b3cf8b466b79b05920.mp3",
+  "fullAudioName": "The Brothers G.mp3",
+  "cover": "library/books/e-the-brothers-g-edab6105/cover.webp"
+}

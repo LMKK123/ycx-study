@@ -1,0 +1,29 @@
+.raz-reader-page { position: fixed; inset: 0; z-index: 10; display: flex; flex-direction: column; background: #f3f8fc; }
+.raz-reader-page .raz-reader-header { flex: 0 0 auto; min-height: 58px; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 24px; border-bottom: 1px solid #d7e5ef; color: #29475b; background: #f3f8fc; }
+.raz-reader-page .raz-reader-header button { min-height: 42px; padding: 8px 12px; border: 1px solid #d7e5ef; border-radius: 8px; color: #3d6682; background: #fff; font: inherit; font-size: 13px; cursor: pointer; }
+.raz-reader-page .raz-reader-header button:focus-visible { outline: 2px solid #3d6682; outline-offset: 3px; }
+.raz-reader-page .raz-reader-header strong { font-size: 17px; }
+.raz-reader-page .raz-reader-header > span { font-size: 12px; color: #687e8d; }
+.raz-reader-page .raz-reader-frame { display: block; flex: 1 1 0; min-height: 0; width: 100%; border: 0; background: #f7f6f0; }
+@media (max-width: 600px) { .raz-reader-page .raz-reader-header { padding: 8px 12px; } .raz-reader-page .raz-reader-header > span { display: none; } }
+
+/* Reserve the microphone in the viewport; the reader fits its image above it. */
+.raz-reader-page { height: 100dvh; overflow: hidden; }
+.raz-reader-page .raz-reader-header { min-height: 48px; padding: max(4px, env(safe-area-inset-top)) 14px 4px; }
+.raz-reader-page .raz-reader-header button { min-height: 40px; flex-shrink: 0; }
+.raz-reader-page .raz-reader-header strong { min-width: 0; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.raz-reader-page .raz-reader-recording { flex: 0 0 auto; width: 100%; max-width: none; margin: 0; border: 0; border-top: 1px solid #d7e5ef; border-radius: 0; padding: 7px 16px max(7px, env(safe-area-inset-bottom)); background: #f8fcff; font-size: 12px; }
+.raz-reader-recording .readaloud-assessment { max-width: 760px; margin: auto; grid-template-columns: minmax(0, 1fr) auto; gap: 3px 8px; align-items: center; }
+.raz-reader-recording .readaloud-hold { width: 100%; grid-column: 1 / -1; min-height: 46px; padding: 8px 12px; border: 0; border-radius: 12px; background: #356f96; color: white; font-size: 15px; }
+.raz-reader-recording .readaloud-hold.recording { background: #bc3543; }
+.raz-reader-recording small, .raz-reader-recording .readaloud-message { font-size: 11px; line-height: 1.35; }
+.raz-reader-recording .readaloud-message { grid-column: 1 / -1; }
+.raz-reader-recording .readaloud-score { font-size: 14px; white-space: nowrap; }
+.raz-reader-recording .readaloud-score.good { color: #176a37; }
+.raz-reader-recording .readaloud-score.fair { color: #925700; }
+.raz-reader-recording .readaloud-score.poor { color: #b12e39; }
+@media (max-height: 650px) {
+  .raz-reader-page .raz-reader-header { min-height: 42px; padding-top: env(safe-area-inset-top); padding-bottom: 0; }
+  .raz-reader-page .raz-reader-recording { padding-top: 4px; }
+  .raz-reader-recording .readaloud-hold { min-height: 42px; }
+}

@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-winter-sports-d9941ffd",
+  "title": "Winter Sports",
+  "level": "E",
+  "revision": "75bfa9c5e0c35c88be3a3c4c6457385a22c6044fdebb99b4e3fa97bdd7a3ba72",
+  "imageRevision": "f749b0b5130961762dc707c9401137622550e644b7a3d6bcb6ad76ec46d50801",
+  "source": "Winter Sports.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-winter-sports-d9941ffd/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.2936125,
+            "y": 0.1180556,
+            "w": 0.3939882,
+            "h": 0.1690972
+          },
+          "audio": "library/audio/888f406ff80186af1f0fb91b88cdb3d1e6503a34341b614259b4c3dc83ad8ccf.mp3",
+          "audioName": "Winter Sports.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 1.47,
+          "text": "Winter Sports"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-winter-sports-d9941ffd/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.2925389,
+            "y": 0.0833333,
+            "w": 0.3918411,
+            "h": 0.1684028
+          },
+          "audio": "library/audio/888f406ff80186af1f0fb91b88cdb3d1e6503a34341b614259b4c3dc83ad8ccf.mp3",
+          "audioName": "Winter Sports.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 1.47,
+          "text": "Winter Sports"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.1663983,
+            "y": 0.7510417,
+            "w": 0.6419753,
+            "h": 0.1107639
+          },
+          "audio": "library/audio/888f406ff80186af1f0fb91b88cdb3d1e6503a34341b614259b4c3dc83ad8ccf.mp3",
+          "audioName": "Winter Sports.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 9.67,
+          "end": 19.95,
+          "text": "Focus Question How are winter sports the same and different?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-winter-sports-d9941ffd/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-winter-sports-d9941ffd/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.7604167,
+            "w": 0.689211,
+            "h": 0.1309028
+          },
+          "audio": "library/audio/888f406ff80186af1f0fb91b88cdb3d1e6503a34341b614259b4c3dc83ad8ccf.mp3",
+          "audioName": "Winter Sports.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 19.95,
+          "end": 39.63,
+          "text": "We play sports in the winter. We play some sports on ice. We play other sports in snow."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-winter-sports-d9941ffd/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.8583333,
+            "w": 0.7171229,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/888f406ff80186af1f0fb91b88cdb3d1e6503a34341b614259b4c3dc83ad8ccf.mp3",
+          "audioName": "Winter Sports.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 39.63,
+          "end": 45.54,
+          "text": "I play ice hockey in the winter."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-winter-sports-d9941ffd/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8583333,
+            "w": 0.5560923,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/888f406ff80186af1f0fb91b88cdb3d1e6503a34341b614259b4c3dc83ad8ccf.mp3",
+          "audioName": "Winter Sports.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 45.54,
+          "end": 50.5,
+          "text": "I go skiing in the winter."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-winter-sports-d9941ffd/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.13,
+            "y": 0.8,
+            "w": 0.47,
+            "h": 0.095
+          },
+          "audio": "library/audio/888f406ff80186af1f0fb91b88cdb3d1e6503a34341b614259b4c3dc83ad8ccf.mp3",
+          "audioName": "Winter Sports.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 50.5,
+          "end": 56.13,
+          "text": "I go snowboarding in the winter."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-winter-sports-d9941ffd/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8579861,
+            "w": 0.6629093,
+            "h": 0.0333333
+          },
+          "audio": "library/audio/888f406ff80186af1f0fb91b88cdb3d1e6503a34341b614259b4c3dc83ad8ccf.mp3",
+          "audioName": "Winter Sports.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 56.13,
+          "end": 61.86,
+          "text": "I go ice fishing in the winter."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-winter-sports-d9941ffd/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.8583333,
+            "w": 0.6231884,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/888f406ff80186af1f0fb91b88cdb3d1e6503a34341b614259b4c3dc83ad8ccf.mp3",
+          "audioName": "Winter Sports.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 61.86,
+          "end": 66.93,
+          "text": "I go sledding in the winter."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-winter-sports-d9941ffd/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1191626,
+            "y": 0.8038194,
+            "w": 0.4133119,
+            "h": 0.0777778
+          },
+          "audio": "library/audio/888f406ff80186af1f0fb91b88cdb3d1e6503a34341b614259b4c3dc83ad8ccf.mp3",
+          "audioName": "Winter Sports.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 66.93,
+          "end": 72.45,
+          "text": "I go snowshoeing in the winter."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-winter-sports-d9941ffd/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.8583333,
+            "w": 0.6779388,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/888f406ff80186af1f0fb91b88cdb3d1e6503a34341b614259b4c3dc83ad8ccf.mp3",
+          "audioName": "Winter Sports.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 72.45,
+          "end": 77.92,
+          "text": "I go ice-skating in the winter."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-winter-sports-d9941ffd/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8583333,
+            "w": 0.7069243,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/888f406ff80186af1f0fb91b88cdb3d1e6503a34341b614259b4c3dc83ad8ccf.mp3",
+          "audioName": "Winter Sports.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 77.92,
+          "end": 83.86,
+          "text": "I go ice climbing in the winter."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-winter-sports-d9941ffd/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.7600694,
+            "w": 0.5217391,
+            "h": 0.1229167
+          },
+          "audio": "library/audio/888f406ff80186af1f0fb91b88cdb3d1e6503a34341b614259b4c3dc83ad8ccf.mp3",
+          "audioName": "Winter Sports.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 83.86,
+          "end": 95.7,
+          "text": "Winter sports are fun. We love to play sports in the winter."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-winter-sports-d9941ffd/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.1583468,
+            "y": 0.2055556,
+            "w": 0.6870639,
+            "h": 0.35625
+          },
+          "audio": "library/audio/888f406ff80186af1f0fb91b88cdb3d1e6503a34341b614259b4c3dc83ad8ccf.mp3",
+          "audioName": "Winter Sports.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 95.7,
+          "end": 126.84,
+          "text": "Winter Sports Connections Writing and Art Which sport from the book would you like to try? Why? Draw a picture and write about it. Science Why are the sports from the book done during winter? Share your ideas with a partner. RéGdinoTA•i"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/888f406ff80186af1f0fb91b88cdb3d1e6503a34341b614259b4c3dc83ad8ccf.mp3",
+  "fullAudioName": "Winter Sports.mp3",
+  "cover": "library/books/e-winter-sports-d9941ffd/cover.webp"
+}

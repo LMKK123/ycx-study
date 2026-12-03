@@ -1,0 +1,5 @@
+.exercise-study-words { list-style: none; padding: 0; margin: 10px 0; display: grid; gap: 8px; }
+.exercise-study-words li { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; min-width: 0; }
+.exercise-study-words li > span { flex: 1; min-width: 100px; overflow-wrap: anywhere; font-size: 14px; }
+.exercise-study-words small { display: block; color: #68716a; font-size: 12px; }
+.exercise-study-words button { flex-shrink: 0; }

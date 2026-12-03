@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "e-making-pizza-033ca2fc",
+  "title": "Making Pizza",
+  "level": "E",
+  "revision": "c7fd5aa5ce1a7a0fdf3ae1a7956032b068018a92ca9713a9be06fdb34fcf3d2d",
+  "source": "E.PDF/Making Pizza.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-making-pizza-033ca2fc/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1556377,
+            "y": 0.0984167,
+            "w": 0.0332262,
+            "h": 0.0169687
+          },
+          "audio": "library/audio/85dc95181c3b92b7a786c7d4420607d28e009cf3be27cd0dc559e0a50340c985.mp3",
+          "audioName": "raz_makingpizza_le18_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-making-pizza-033ca2fc/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.2343309,
+            "y": 0.0690052,
+            "w": 0.0332262,
+            "h": 0.0192292
+          },
+          "audio": "library/audio/85dc95181c3b92b7a786c7d4420607d28e009cf3be27cd0dc559e0a50340c985.mp3",
+          "audioName": "raz_makingpizza_le18_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-making-pizza-033ca2fc/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1329042,
+            "y": 0.7805396,
+            "w": 0.0297287,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/471d242d91090cc49edfa732aa63bf6ab04ecebbadec9583ba8398970fa3a026.mp3",
+          "audioName": "raz_makingpizza_le18_p3_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-making-pizza-033ca2fc/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1468945,
+            "y": 0.7805396,
+            "w": 0.0314775,
+            "h": 0.020362
+          },
+          "audio": "library/audio/47f2ab39f7d603fe234df8e92e717894f4c63df7d194446545f5d2593da809ad.mp3",
+          "audioName": "raz_makingpizza_le18_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-making-pizza-033ca2fc/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1381506,
+            "y": 0.7816708,
+            "w": 0.0314775,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/69f5ef3bb1c48d8d4e446261afc6786dcb13a8e5dc8e8ae1da167be7294f2eed.mp3",
+          "audioName": "raz_makingpizza_le18_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-making-pizza-033ca2fc/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1503921,
+            "y": 0.7307661,
+            "w": 0.0332254,
+            "h": 0.020362
+          },
+          "audio": "library/audio/db2869f224c3c053b46afadd839c8ccde86ffa23bf86f096be3edf312d3a079f.mp3",
+          "audioName": "raz_makingpizza_le18_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-making-pizza-033ca2fc/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1276578,
+            "y": 0.7760146,
+            "w": 0.0332262,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/d2ef7a5e85d5f8ec00995eecbd8ac4c436877b09bcde3ae1a021649a830e525c.mp3",
+          "audioName": "raz_makingpizza_le18_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-making-pizza-033ca2fc/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1468945,
+            "y": 0.7296349,
+            "w": 0.0314775,
+            "h": 0.020362
+          },
+          "audio": "library/audio/6d3ad0ef3e7905a704710c52d761886f1cab2048ce2de45f6f494007ca91f53c.mp3",
+          "audioName": "raz_makingpizza_le18_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-making-pizza-033ca2fc/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.134653,
+            "y": 0.7828021,
+            "w": 0.034975,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/98e1adb8659440ddbf0c3d57d8ab5e7acaa1957a40ed25db333df2b2b2f6f375.mp3",
+          "audioName": "raz_makingpizza_le18_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-making-pizza-033ca2fc/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1486433,
+            "y": 0.7771458,
+            "w": 0.0349742,
+            "h": 0.020362
+          },
+          "audio": "library/audio/a5b65109c3884f083fe095acb86e784b21724bb327fc6a32e6f3ff4fccb69580.mp3",
+          "audioName": "raz_makingpizza_le18_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-making-pizza-033ca2fc/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.1381506,
+            "y": 0.6787302,
+            "w": 0.0367238,
+            "h": 0.0203615
+          },
+          "audio": "library/audio/2d738e424773547c81cd48cfd2a1efb2a13d33797281d7e7b2737f971ddb4cc2.mp3",
+          "audioName": "raz_makingpizza_le18_p11_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-making-pizza-033ca2fc/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.1416481,
+            "y": 0.7737521,
+            "w": 0.0314775,
+            "h": 0.0226245
+          },
+          "audio": "library/audio/da325d53223f76656c5eccda8b296a65fe3ded7ebeb563855c37f98f304a517a.mp3",
+          "audioName": "raz_makingpizza_le18_p12_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-making-pizza-033ca2fc/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/7cd2f6fad166a77741f7894856ba23b02bb48b9fd444953c7c97da712a99abfb.mp3",
+  "fullAudioName": "Making Pizza.mp3",
+  "cover": "library/books/e-making-pizza-033ca2fc/cover.webp"
+}

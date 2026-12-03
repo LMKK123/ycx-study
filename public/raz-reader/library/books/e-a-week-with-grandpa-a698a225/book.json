@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "id": "e-a-week-with-grandpa-a698a225",
+  "title": "A Week with Grandpa",
+  "level": "E",
+  "revision": "fd48f95c552f2856bc2ed694db147c6662cdc4165798925ab8ee0400c1a9633f",
+  "source": "E.PDF/A Week with Grandpa.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-a-week-with-grandpa-a698a225/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1500094,
+            "y": 0.1877778,
+            "w": 0.0139031,
+            "h": 0.021496
+          },
+          "audio": "library/audio/074539afca650e254f1d9291cb41a7e9535f538b11d6dad74ea342fe7843913c.mp3",
+          "audioName": "raz_aweekwgpa_le03_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-a-week-with-grandpa-a698a225/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.1522047,
+            "y": 0.1119887,
+            "w": 0.0131714,
+            "h": 0.0192351
+          },
+          "audio": "library/audio/074539afca650e254f1d9291cb41a7e9535f538b11d6dad74ea342fe7843913c.mp3",
+          "audioName": "raz_aweekwgpa_le03_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-a-week-with-grandpa-a698a225/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1243979,
+            "y": 0.7262383,
+            "w": 0.0139031,
+            "h": 0.0203615
+          },
+          "audio": "library/audio/464cf4aeaa11672377160e00de454e92200881e2a0fa864ef9ccd0e1cc7d9372.mp3",
+          "audioName": "raz_aweekwgpa_le03_p3_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-a-week-with-grandpa-a698a225/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1287885,
+            "y": 0.7273688,
+            "w": 0.0139031,
+            "h": 0.0203623
+          },
+          "audio": "library/audio/e4808e9c42af65386fcf6d8c4c6a42dd3b6f50b4545f03b471dcd49062d4fb2c.mp3",
+          "audioName": "raz_aweekwgpa_le03_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-a-week-with-grandpa-a698a225/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1243979,
+            "y": 0.7251071,
+            "w": 0.0139031,
+            "h": 0.0214928
+          },
+          "audio": "library/audio/2912f9c3278988c0f1eca134953f574ffdb828eed356a2e4ef44904556869295.mp3",
+          "audioName": "raz_aweekwgpa_le03_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-a-week-with-grandpa-a698a225/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1309839,
+            "y": 0.7296312,
+            "w": 0.0146349,
+            "h": 0.0226248
+          },
+          "audio": "library/audio/3319d344e77b4569ae8eb8a28d66f38cfdb61020b2baf0f3b9b2d15d4d209d00.mp3",
+          "audioName": "raz_aweekwgpa_le03_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-a-week-with-grandpa-a698a225/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1243979,
+            "y": 0.7239758,
+            "w": 0.0139031,
+            "h": 0.022624
+          },
+          "audio": "library/audio/7c961a268a91ea9fe2d1e0ce6a05aab7ff755cf23656ede2696935329aa3f8fd.mp3",
+          "audioName": "raz_aweekwgpa_le03_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-a-week-with-grandpa-a698a225/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1302521,
+            "y": 0.7262383,
+            "w": 0.0146349,
+            "h": 0.022624
+          },
+          "audio": "library/audio/1918795b3655738a5c3ec4cf1906c1ebac638c8f8c231fcb66f3cd8d52622fb8.mp3",
+          "audioName": "raz_aweekwgpa_le03_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-a-week-with-grandpa-a698a225/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1222026,
+            "y": 0.6413969,
+            "w": 0.0139036,
+            "h": 0.022624
+          },
+          "audio": "library/audio/4fa87da970397b96eb31b538c8a6ac251c005ffde1e05952347ba532f1cc7f45.mp3",
+          "audioName": "raz_aweekwgpa_le03_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-a-week-with-grandpa-a698a225/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1339109,
+            "y": 0.6391345,
+            "w": 0.0153667,
+            "h": 0.0226248
+          },
+          "audio": "library/audio/dfcac76d285092266747d504bbbaa733162b7a84510e3d3f1271e0c5e4531f7b.mp3",
+          "audioName": "raz_aweekwgpa_le03_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-a-week-with-grandpa-a698a225/pages/011.webp",
+      "hotspots": [],
+      "unsupportedMedia": [
+        {
+          "type": "unsupported-swf",
+          "pdfPage": 11,
+          "annotation": 0,
+          "assets": [
+            "rk_000030_listen.swf"
+          ]
+        }
+      ],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [
+    {
+      "type": "unsupported-swf",
+      "pdfPage": 11,
+      "annotation": 0,
+      "assets": [
+        "rk_000030_listen.swf"
+      ]
+    }
+  ],
+  "fullAudio": "library/audio/113ec2ac2618881711e292da3632b3be826ca0c42107c25849a0245674081275.mp3",
+  "fullAudioName": "A Week With Grandpa.mp3",
+  "cover": "library/books/e-a-week-with-grandpa-a698a225/cover.webp"
+}

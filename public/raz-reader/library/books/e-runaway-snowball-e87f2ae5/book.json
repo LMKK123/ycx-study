@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-runaway-snowball-e87f2ae5",
+  "title": "Runaway Snowball",
+  "level": "E",
+  "revision": "303905e285c44592b96b2bcfb6911e71d421ffb236bf079783272cbcfb0cee4d",
+  "imageRevision": "2a875a420bee7103a4d453a2d2bbea39d4521dba10f15dfa57a7fbf54d51ef17",
+  "source": "Runaway Snowball.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-runaway-snowball-e87f2ae5/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.2190016,
+            "y": 0.6694444,
+            "w": 0.545357,
+            "h": 0.0861111
+          },
+          "audio": "library/audio/9b1585953be2cde7f874dc19b7fdedeb2205686a68519f06084db8401a13c5cf.mp3",
+          "audioName": "Runaway Snowball.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 2.49,
+          "text": "Runaway Snowball"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-runaway-snowball-e87f2ae5/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.2302738,
+            "y": 0.0631944,
+            "w": 0.531401,
+            "h": 0.1552083
+          },
+          "audio": "library/audio/9b1585953be2cde7f874dc19b7fdedeb2205686a68519f06084db8401a13c5cf.mp3",
+          "audioName": "Runaway Snowball.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 2.49,
+          "text": "Runaway Snowball"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.1551261,
+            "y": 0.7135417,
+            "w": 0.6146001,
+            "h": 0.1107639
+          },
+          "audio": "library/audio/9b1585953be2cde7f874dc19b7fdedeb2205686a68519f06084db8401a13c5cf.mp3",
+          "audioName": "Runaway Snowball.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 11.8,
+          "end": 20.94,
+          "text": "Focus Question What happens as the snowball rolls down the hill?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-runaway-snowball-e87f2ae5/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-runaway-snowball-e87f2ae5/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.6935051,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/9b1585953be2cde7f874dc19b7fdedeb2205686a68519f06084db8401a13c5cf.mp3",
+          "audioName": "Runaway Snowball.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 20.94,
+          "end": 29.1,
+          "text": "Timothy rolls a giant snowball. It gets bigger and bigger."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-runaway-snowball-e87f2ae5/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.7604167,
+            "w": 0.6044015,
+            "h": 0.1309028
+          },
+          "audio": "library/audio/9b1585953be2cde7f874dc19b7fdedeb2205686a68519f06084db8401a13c5cf.mp3",
+          "audioName": "Runaway Snowball.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 29.1,
+          "end": 39.15,
+          "text": "The snowball rolls away from Timothy. It gets bigger and bigger."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-runaway-snowball-e87f2ae5/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.7224906,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/9b1585953be2cde7f874dc19b7fdedeb2205686a68519f06084db8401a13c5cf.mp3",
+          "audioName": "Runaway Snowball.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 39.15,
+          "end": 48.44,
+          "text": "The snowball rolls down the hill. It gets bigger and bigger."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-runaway-snowball-e87f2ae5/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.8090278,
+            "w": 0.6038647,
+            "h": 0.0822917
+          },
+          "audio": "library/audio/9b1585953be2cde7f874dc19b7fdedeb2205686a68519f06084db8401a13c5cf.mp3",
+          "audioName": "Runaway Snowball.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 48.44,
+          "end": 56.94,
+          "text": "The snowball rolls over Marcie. It gets bigger and bigger."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-runaway-snowball-e87f2ae5/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.6811594,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/9b1585953be2cde7f874dc19b7fdedeb2205686a68519f06084db8401a13c5cf.mp3",
+          "audioName": "Runaway Snowball.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 56.94,
+          "end": 65.32,
+          "text": "The snowball rolls over Leroy. It gets bigger and bigger."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-runaway-snowball-e87f2ae5/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.8090278,
+            "w": 0.6038647,
+            "h": 0.0822917
+          },
+          "audio": "library/audio/9b1585953be2cde7f874dc19b7fdedeb2205686a68519f06084db8401a13c5cf.mp3",
+          "audioName": "Runaway Snowball.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 65.32,
+          "end": 74.16,
+          "text": "The snowball rolls over Sonya. It gets bigger and bigger."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-runaway-snowball-e87f2ae5/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.7600694,
+            "w": 0.6038647,
+            "h": 0.13125
+          },
+          "audio": "library/audio/9b1585953be2cde7f874dc19b7fdedeb2205686a68519f06084db8401a13c5cf.mp3",
+          "audioName": "Runaway Snowball.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 74.16,
+          "end": 83.07,
+          "text": "The snowball rolls over Mr. Gomez. It gets bigger and bigger."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-runaway-snowball-e87f2ae5/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.7604167,
+            "w": 0.6038647,
+            "h": 0.1309028
+          },
+          "audio": "library/audio/9b1585953be2cde7f874dc19b7fdedeb2205686a68519f06084db8401a13c5cf.mp3",
+          "audioName": "Runaway Snowball.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 83.07,
+          "end": 91.84,
+          "text": "The snowball rolls over It gets bigger and bigger."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-runaway-snowball-e87f2ae5/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.8086806,
+            "w": 0.7257112,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/9b1585953be2cde7f874dc19b7fdedeb2205686a68519f06084db8401a13c5cf.mp3",
+          "audioName": "Runaway Snowball.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 91.84,
+          "end": 100.49,
+          "text": "The snowball rolls over Skipper. It gets bigger and bigger."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-runaway-snowball-e87f2ae5/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.1239936,
+            "y": 0.7600694,
+            "w": 0.7385937,
+            "h": 0.13125
+          },
+          "audio": "library/audio/9b1585953be2cde7f874dc19b7fdedeb2205686a68519f06084db8401a13c5cf.mp3",
+          "audioName": "Runaway Snowball.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 100.49,
+          "end": 112.6,
+          "text": "The snowball breaks apart at the bottom of the hill. \"Let's do that again!\" the kids say."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-runaway-snowball-e87f2ae5/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.164788,
+            "y": 0.3086806,
+            "w": 0.6655931,
+            "h": 0.4329861
+          },
+          "audio": "library/audio/9b1585953be2cde7f874dc19b7fdedeb2205686a68519f06084db8401a13c5cf.mp3",
+          "audioName": "Runaway Snowball.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 112.6,
+          "end": 151.42,
+          "text": "Runaway Snowball Connections Writing Would you be able to roll a giant snowball during winter where you live? at least sentences explaining why or why not. Math What are your classmates' favorite activities to do in the winter? Create a graph displaying the results. A-Z"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/9b1585953be2cde7f874dc19b7fdedeb2205686a68519f06084db8401a13c5cf.mp3",
+  "fullAudioName": "Runaway Snowball.mp3",
+  "cover": "library/books/e-runaway-snowball-e87f2ae5/cover.webp"
+}

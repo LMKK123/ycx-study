@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "id": "e-too-much-work-c9856552",
+  "title": "Too Much Work",
+  "level": "E",
+  "revision": "60218c275354e498c8f35d30ecbb3329ae46754d35e40995e82aeab7b38dbf77",
+  "source": "E.PDF/Too Much Work.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-too-much-work-c9856552/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1608841,
+            "y": 0.1233021,
+            "w": 0.0367238,
+            "h": 0.0214948
+          },
+          "audio": "library/audio/63defad1b34383def4a2479a4f66e69193ebc5430cfe9b81f49f51fc3600ad94.mp3",
+          "audioName": "raz_toomuchwork_le24_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-too-much-work-c9856552/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.1503921,
+            "y": 0.0610833,
+            "w": 0.0402206,
+            "h": 0.0214948
+          },
+          "audio": "library/audio/63defad1b34383def4a2479a4f66e69193ebc5430cfe9b81f49f51fc3600ad94.mp3",
+          "audioName": "raz_toomuchwork_le24_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-too-much-work-c9856552/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1311554,
+            "y": 0.830313,
+            "w": 0.0332262,
+            "h": 0.0237557
+          },
+          "audio": "library/audio/a9fbbd3a1c2a37cd7b5e3296074c22f84576b3da3678af55d5a5a6e1901a045a.mp3",
+          "audioName": "raz_toomuchwork_le24_p3_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-too-much-work-c9856552/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1398994,
+            "y": 0.7771458,
+            "w": 0.0332262,
+            "h": 0.0214932
+          },
+          "audio": "library/audio/d9aa7eaca590ed80af6ff6fb2a6616b751660ecfd8fa4891b7573a0a61c59238.mp3",
+          "audioName": "raz_toomuchwork_le24_p4_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-too-much-work-c9856552/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1311554,
+            "y": 0.7782771,
+            "w": 0.0367238,
+            "h": 0.0237557
+          },
+          "audio": "library/audio/1bcaf5b238319510dcd6cbba29b8342c7aaa6697fc43d76526fb713f8678ad9e.mp3",
+          "audioName": "raz_toomuchwork_le24_p5_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-too-much-work-c9856552/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1335709,
+            "y": 0.7819229,
+            "w": 0.0384726,
+            "h": 0.0214932
+          },
+          "audio": "library/audio/f5918a412f98093bb2a1c1e2ea39e52b6126cc199ff2812715e374198975dcdd.mp3",
+          "audioName": "raz_toomuchwork_le24_p6_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-too-much-work-c9856552/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1311554,
+            "y": 0.7760146,
+            "w": 0.034975,
+            "h": 0.024887
+          },
+          "audio": "library/audio/b1ea3d2a56672d504f8faaf7af66678b0ffa66ebc28a4902202be9a825a5fcbb.mp3",
+          "audioName": "raz_toomuchwork_le24_p7_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-too-much-work-c9856552/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1364018,
+            "y": 0.7828021,
+            "w": 0.0402214,
+            "h": 0.0214932
+          },
+          "audio": "library/audio/32d58acf1f2afcd5b8168798c61f2b3c201aa7ba2c73e89c7230add02563e1fd.mp3",
+          "audioName": "raz_toomuchwork_le24_p8_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-too-much-work-c9856552/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.134653,
+            "y": 0.7726208,
+            "w": 0.0367238,
+            "h": 0.0271495
+          },
+          "audio": "library/audio/6860ddaced4f8882c286d652351857431ff14281f603d48309c507bf116ecd16.mp3",
+          "audioName": "raz_toomuchwork_le24_p9_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-too-much-work-c9856552/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1398994,
+            "y": 0.7262411,
+            "w": 0.0437182,
+            "h": 0.0260177
+          },
+          "audio": "library/audio/8a1ca0c3cc59423c2fc8c92afeeae73b4c49fdebc19067c75b84846f26b0c022.mp3",
+          "audioName": "raz_toomuchwork_le24_p10_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-too-much-work-c9856552/pages/011.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/1e0cf36d1fae9e085eedb7131bf1e33a5816f95a371bae98389197b593f659fb.mp3",
+  "fullAudioName": "Too Much Work!.mp3",
+  "cover": "library/books/e-too-much-work-c9856552/cover.webp"
+}

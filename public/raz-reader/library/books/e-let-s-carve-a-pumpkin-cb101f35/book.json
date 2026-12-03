@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "id": "e-let-s-carve-a-pumpkin-cb101f35",
+  "title": "Let's Carve a Pumpkin",
+  "level": "E",
+  "revision": "7153a3e4f0ecdc8d3617316d4a95e44a6072858fcdd8bf07dac49898d4ee33dd",
+  "imageRevision": "234fc201434daeef1d2ff14db34329ff5ca509880fcdbdbc32a183534bcce12d",
+  "source": "Let's Carve a Pumpkin.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.1690821,
+            "y": 0.1284722,
+            "w": 0.6511004,
+            "h": 0.1805556
+          },
+          "audio": "library/audio/9b34ef0b9f79c22250c3bd6ed30bae97dc0ce1114b657efbe7de19bee0dfc95d.mp3",
+          "audioName": "Let's Carve a Pumpkin.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 1.93,
+          "text": "Let's Carve a Pumpkin"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.1690821,
+            "y": 0.0600694,
+            "w": 0.6516371,
+            "h": 0.1805556
+          },
+          "audio": "library/audio/9b34ef0b9f79c22250c3bd6ed30bae97dc0ce1114b657efbe7de19bee0dfc95d.mp3",
+          "audioName": "Let's Carve a Pumpkin.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 1.93,
+          "text": "Let's Carve a Pumpkin"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-aligned-03",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.6924316,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/9b34ef0b9f79c22250c3bd6ed30bae97dc0ce1114b657efbe7de19bee0dfc95d.mp3",
+          "audioName": "Let's Carve a Pumpkin.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 3 页原音",
+          "start": 10.56,
+          "end": 20.41,
+          "text": "It's time to carve a pumpkin! First, ask an adult to help you."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8090278,
+            "w": 0.6441224,
+            "h": 0.0822917
+          },
+          "audio": "library/audio/9b34ef0b9f79c22250c3bd6ed30bae97dc0ce1114b657efbe7de19bee0dfc95d.mp3",
+          "audioName": "Let's Carve a Pumpkin.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 20.41,
+          "end": 28.08,
+          "text": "Next, find a round pumpkin. Find one you like."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.7600694,
+            "w": 0.603328,
+            "h": 0.13125
+          },
+          "audio": "library/audio/9b34ef0b9f79c22250c3bd6ed30bae97dc0ce1114b657efbe7de19bee0dfc95d.mp3",
+          "audioName": "Let's Carve a Pumpkin.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 28.08,
+          "end": 38.72,
+          "text": "Then, ask an adult to help you cut out the top. Be careful when you cut!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.7604167,
+            "w": 0.6312399,
+            "h": 0.1229167
+          },
+          "audio": "library/audio/9b34ef0b9f79c22250c3bd6ed30bae97dc0ce1114b657efbe7de19bee0dfc95d.mp3",
+          "audioName": "Let's Carve a Pumpkin.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 38.72,
+          "end": 50.19,
+          "text": "Next, scoop out the insides. It's kind of gross and fun at the same time!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.129898,
+            "y": 0.7604167,
+            "w": 0.6435856,
+            "h": 0.1229167
+          },
+          "audio": "library/audio/9b34ef0b9f79c22250c3bd6ed30bae97dc0ce1114b657efbe7de19bee0dfc95d.mp3",
+          "audioName": "Let's Carve a Pumpkin.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 50.19,
+          "end": 61.56,
+          "text": "Then, pick out all the seeds. Ask an adult to bake them for a snack."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8086806,
+            "w": 0.726248,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/9b34ef0b9f79c22250c3bd6ed30bae97dc0ce1114b657efbe7de19bee0dfc95d.mp3",
+          "audioName": "Let's Carve a Pumpkin.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 61.56,
+          "end": 69.86,
+          "text": "Next, draw the face. You can draw other things, too."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.7600694,
+            "w": 0.7042405,
+            "h": 0.13125
+          },
+          "audio": "library/audio/9b34ef0b9f79c22250c3bd6ed30bae97dc0ce1114b657efbe7de19bee0dfc95d.mp3",
+          "audioName": "Let's Carve a Pumpkin.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 69.86,
+          "end": 80.76,
+          "text": "Then, ask an adult to help you cut out the face. Be careful when you cut!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.7604167,
+            "w": 0.5759528,
+            "h": 0.1309028
+          },
+          "audio": "library/audio/9b34ef0b9f79c22250c3bd6ed30bae97dc0ce1114b657efbe7de19bee0dfc95d.mp3",
+          "audioName": "Let's Carve a Pumpkin.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 80.76,
+          "end": 90.42,
+          "text": "Next, put a light inside the pumpkin. The light will shine inside."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.809375,
+            "w": 0.7090714,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/9b34ef0b9f79c22250c3bd6ed30bae97dc0ce1114b657efbe7de19bee0dfc95d.mp3",
+          "audioName": "Let's Carve a Pumpkin.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 90.42,
+          "end": 97.11,
+          "text": "Finally, put the pumpkin where everyone can see."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8583333,
+            "w": 0.6698873,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/9b34ef0b9f79c22250c3bd6ed30bae97dc0ce1114b657efbe7de19bee0dfc95d.mp3",
+          "audioName": "Let's Carve a Pumpkin.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 97.11,
+          "end": 99.96,
+          "text": "You have carved a pumpkin!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/9b34ef0b9f79c22250c3bd6ed30bae97dc0ce1114b657efbe7de19bee0dfc95d.mp3",
+  "fullAudioName": "Let's Carve a Pumpkin.mp3",
+  "cover": "library/books/e-let-s-carve-a-pumpkin-cb101f35/cover.webp"
+}

@@ -5,25 +5,10 @@
   "compatibility_date": "2026-08-14",
   "compatibility_flags": ["nodejs_compat"],
   "workers_dev": true,
-  "routes": [
-    {
-      "pattern": "ycx.lununl.cn/api/*",
-      "zone_name": "lununl.cn"
-    }
-  ],
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
-    "not_found_handling": "single-page-application",
-    "run_worker_first": ["/api/*"]
-  },
-  "vars": {
-    "SUPABASE_URL": "https://eyhtewzfkvzcdssrikdr.supabase.co",
-    "SUPABASE_PUBLISHABLE_KEY": "sb_publishable_tMOZJkqEFFu54Om513-JuQ_W6pvx_is",
-    "SUPABASE_STORAGE_BUCKET": "media"
-  },
-  "secrets": {
-    "required": ["YOUDAO_APP_KEY", "YOUDAO_APP_SECRET"]
+    "not_found_handling": "single-page-application"
   },
   "observability": {
     "enabled": true

@@ -6,7 +6,10 @@ const HEADER_ALIASES = {
   partOfSpeech: ['词性', 'pos', 'partofspeech', 'part_of_speech'],
   phonetic: ['音标', 'ipa', 'phonetic', 'pronunciation'],
   audioUrl: ['发音', '音频', '发音地址', 'audio', 'audio_url', 'audiourl'],
-  tags: ['标签', '分组', 'day', 'tags', 'tag']
+  tags: ['标签', '分组', 'day', 'tags', 'tag'],
+  example: ['例句', '英文例句', 'example', 'sentence'],
+  exampleTranslation: ['中文译文', '例句翻译', '中文例句', 'exampleTranslation'],
+  exampleMeaning: ['例句词义', '空缺词义', 'exampleMeaning']
 }
 
 function cleanHeader(value) {
@@ -33,7 +36,10 @@ function normalizeRow(row, map, sourceRow) {
     partOfSpeech: value('partOfSpeech'),
     phonetic: value('phonetic'),
     audioUrl: value('audioUrl'),
-    tags: value('tags')
+    tags: value('tags'),
+    example: value('example'),
+    exampleTranslation: value('exampleTranslation'),
+    exampleMeaning: value('exampleMeaning')
   }
 }
 
@@ -122,4 +128,3 @@ export function validateWordRows(rows, existingWords = []) {
     return { ...row, spelling, chinese, key, errors, valid: errors.length === 0 }
   })
 }
-

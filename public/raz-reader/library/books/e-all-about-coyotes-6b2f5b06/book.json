@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-all-about-coyotes-6b2f5b06",
+  "title": "All About Coyotes",
+  "level": "E",
+  "revision": "2d1bc2624ff05be1e9bafb022b4715677884df0945886949e748edba426c0f03",
+  "imageRevision": "1e86066b6e91ae8103ab06410d2ddcd87cda0e58faa4e3676b077b496dee9d4a",
+  "source": "All About Coyotes.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-all-about-coyotes-6b2f5b06/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.2,
+            "y": 0.12,
+            "w": 0.59,
+            "h": 0.19
+          },
+          "audio": "library/audio/d441a9f89f7b720f317c7545b75aecd7cd6f68cec87bfbf8f660259e01f59446.mp3",
+          "audioName": "All About Coyotes.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 2.19,
+          "text": "All About Coyotes"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-all-about-coyotes-6b2f5b06/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.2114868,
+            "y": 0.0631944,
+            "w": 0.5641439,
+            "h": 0.1774306
+          },
+          "audio": "library/audio/d441a9f89f7b720f317c7545b75aecd7cd6f68cec87bfbf8f660259e01f59446.mp3",
+          "audioName": "All About Coyotes.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 2.19,
+          "text": "All About Coyotes"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.1551261,
+            "y": 0.7527778,
+            "w": 0.6317767,
+            "h": 0.1107639
+          },
+          "audio": "library/audio/d441a9f89f7b720f317c7545b75aecd7cd6f68cec87bfbf8f660259e01f59446.mp3",
+          "audioName": "All About Coyotes.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 8.12,
+          "end": 14.48,
+          "text": "Focus Question What makes coyotes interesting mammals?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-all-about-coyotes-6b2f5b06/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-all-about-coyotes-6b2f5b06/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.8086806,
+            "w": 0.5303274,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/d441a9f89f7b720f317c7545b75aecd7cd6f68cec87bfbf8f660259e01f59446.mp3",
+          "audioName": "All About Coyotes.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 14.48,
+          "end": 20.89,
+          "text": "Coyotes are wild dogs. Coyotes are mammals."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-all-about-coyotes-6b2f5b06/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.7597222,
+            "w": 0.647343,
+            "h": 0.1315972
+          },
+          "audio": "library/audio/d441a9f89f7b720f317c7545b75aecd7cd6f68cec87bfbf8f660259e01f59446.mp3",
+          "audioName": "All About Coyotes.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 20.89,
+          "end": 29.44,
+          "text": "Coyotes have a pointy face and pointy ears. Coyotes are mammals."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-all-about-coyotes-6b2f5b06/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.8086806,
+            "w": 0.712292,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/d441a9f89f7b720f317c7545b75aecd7cd6f68cec87bfbf8f660259e01f59446.mp3",
+          "audioName": "All About Coyotes.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 29.44,
+          "end": 36.88,
+          "text": "Coyotes have long, bushy tails. Coyotes are mammals."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-all-about-coyotes-6b2f5b06/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1594203,
+            "y": 0.7635417,
+            "w": 0.5356951,
+            "h": 0.134375
+          },
+          "audio": "library/audio/d441a9f89f7b720f317c7545b75aecd7cd6f68cec87bfbf8f660259e01f59446.mp3",
+          "audioName": "All About Coyotes.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 36.88,
+          "end": 44.52,
+          "text": "Coyotes have gray or brown fur. Coyotes are mammals."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-all-about-coyotes-6b2f5b06/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.8086806,
+            "w": 0.5303274,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/d441a9f89f7b720f317c7545b75aecd7cd6f68cec87bfbf8f660259e01f59446.mp3",
+          "audioName": "All About Coyotes.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 44.52,
+          "end": 51.06,
+          "text": "Coyotes sleep in dens. Coyotes are mammals."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-all-about-coyotes-6b2f5b06/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1604938,
+            "y": 0.8065972,
+            "w": 0.5330113,
+            "h": 0.090625
+          },
+          "audio": "library/audio/d441a9f89f7b720f317c7545b75aecd7cd6f68cec87bfbf8f660259e01f59446.mp3",
+          "audioName": "All About Coyotes.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 51.06,
+          "end": 57.84,
+          "text": "Coyotes hunt in packs. Coyotes are mammals."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-all-about-coyotes-6b2f5b06/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1465378,
+            "y": 0.8079861,
+            "w": 0.5324745,
+            "h": 0.0888889
+          },
+          "audio": "library/audio/d441a9f89f7b720f317c7545b75aecd7cd6f68cec87bfbf8f660259e01f59446.mp3",
+          "audioName": "All About Coyotes.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 57.84,
+          "end": 64.33,
+          "text": "Coyotes howl loudly. Coyotes are mammals."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-all-about-coyotes-6b2f5b06/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1556629,
+            "y": 0.8079861,
+            "w": 0.6580784,
+            "h": 0.0878472
+          },
+          "audio": "library/audio/d441a9f89f7b720f317c7545b75aecd7cd6f68cec87bfbf8f660259e01f59446.mp3",
+          "audioName": "All About Coyotes.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 64.33,
+          "end": 71.24,
+          "text": "Coyotes care for their pups. Coyotes are mammals."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-all-about-coyotes-6b2f5b06/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.7597222,
+            "w": 0.712292,
+            "h": 0.1236111
+          },
+          "audio": "library/audio/d441a9f89f7b720f317c7545b75aecd7cd6f68cec87bfbf8f660259e01f59446.mp3",
+          "audioName": "All About Coyotes.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 71.24,
+          "end": 81.5,
+          "text": "Coyotes live in many places. Coyotes live in deserts, forests, and cities."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-all-about-coyotes-6b2f5b06/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8576389,
+            "w": 0.7112185,
+            "h": 0.0336806
+          },
+          "audio": "library/audio/d441a9f89f7b720f317c7545b75aecd7cd6f68cec87bfbf8f660259e01f59446.mp3",
+          "audioName": "All About Coyotes.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 81.5,
+          "end": 84.68,
+          "text": "Have you ever seen a coyote?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-all-about-coyotes-6b2f5b06/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.1674718,
+            "y": 0.2545139,
+            "w": 0.6307032,
+            "h": 0.4739583
+          },
+          "audio": "library/audio/d441a9f89f7b720f317c7545b75aecd7cd6f68cec87bfbf8f660259e01f59446.mp3",
+          "audioName": "All About Coyotes.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 84.68,
+          "end": 111.32,
+          "text": "A Reading Leveled*B00kj, Word fqunt.*79 Connections Writing and Art Create a poster about coyotes. Draw a picture and write three facts about coyotes. Science How are coyotes and dogs the same and different? Use a Venn diagram to compare them. Share your Venn diagram with a partner."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/d441a9f89f7b720f317c7545b75aecd7cd6f68cec87bfbf8f660259e01f59446.mp3",
+  "fullAudioName": "All About Coyotes.mp3",
+  "cover": "library/books/e-all-about-coyotes-6b2f5b06/cover.webp"
+}

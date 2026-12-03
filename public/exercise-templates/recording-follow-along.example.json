@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "type": "recording",
+      "stem": "请单独跟读单词：rain（雨）。",
+      "readAloud": { "segments": [{ "key": "target", "text": "rain", "lang": "en-US" }] },
+      "autoPlay": ["target"],
+      "explanation": "rain 表示雨。"
+    },
+    {
+      "type": "recording",
+      "stem": "请跟读句子：I eat an apple.",
+      "readAloud": { "segments": [{ "key": "target", "text": "I eat an apple.", "lang": "en-US" }] },
+      "autoPlay": ["target"],
+      "explanation": "apple 以元音音素开头，前面用 an。"
+    }
+  ]
+}

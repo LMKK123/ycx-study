@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "bookId": "e-all-kinds-of-factories-f98f3428",
+  "pages": [
+    {
+      "pageId": "p001",
+      "segments": [
+        {
+          "hotspotId": "p001-a001",
+          "english": "All Kinds of Factories",
+          "chinese": "各种各样的工厂",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "segments": [
+        {
+          "hotspotId": "p002-a001",
+          "english": "All Kinds of Factories",
+          "chinese": "各种各样的工厂",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "segments": [
+        {
+          "hotspotId": "p004-a001",
+          "english": "What Is a Factory? Factories are big buildings where goods are made.",
+          "chinese": "什么是工厂？工厂是制造商品的大型建筑。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "segments": [
+        {
+          "hotspotId": "p005-a001",
+          "english": "Some factories are in the city. Some factories are in the country.",
+          "chinese": "有些工厂在城市里，有些工厂在乡村。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "segments": [
+        {
+          "hotspotId": "p006-a001",
+          "english": "Some factories use huge machines. Some factories use small machines.",
+          "chinese": "有些工厂使用大型机器，有些工厂使用小型机器。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "segments": [
+        {
+          "hotspotId": "p007-a001",
+          "english": "Some factories have robots make goods. Some factories have people make goods. Some factories have both make goods.",
+          "chinese": "有些工厂由机器人制造商品，有些工厂由工人制造商品，还有些工厂由机器人和工人一起制造商品。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "segments": [
+        {
+          "hotspotId": "p008-a001",
+          "english": "This factory turns wood into paper. People write or draw on paper.",
+          "chinese": "这家工厂把木材变成纸。人们在纸上写字或画画。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "segments": [
+        {
+          "hotspotId": "p009-a001",
+          "english": "This factory turns cotton into cloth. People use cloth to make clothes.",
+          "chinese": "这家工厂把棉花变成布。人们用布制作衣服。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "segments": [
+        {
+          "hotspotId": "p010-a001",
+          "english": "This factory turns sand into glass. People use glass in windows.",
+          "chinese": "这家工厂把沙子变成玻璃。人们用玻璃制作窗户。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "segments": [
+        {
+          "hotspotId": "p011-a001",
+          "english": "This factory puts parts together to make cars. People use cars to drive to different places.",
+          "chinese": "这家工厂把零部件组装成汽车。人们开车去不同的地方。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "segments": [
+        {
+          "hotspotId": "p012-a001",
+          "english": "What did you use today that came from a factory?",
+          "chinese": "你今天用过的什么东西来自工厂？",
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

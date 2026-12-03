@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-food-trucks-7ceaddbc",
+  "title": "Food Trucks",
+  "level": "E",
+  "revision": "0abf3f9a7011afc506ec6a1e908ba0e2bd0d66da750025e98d41611a1718272f",
+  "imageRevision": "63ff72a6f127128baae57e5e63fc25b6ce6adb5601c63fdd8b7261de9e41883d",
+  "source": "Food Trucks.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-food-trucks-7ceaddbc/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.2544283,
+            "y": 0.1416667,
+            "w": 0.4761138,
+            "h": 0.1503472
+          },
+          "audio": "library/audio/07bfba4efae4fb65a738a8c70c7e107f892d4f47e6cb34acd6df1739e914f292.mp3",
+          "audioName": "Food Trucks.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 1.25,
+          "text": "Food Trucks"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-food-trucks-7ceaddbc/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.1513688,
+            "y": 0.0760417,
+            "w": 0.2716049,
+            "h": 0.0621528
+          },
+          "audio": "library/audio/07bfba4efae4fb65a738a8c70c7e107f892d4f47e6cb34acd6df1739e914f292.mp3",
+          "audioName": "Food Trucks.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 1.25,
+          "text": "Food Trucks"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.1851852,
+            "y": 0.7902778,
+            "w": 0.603328,
+            "h": 0.0784722
+          },
+          "audio": "library/audio/07bfba4efae4fb65a738a8c70c7e107f892d4f47e6cb34acd6df1739e914f292.mp3",
+          "audioName": "Food Trucks.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 5.66,
+          "end": 11.25,
+          "text": "Focus Question Why are food trucks popular?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-food-trucks-7ceaddbc/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-food-trucks-7ceaddbc/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.4006944,
+            "w": 0.6833065,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/07bfba4efae4fb65a738a8c70c7e107f892d4f47e6cb34acd6df1739e914f292.mp3",
+          "audioName": "Food Trucks.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 11.25,
+          "end": 20.6,
+          "text": "Food trucks are trucks where people make and sell food."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-food-trucks-7ceaddbc/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.4003472,
+            "w": 0.6935051,
+            "h": 0.0743056
+          },
+          "audio": "library/audio/07bfba4efae4fb65a738a8c70c7e107f892d4f47e6cb34acd6df1739e914f292.mp3",
+          "audioName": "Food Trucks.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 20.6,
+          "end": 26.78,
+          "text": "LOSW Each food truck has a kitchen inside."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-food-trucks-7ceaddbc/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.092861,
+            "y": 0.3993056,
+            "w": 0.7885132,
+            "h": 0.1284722
+          },
+          "audio": "library/audio/07bfba4efae4fb65a738a8c70c7e107f892d4f47e6cb34acd6df1739e914f292.mp3",
+          "audioName": "Food Trucks.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 26.78,
+          "end": 38.67,
+          "text": "$ä41SH CHIP *This food truck sells fish and chips. This food truck sells barbecue.+ thern Pit (BBQ"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-food-trucks-7ceaddbc/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.099839,
+            "y": 0.3989583,
+            "w": 0.6924316,
+            "h": 0.0833333
+          },
+          "audio": "library/audio/07bfba4efae4fb65a738a8c70c7e107f892d4f47e6cb34acd6df1739e914f292.mp3",
+          "audioName": "Food Trucks.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 38.67,
+          "end": 47.83,
+          "text": "*This food truck sells chicken. This food truck sells pizza* .åzzaf?ello"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-food-trucks-7ceaddbc/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.0842727,
+            "y": 0.3993056,
+            "w": 0.7756307,
+            "h": 0.1284722
+          },
+          "audio": "library/audio/07bfba4efae4fb65a738a8c70c7e107f892d4f47e6cb34acd6df1739e914f292.mp3",
+          "audioName": "Food Trucks.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 47.83,
+          "end": 60.86,
+          "text": "b&bR *This food truck sells Indian food. This food truck sells Japanese food.+ TEPPANYAKI 'ortonnl(', SUSHI"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-food-trucks-7ceaddbc/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.0982287,
+            "y": 0.3989583,
+            "w": 0.7208803,
+            "h": 0.1288194
+          },
+          "audio": "library/audio/07bfba4efae4fb65a738a8c70c7e107f892d4f47e6cb34acd6df1739e914f292.mp3",
+          "audioName": "Food Trucks.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 60.86,
+          "end": 74.9,
+          "text": "— g.COMtrgtwøre#K f ßE—.cOM/TNEWtENr— z Dra *This food truck sells hot dogs. This food truck sells grilled cheese sandwiches*"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-food-trucks-7ceaddbc/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.0874933,
+            "y": 0.3982639,
+            "w": 0.7063875,
+            "h": 0.0795139
+          },
+          "audio": "library/audio/07bfba4efae4fb65a738a8c70c7e107f892d4f47e6cb34acd6df1739e914f292.mp3",
+          "audioName": "Food Trucks.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 74.9,
+          "end": 86.11,
+          "text": "Seafood 9aJtrc(Van Seafood 9aJtrdVan *This food truck sells seafood. This food truck sells tacos.+ www.TheTacoFactory.net"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-food-trucks-7ceaddbc/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.099839,
+            "y": 0.3982639,
+            "w": 0.8169619,
+            "h": 0.0833333
+          },
+          "audio": "library/audio/07bfba4efae4fb65a738a8c70c7e107f892d4f47e6cb34acd6df1739e914f292.mp3",
+          "audioName": "Food Trucks.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 86.11,
+          "end": 98.26,
+          "text": "*This food truck sells ribs. This food truck sells hamburgers*"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-food-trucks-7ceaddbc/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.3996528,
+            "w": 0.6575416,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/07bfba4efae4fb65a738a8c70c7e107f892d4f47e6cb34acd6df1739e914f292.mp3",
+          "audioName": "Food Trucks.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 98.26,
+          "end": 105.06,
+          "text": "Food trucks go Wherever there are crowds of people."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-food-trucks-7ceaddbc/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.4267361,
+            "w": 0.7342995,
+            "h": 0.0333333
+          },
+          "audio": "library/audio/07bfba4efae4fb65a738a8c70c7e107f892d4f47e6cb34acd6df1739e914f292.mp3",
+          "audioName": "Food Trucks.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 105.06,
+          "end": 108.74,
+          "text": "The food can taste really good!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-food-trucks-7ceaddbc/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.1674718,
+            "y": 0.3086806,
+            "w": 0.6290929,
+            "h": 0.4347222
+          },
+          "audio": "library/audio/07bfba4efae4fb65a738a8c70c7e107f892d4f47e6cb34acd6df1739e914f292.mp3",
+          "audioName": "Food Trucks.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 108.74,
+          "end": 141.2,
+          "text": "Food Trucks Connections Writing How are food trucks the same and different from restaurants? Write your ideas on a Venn diagram. Art Pretend you own a food truck. Make a poster showing your truck and a menu of the food you serve. A-z"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/07bfba4efae4fb65a738a8c70c7e107f892d4f47e6cb34acd6df1739e914f292.mp3",
+  "fullAudioName": "Food Trucks.mp3",
+  "cover": "library/books/e-food-trucks-7ceaddbc/cover.webp"
+}

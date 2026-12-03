@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "id": "e-getting-ready-for-school-20d12ccc",
+  "title": "Getting Ready for School",
+  "level": "E",
+  "revision": "15120ff14992655fe68f68c1d99c433fbb9a304c3403d94740c7410bfc61cafb",
+  "source": "E.PDF/Getting Ready for School.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-getting-ready-for-school-20d12ccc/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1731256,
+            "y": 0.1199115,
+            "w": 0.0297287,
+            "h": 0.0169635
+          },
+          "audio": "library/audio/d67f45da1254ab4bb1e3f7591ac8c2eba7cf034e96f829c36f82f3dc1eef630b.mp3",
+          "audioName": "raz_gettingreadyschool_le12_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-getting-ready-for-school-20d12ccc/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.1276578,
+            "y": 0.0690052,
+            "w": 0.0314775,
+            "h": 0.018099
+          },
+          "audio": "library/audio/d67f45da1254ab4bb1e3f7591ac8c2eba7cf034e96f829c36f82f3dc1eef630b.mp3",
+          "audioName": "raz_gettingreadyschool_le12_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-getting-ready-for-school-20d12ccc/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-getting-ready-for-school-20d12ccc/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1329042,
+            "y": 0.7782771,
+            "w": 0.0332262,
+            "h": 0.0214932
+          },
+          "audio": "library/audio/f9253f738f6ead1c6b66bcdced6c43646c1c74faf6915d83f6cab7ed935d1110.mp3",
+          "audioName": "raz_gettingreadyschool_le12_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-getting-ready-for-school-20d12ccc/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1364018,
+            "y": 0.6843859,
+            "w": 0.034975,
+            "h": 0.0214932
+          },
+          "audio": "library/audio/964c3706f6652adc3b13e2bd022df91fed30ba276f409b60d60d3adad692c04d.mp3",
+          "audioName": "raz_gettingreadyschool_le12_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-getting-ready-for-school-20d12ccc/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1451457,
+            "y": 0.7805396,
+            "w": 0.0297287,
+            "h": 0.0214932
+          },
+          "audio": "library/audio/2d7771ce9aa5a5ca4c4c69a60050c5d98d050e567096b0f5c1f8bdb23bf852f6.mp3",
+          "audioName": "raz_gettingreadyschool_le12_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-getting-ready-for-school-20d12ccc/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.134653,
+            "y": 0.7318974,
+            "w": 0.034975,
+            "h": 0.0203615
+          },
+          "audio": "library/audio/4b3937d68b80e6f011184f64629407cdd7bbe432831f7325b332cd21f91f4ca8.mp3",
+          "audioName": "raz_gettingreadyschool_le12_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-getting-ready-for-school-20d12ccc/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1398994,
+            "y": 0.819001,
+            "w": 0.0332262,
+            "h": 0.0214932
+          },
+          "audio": "library/audio/d171d44755580bd6836c267a667d4639b06e87f393033651b295b47353fa745d.mp3",
+          "audioName": "raz_gettingreadyschool_le12_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-getting-ready-for-school-20d12ccc/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.134653,
+            "y": 0.7782771,
+            "w": 0.034975,
+            "h": 0.0226245
+          },
+          "audio": "library/audio/572cc2f64c269c531cf040496932cc6edafa9adba1a9f699f6cb292bbb54300e.mp3",
+          "audioName": "raz_gettingreadyschool_le12_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-getting-ready-for-school-20d12ccc/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1486433,
+            "y": 0.6821234,
+            "w": 0.0349742,
+            "h": 0.0226245
+          },
+          "audio": "library/audio/eda69dd72e14c81bc88e9d2c8ed6dd781f190a0f8ab573f54e7afbf15271b321.mp3",
+          "audioName": "raz_gettingreadyschool_le12_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-getting-ready-for-school-20d12ccc/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.1398994,
+            "y": 0.7794083,
+            "w": 0.0332262,
+            "h": 0.020362
+          },
+          "audio": "library/audio/70c94675199311f3b76bf7c18dc5c9e5e587c7a1802234f96ee29a3e19f4a837.mp3",
+          "audioName": "raz_gettingreadyschool_le12_p11_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-getting-ready-for-school-20d12ccc/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.1486433,
+            "y": 0.6334813,
+            "w": 0.0332254,
+            "h": 0.0226245
+          },
+          "audio": "library/audio/fed3370b8e260ca1ee4158ea9ac48e68c197eea69269360b22d8ebcc619bc221.mp3",
+          "audioName": "raz_gettingreadyschool_le12_p12_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-getting-ready-for-school-20d12ccc/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/bcc5e1faf326353bb2e7201f7f6465fb478c9b04e6dfa1e127b0fc99a2c6d77a.mp3",
+  "fullAudioName": "Getting Ready for School.mp3",
+  "cover": "library/books/e-getting-ready-for-school-20d12ccc/cover.webp"
+}

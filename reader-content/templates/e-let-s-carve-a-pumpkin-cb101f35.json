@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "bookId": "e-let-s-carve-a-pumpkin-cb101f35",
+  "title": "Let's Carve a Pumpkin",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "Let's Carve a Pumpkin",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1690821,
+            "y": 0.1284722,
+            "w": 0.6511004,
+            "h": 0.1805556
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "Let's Carve a Pumpkin",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1690821,
+            "y": 0.0600694,
+            "w": 0.6516371,
+            "h": 0.1805556
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p003",
+      "imagePath": "public/raz-reader/library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/003.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p003-aligned-03",
+          "english": "It's time to carve a pumpkin! First, ask an adult to help you.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.6924316,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "Next, find a round pumpkin. Find one you like.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.143854,
+            "y": 0.8090278,
+            "w": 0.6441224,
+            "h": 0.0822917
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "Then, ask an adult to help you cut out the top. Be careful when you cut!",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.7600694,
+            "w": 0.603328,
+            "h": 0.13125
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "Next, scoop out the insides. It's kind of gross and fun at the same time!",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1433172,
+            "y": 0.7604167,
+            "w": 0.6312399,
+            "h": 0.1229167
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "Then, pick out all the seeds. Ask an adult to bake them for a snack.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.129898,
+            "y": 0.7604167,
+            "w": 0.6435856,
+            "h": 0.1229167
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "Next, draw the face. You can draw other things, too.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.8086806,
+            "w": 0.726248,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "Then, ask an adult to help you cut out the face. Be careful when you cut!",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.7600694,
+            "w": 0.7042405,
+            "h": 0.13125
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "Next, put a light inside the pumpkin. The light will shine inside.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.7604167,
+            "w": 0.5759528,
+            "h": 0.1309028
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "Finally, put the pumpkin where everyone can see.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1315083,
+            "y": 0.809375,
+            "w": 0.7090714,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-let-s-carve-a-pumpkin-cb101f35/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "You have carved a pumpkin!",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.8583333,
+            "w": 0.6698873,
+            "h": 0.0329861
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

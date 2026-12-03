@@ -1,0 +1,7 @@
+{
+  "name": "study-ise",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "dependencies": { "fast-xml-parser": "5.5.9", "ws": "8.18.3" }
+}

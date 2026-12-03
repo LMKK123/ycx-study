@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "type": "choice",
+      "stem": "She ___ to school every day.",
+      "explanation": "主语 She 是第三人称单数，一般现在时用 goes。",
+      "options": [
+        "go",
+        "goes",
+        "going"
+      ],
+      "answer": "B"
+    },
+    {
+      "type": "sentence_order",
+      "stem": "我超爱跟朋友去电影院。",
+      "explanation": "love doing 表示喜欢做某事；with friends 表示和朋友一起。",
+      "tokens": [
+        "I",
+        "love",
+        "going",
+        "to",
+        "the",
+        "movies",
+        "with",
+        "friends."
+      ],
+      "answerTokens": [
+        "I",
+        "love",
+        "going",
+        "to",
+        "the",
+        "movies",
+        "with",
+        "friends."
+      ]
+    },
+    {
+      "type": "preposition_match",
+      "stem": "把句子与正确的介词搭配连起来。",
+      "explanation": "be afraid of，be great at，be excited about。",
+      "pairs": [
+        {
+          "left": "I'm afraid",
+          "right": "of swimming."
+        },
+        {
+          "left": "I'm great",
+          "right": "at speaking English."
+        },
+        {
+          "left": "I'm excited",
+          "right": "about singing karaoke."
+        }
+      ]
+    },
+    {
+      "type": "phrase_meaning",
+      "stem": "with friends",
+      "explanation": "with friends 的意思是“跟朋友一起”。",
+      "options": [
+        "在家",
+        "跟朋友一起",
+        "独自一人"
+      ],
+      "answer": "B",
+      "context": "I love going to the movies with friends."
+    },
+    {
+      "type": "fill",
+      "stem": "Yesterday he ___ very tired.",
+      "explanation": "become 的过去式是 became。",
+      "answer": "became"
+    },
+    {
+      "type": "recording",
+      "stem": "请跟读音标 /æ/，再读出 apple。",
+      "readAloud": { "segments": [{ "key": "target", "text": "apple", "lang": "en-US" }] },
+      "autoPlay": ["target"],
+      "explanation": "先听老师示范，再录下自己的发音。"
+    }
+  ]
+}

@@ -1,0 +1,451 @@
+{
+  "version": 1,
+  "kind": "daily-exercise-package",
+  "title": "一般过去时 · 日常活动",
+  "description": "先复习常见动词过去式，再完成 5 道混合题。",
+  "items": [
+    {
+      "type": "study_card",
+      "caption": "一般过去时描述过去发生的事情。看到 yesterday 或 last night 时，要留意动词是否使用了过去式。",
+      "readAloud": {
+        "segments": [
+          {
+            "key": "caption",
+            "text": "一般过去时描述过去发生的事情。看到 yesterday 或 last night 时，要留意动词是否使用了过去式。",
+            "label": "学习提示",
+            "lang": "zh-CN"
+          }
+        ]
+      },
+      "autoPlay": false
+    },
+    {
+      "type": "study_card",
+      "caption": "先记住这 3 个不规则动词的过去式",
+      "wordPairs": [
+        {
+          "left": "go",
+          "right": "went",
+          "chinese": "去",
+          "readAloud": {
+            "segments": [
+              {
+                "key": "word",
+                "text": "go",
+                "lang": "en-US",
+                "word": "go"
+              },
+              {
+                "key": "pronunciation",
+                "text": "/ɡoʊ/",
+                "label": "音标",
+                "lang": "en-US",
+                "word": "go"
+              },
+              {
+                "key": "meaning",
+                "text": "去",
+                "label": "中文",
+                "lang": "zh-CN"
+              }
+            ]
+          },
+          "autoPlay": [
+            "word",
+            "pronunciation"
+          ]
+        },
+        {
+          "left": "see",
+          "right": "saw",
+          "chinese": "看见",
+          "readAloud": {
+            "segments": [
+              {
+                "key": "left",
+                "text": "see",
+                "label": "原形",
+                "lang": "en-US"
+              },
+              {
+                "key": "right",
+                "text": "saw",
+                "label": "变化形式",
+                "lang": "en-US"
+              },
+              {
+                "key": "meaning",
+                "text": "看见",
+                "label": "中文",
+                "lang": "zh-CN"
+              }
+            ]
+          },
+          "autoPlay": false
+        },
+        {
+          "left": "have",
+          "right": "had",
+          "chinese": "有；吃；进行",
+          "readAloud": {
+            "segments": [
+              {
+                "key": "left",
+                "text": "have",
+                "label": "原形",
+                "lang": "en-US"
+              },
+              {
+                "key": "right",
+                "text": "had",
+                "label": "变化形式",
+                "lang": "en-US"
+              },
+              {
+                "key": "meaning",
+                "text": "有；吃；进行",
+                "label": "中文",
+                "lang": "zh-CN"
+              }
+            ]
+          },
+          "autoPlay": false
+        }
+      ],
+      "readAloud": {
+        "segments": [
+          {
+            "key": "caption",
+            "text": "先记住这 3 个不规则动词的过去式",
+            "label": "学习提示",
+            "lang": "zh-CN"
+          },
+          {
+            "key": "pair0.word",
+            "text": "go",
+            "lang": "en-US",
+            "word": "go",
+            "label": "go · word"
+          },
+          {
+            "key": "pair0.pronunciation",
+            "text": "/ɡoʊ/",
+            "label": "go · 音标",
+            "lang": "en-US",
+            "word": "go"
+          },
+          {
+            "key": "pair0.meaning",
+            "text": "去",
+            "label": "go · 中文",
+            "lang": "zh-CN"
+          },
+          {
+            "key": "pair1.left",
+            "text": "see",
+            "label": "see · 原形",
+            "lang": "en-US"
+          },
+          {
+            "key": "pair1.right",
+            "text": "saw",
+            "label": "see · 变化形式",
+            "lang": "en-US"
+          },
+          {
+            "key": "pair1.meaning",
+            "text": "看见",
+            "label": "see · 中文",
+            "lang": "zh-CN"
+          },
+          {
+            "key": "pair2.left",
+            "text": "have",
+            "label": "have · 原形",
+            "lang": "en-US"
+          },
+          {
+            "key": "pair2.right",
+            "text": "had",
+            "label": "have · 变化形式",
+            "lang": "en-US"
+          },
+          {
+            "key": "pair2.meaning",
+            "text": "有；吃；进行",
+            "label": "have · 中文",
+            "lang": "zh-CN"
+          }
+        ]
+      },
+      "autoPlay": [
+        "pair0.word",
+        "pair0.pronunciation"
+      ]
+    },
+    {
+      "type": "choice",
+      "stem": "Yesterday, Mia ___ to the library after school.",
+      "instruction": "先看时间词，再选择正确的动词形式。",
+      "readAloud": {
+        "segments": [
+          {
+            "key": "stem",
+            "text": "Yesterday, Mia ___ to the library after school.",
+            "lang": "en-US"
+          },
+          {
+            "key": "instruction",
+            "text": "先看时间词，再选择正确的动词形式。",
+            "lang": "zh-CN"
+          }
+        ]
+      },
+      "autoPlay": [
+        "stem",
+        "instruction"
+      ],
+      "options": [
+        "go",
+        "goes",
+        "went",
+        "going"
+      ],
+      "answer": "C",
+      "explanation": "Yesterday 表示过去时间，go 的过去式是 went。"
+    },
+    {
+      "type": "sentence_order",
+      "stem": "把词块排成“我昨晚看了一部电影”。",
+      "readAloud": {
+        "segments": [
+          {
+            "key": "stem",
+            "text": "把词块排成我昨晚看了一部电影。",
+            "lang": "zh-CN"
+          }
+        ]
+      },
+      "autoPlay": false,
+      "tokens": [
+        "I",
+        "saw",
+        "a movie",
+        "last night."
+      ],
+      "answerTokens": [
+        "I",
+        "saw",
+        "a movie",
+        "last night."
+      ],
+      "explanation": "过去发生的事情用一般过去时，see 变为 saw。"
+    },
+    {
+      "type": "study_card",
+      "caption": "规则动词通常在词尾加 -ed",
+      "wordPairs": [
+        {
+          "left": "play",
+          "right": "played",
+          "chinese": "玩；打（球）",
+          "readAloud": {
+            "segments": [
+              {
+                "key": "left",
+                "text": "play",
+                "label": "原形",
+                "lang": "en-US"
+              },
+              {
+                "key": "right",
+                "text": "played",
+                "label": "变化形式",
+                "lang": "en-US"
+              },
+              {
+                "key": "meaning",
+                "text": "玩；打（球）",
+                "label": "中文",
+                "lang": "zh-CN"
+              }
+            ]
+          },
+          "autoPlay": false
+        },
+        {
+          "left": "watch",
+          "right": "watched",
+          "chinese": "观看",
+          "readAloud": {
+            "segments": [
+              {
+                "key": "left",
+                "text": "watch",
+                "label": "原形",
+                "lang": "en-US"
+              },
+              {
+                "key": "right",
+                "text": "watched",
+                "label": "变化形式",
+                "lang": "en-US"
+              },
+              {
+                "key": "meaning",
+                "text": "观看",
+                "label": "中文",
+                "lang": "zh-CN"
+              }
+            ]
+          },
+          "autoPlay": false
+        }
+      ],
+      "readAloud": {
+        "segments": [
+          {
+            "key": "caption",
+            "text": "规则动词通常在词尾加 -ed",
+            "label": "学习提示",
+            "lang": "zh-CN"
+          },
+          {
+            "key": "pair0.left",
+            "text": "play",
+            "label": "play · 原形",
+            "lang": "en-US"
+          },
+          {
+            "key": "pair0.right",
+            "text": "played",
+            "label": "play · 变化形式",
+            "lang": "en-US"
+          },
+          {
+            "key": "pair0.meaning",
+            "text": "玩；打（球）",
+            "label": "play · 中文",
+            "lang": "zh-CN"
+          },
+          {
+            "key": "pair1.left",
+            "text": "watch",
+            "label": "watch · 原形",
+            "lang": "en-US"
+          },
+          {
+            "key": "pair1.right",
+            "text": "watched",
+            "label": "watch · 变化形式",
+            "lang": "en-US"
+          },
+          {
+            "key": "pair1.meaning",
+            "text": "观看",
+            "label": "watch · 中文",
+            "lang": "zh-CN"
+          }
+        ]
+      },
+      "autoPlay": []
+    },
+    {
+      "type": "fill",
+      "stem": "We ___ basketball in the park yesterday. (play)",
+      "answer": "played",
+      "explanation": "play 是规则动词，过去式直接加 -ed。",
+      "readAloud": {
+        "segments": [
+          {
+            "key": "stem",
+            "text": "We ___ basketball in the park yesterday. (play)",
+            "label": "题干",
+            "lang": "en-US"
+          }
+        ]
+      },
+      "autoPlay": false
+    },
+    {
+      "type": "phrase_meaning",
+      "stem": "last night",
+      "context": "I watched a movie last night.",
+      "options": [
+        "每天晚上",
+        "昨天晚上",
+        "明天晚上"
+      ],
+      "answer": "B",
+      "explanation": "last night 表示“昨天晚上”，常与一般过去时连用。",
+      "readAloud": {
+        "segments": [
+          {
+            "key": "stem",
+            "text": "last night",
+            "label": "题干",
+            "lang": "en-US"
+          }
+        ]
+      },
+      "autoPlay": false
+    },
+    {
+      "type": "preposition_match",
+      "stem": "把描述过去感受的表达与正确的介词搭配起来。",
+      "pairs": [
+        {
+          "left": "was afraid",
+          "right": "of swimming"
+        },
+        {
+          "left": "was good",
+          "right": "at drawing"
+        },
+        {
+          "left": "was interested",
+          "right": "in music"
+        }
+      ],
+      "explanation": "be afraid of（害怕）、be good at（擅长）、be interested in（对……感兴趣）是固定搭配；过去的感受中 be 用 was。",
+      "readAloud": {
+        "segments": [
+          {
+            "key": "stem",
+            "text": "把描述过去感受的表达与正确的介词搭配起来。",
+            "label": "题干",
+            "lang": "zh-CN"
+          }
+        ]
+      },
+      "autoPlay": false
+    },
+    {
+      "type": "recording",
+      "stem": "请跟读音标 /æ/，再读出 apple。",
+      "pronunciationWord": "apple",
+      "readAloud": {
+        "segments": [
+          {
+            "key": "stem",
+            "text": "请跟读音标 /æ/，再读出 apple。",
+            "label": "题干",
+            "lang": "zh-CN"
+          },
+          {
+            "key": "phoneme",
+            "text": "/æ/",
+            "label": "音标",
+            "lang": "en-US",
+            "word": "apple"
+          }
+        ]
+      },
+      "autoPlay": [
+        "stem",
+        "phoneme"
+      ],
+      "explanation": "先听老师示范，再录下自己的发音。"
+    }
+  ]
+}

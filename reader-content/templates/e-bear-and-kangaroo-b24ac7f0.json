@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "bookId": "e-bear-and-kangaroo-b24ac7f0",
+  "title": "Bear and Kangaroo",
+  "pages": [
+    { "pageId": "p001", "imagePath": "public/raz-reader/library/books/e-bear-and-kangaroo-b24ac7f0/pages/001.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p001-a001", "english": "Bear and Kangaroo", "chinese": "熊和袋鼠", "rect": null, "chunks": [] }] },
+    { "pageId": "p002", "imagePath": "public/raz-reader/library/books/e-bear-and-kangaroo-b24ac7f0/pages/002.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p002-a001", "english": "Bear and Kangaroo", "chinese": "熊和袋鼠", "rect": null, "chunks": [] }] },
+    { "pageId": "p003", "imagePath": "public/raz-reader/library/books/e-bear-and-kangaroo-b24ac7f0/pages/003.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p003-a001", "english": "\"I am the best,\" said Kangaroo. \"I am better,\" said Bear.", "chinese": "袋鼠说：“我是最棒的。”熊说：“我更棒。”", "rect": null, "chunks": [] }] },
+    { "pageId": "p004", "imagePath": "public/raz-reader/library/books/e-bear-and-kangaroo-b24ac7f0/pages/004.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p004-a001", "english": "\"I can make a mean face,\" said Kangaroo. \"I can make a meaner face,\" said Bear.", "chinese": "袋鼠说：“我会做凶巴巴的表情。”熊说：“我会做更凶的表情。”", "rect": null, "chunks": [] }] },
+    { "pageId": "p005", "imagePath": "public/raz-reader/library/books/e-bear-and-kangaroo-b24ac7f0/pages/005.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p005-a001", "english": "\"I can catch fish,\" said Kangaroo. \"I can catch more fish,\" said Bear.", "chinese": "袋鼠说：“我会捉鱼。”熊说：“我能捉到更多的鱼。”", "rect": null, "chunks": [] }] },
+    { "pageId": "p006", "imagePath": "public/raz-reader/library/books/e-bear-and-kangaroo-b24ac7f0/pages/006.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p006-a001", "english": "\"I can eat lots of berries,\" said Kangaroo. \"I can eat more berries,\" said Bear.", "chinese": "袋鼠说：“我能吃很多浆果。”熊说：“我能吃更多的浆果。”", "rect": null, "chunks": [] }] },
+    { "pageId": "p007", "imagePath": "public/raz-reader/library/books/e-bear-and-kangaroo-b24ac7f0/pages/007.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p007-a001", "english": "\"I can climb up high,\" said Kangaroo. \"I can climb up higher,\" said Bear.", "chinese": "袋鼠说：“我能爬得很高。”熊说：“我能爬得更高。”", "rect": null, "chunks": [] }] },
+    { "pageId": "p008", "imagePath": "public/raz-reader/library/books/e-bear-and-kangaroo-b24ac7f0/pages/008.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p008-a001", "english": "\"I can juggle three balls,\" said Kangaroo. \"I can juggle six balls,\" said Bear.", "chinese": "袋鼠说：“我能同时耍三个球。”熊说：“我能同时耍六个球。”", "rect": null, "chunks": [] }] },
+    { "pageId": "p009", "imagePath": "public/raz-reader/library/books/e-bear-and-kangaroo-b24ac7f0/pages/009.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p009-a001", "english": "\"I can lift a goat,\" said Kangaroo. \"I can lift six goats,\" said Bear.", "chinese": "袋鼠说：“我能举起一只山羊。”熊说：“我能举起六只山羊。”", "rect": null, "chunks": [] }] },
+    { "pageId": "p010", "imagePath": "public/raz-reader/library/books/e-bear-and-kangaroo-b24ac7f0/pages/010.webp", "width": 1600, "height": 1035, "segments": [{ "hotspotId": "p010-a001", "english": "\"I can hop high,\" said Kangaroo. \"I can, too,\" said Bear.", "chinese": "袋鼠说：“我能跳得很高。”熊说：“我也能。”", "rect": null, "chunks": [] }] }
+  ]
+}

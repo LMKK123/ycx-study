@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-how-to-tie-your-shoes-f0f21b32",
+  "title": "How to Tie Your Shoes",
+  "level": "E",
+  "revision": "b50a2945488231a698fd5f5865b5d337c30a2de0d8a3b5ce1fcd242370de5b87",
+  "imageRevision": "738925353873a3513a96448b9126e7e8988f3b63d4551bc68c69dbb296c3b2e2",
+  "source": "How to Tie Your Shoes.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-how-to-tie-your-shoes-f0f21b32/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.1626409,
+            "y": 0.1256944,
+            "w": 0.6570048,
+            "h": 0.1552083
+          },
+          "audio": "library/audio/1f37b1d195ef0cb82117ef94f5708ca193c18dc50d2111169df7c018feee5521.mp3",
+          "audioName": "How to Tie Your Shoes.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 3.03,
+          "text": "How to Tie Your Shoes"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-how-to-tie-your-shoes-f0f21b32/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.1642512,
+            "y": 0.0600694,
+            "w": 0.6553945,
+            "h": 0.1555556
+          },
+          "audio": "library/audio/1f37b1d195ef0cb82117ef94f5708ca193c18dc50d2111169df7c018feee5521.mp3",
+          "audioName": "How to Tie Your Shoes.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 3.03,
+          "text": "How to Tie Your Shoes"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.1551261,
+            "y": 0.7513889,
+            "w": 0.5679012,
+            "h": 0.1173611
+          },
+          "audio": "library/audio/1f37b1d195ef0cb82117ef94f5708ca193c18dc50d2111169df7c018feee5521.mp3",
+          "audioName": "How to Tie Your Shoes.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 8.28,
+          "end": 14.51,
+          "text": "Focus Question What are the steps for tying your shoes?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-how-to-tie-your-shoes-f0f21b32/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-how-to-tie-your-shoes-f0f21b32/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.8583333,
+            "w": 0.5233494,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/1f37b1d195ef0cb82117ef94f5708ca193c18dc50d2111169df7c018feee5521.mp3",
+          "audioName": "How to Tie Your Shoes.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 14.51,
+          "end": 17.58,
+          "text": "Time to tie your shoes!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-how-to-tie-your-shoes-f0f21b32/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.8086806,
+            "w": 0.5909823,
+            "h": 0.0746528
+          },
+          "audio": "library/audio/1f37b1d195ef0cb82117ef94f5708ca193c18dc50d2111169df7c018feee5521.mp3",
+          "audioName": "How to Tie Your Shoes.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 17.58,
+          "end": 22.2,
+          "text": "Cross one lace over then under the other."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-how-to-tie-your-shoes-f0f21b32/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.8583333,
+            "w": 0.2007515,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/1f37b1d195ef0cb82117ef94f5708ca193c18dc50d2111169df7c018feee5521.mp3",
+          "audioName": "How to Tie Your Shoes.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 22.2,
+          "end": 23.47,
+          "text": "Pull tight."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-how-to-tie-your-shoes-f0f21b32/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.6128472,
+            "w": 0.6833065,
+            "h": 0.2784722
+          },
+          "audio": "library/audio/1f37b1d195ef0cb82117ef94f5708ca193c18dc50d2111169df7c018feee5521.mp3",
+          "audioName": "How to Tie Your Shoes.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 23.47,
+          "end": 37.79,
+          "text": "Left Right Use your left thumb and index finger. Make a V. Place it under the left lace. Hold the end of the lace with your other fingers."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-how-to-tie-your-shoes-f0f21b32/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.6131944,
+            "w": 0.6833065,
+            "h": 0.278125
+          },
+          "audio": "library/audio/1f37b1d195ef0cb82117ef94f5708ca193c18dc50d2111169df7c018feee5521.mp3",
+          "audioName": "How to Tie Your Shoes.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 37.79,
+          "end": 53.77,
+          "text": "Left Use your right thumb and index finger. Make an upside-down V. Right Place it under the right lace. Hold the end of the lace with your other fingers."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-how-to-tie-your-shoes-f0f21b32/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8086806,
+            "w": 0.5882984,
+            "h": 0.0743056
+          },
+          "audio": "library/audio/1f37b1d195ef0cb82117ef94f5708ca193c18dc50d2111169df7c018feee5521.mp3",
+          "audioName": "How to Tie Your Shoes.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 53.77,
+          "end": 56.86,
+          "text": "Face your fingers toward each other."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-how-to-tie-your-shoes-f0f21b32/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.7604167,
+            "w": 0.5979603,
+            "h": 0.1225694
+          },
+          "audio": "library/audio/1f37b1d195ef0cb82117ef94f5708ca193c18dc50d2111169df7c018feee5521.mp3",
+          "audioName": "How to Tie Your Shoes.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 56.86,
+          "end": 64.16,
+          "text": "Left Use your right hand. Pinch the lace in your left hand between the V. Right"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-how-to-tie-your-shoes-f0f21b32/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.7107639,
+            "w": 0.7063875,
+            "h": 0.1805556
+          },
+          "audio": "library/audio/1f37b1d195ef0cb82117ef94f5708ca193c18dc50d2111169df7c018feee5521.mp3",
+          "audioName": "How to Tie Your Shoes.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 64.16,
+          "end": 74.19,
+          "text": "Left Keep your left thumb in place. Reach your left index finger through the space under your left thumb."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-how-to-tie-your-shoes-f0f21b32/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.7597222,
+            "w": 0.6355341,
+            "h": 0.1315972
+          },
+          "audio": "library/audio/1f37b1d195ef0cb82117ef94f5708ca193c18dc50d2111169df7c018feee5521.mp3",
+          "audioName": "How to Tie Your Shoes.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 74.19,
+          "end": 80.19,
+          "text": "Left Use your left hand to pinch the right lace on top of your thumb. Right"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-how-to-tie-your-shoes-f0f21b32/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8583333,
+            "w": 0.2850242,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/1f37b1d195ef0cb82117ef94f5708ca193c18dc50d2111169df7c018feee5521.mp3",
+          "audioName": "How to Tie Your Shoes.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 80.19,
+          "end": 81.97,
+          "text": "Pull through!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-how-to-tie-your-shoes-f0f21b32/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.1674718,
+            "y": 0.2791667,
+            "w": 0.6156736,
+            "h": 0.4739583
+          },
+          "audio": "library/audio/1f37b1d195ef0cb82117ef94f5708ca193c18dc50d2111169df7c018feee5521.mp3",
+          "audioName": "How to Tie Your Shoes.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 81.97,
+          "end": 117.85,
+          "text": "How to Tie Your Shoes Connections Writing and Art Think of something else you do by following steps in the right order. Draw a picture and write the steps. Math Count the number of shoes with shoelaces in your class. Count the number of shoes without. Make a class bar graph showing the information. A-z"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/1f37b1d195ef0cb82117ef94f5708ca193c18dc50d2111169df7c018feee5521.mp3",
+  "fullAudioName": "How to Tie Your Shoes.mp3",
+  "cover": "library/books/e-how-to-tie-your-shoes-f0f21b32/cover.webp"
+}

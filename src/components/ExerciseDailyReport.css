@@ -1,0 +1,29 @@
+.exercise-daily-report { display: grid; gap: 20px; min-width: 0; }
+.exercise-report-note { color: #667085; font-size: 13px; line-height: 1.8; margin: 0; }
+.exercise-report-modules { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,240px),1fr)); gap: 12px; }
+.exercise-report-modules article { background: #f5f7fb; border: 1px solid #e4e8f0; border-radius: 14px; padding: 16px; overflow-wrap: anywhere; }
+.exercise-report-modules p { margin: 8px 0; }
+.exercise-report-modules small { color: #667085; line-height: 1.7; }
+.exercise-report-filters { display: flex; flex-wrap: wrap; align-items: end; gap: 14px; }
+.exercise-report-filters label { display: grid; gap: 6px; font-size: 13px; min-width: 120px; max-width: 100%; }
+.exercise-report-filters select { padding: 9px; border: 1px solid #dce2eb; border-radius: 9px; max-width: 100%; background: white; }
+.exercise-report-filters>span { font-size: 13px; color: #667085; padding-bottom: 10px; }
+.exercise-report-questions { display: grid; gap: 12px; min-width: 0; }
+.exercise-report-question { border: 1px solid #e4e8f0; border-radius: 14px; overflow: hidden; min-width: 0; }
+.exercise-report-question summary { display: flex; justify-content: space-between; gap: 16px; padding: 16px; cursor: pointer; background: #fafbfd; overflow-wrap: anywhere; }
+.exercise-report-question summary>span { display: grid; gap: 8px; }
+.exercise-report-question summary>span:last-child { flex-shrink: 0; text-align: right; font-size: 13px; }
+.exercise-report-question small { color: #667085; font-size: 12px; font-weight: 400; }
+.exercise-report-question-body { padding: 0 18px 16px; line-height: 1.8; overflow-wrap: anywhere; }
+.exercise-report-answer-history { padding-left: 24px; }
+.exercise-report-answer-history li { border-top: 1px solid #edf0f5; padding: 12px 0; }
+.exercise-report-answer-history li div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-size: 13px; }
+.exercise-report-answer-history p { margin: 6px 0; }
+@media(max-width: 600px) {
+  .exercise-report-head { flex-wrap: wrap; gap: 14px; }
+  .exercise-report-head>div { flex-basis: 100%; }
+  .exercise-report-head>label { flex: 1; }
+  .exercise-report-head>button { min-width: 92px; align-self: end; }
+  .exercise-report-question summary { flex-direction: column; gap: 10px; }
+  .exercise-report-question summary>span:last-child { text-align: left; }
+}

@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-crazy-cakes-fd272661",
+  "title": "Crazy Cakes",
+  "level": "E",
+  "revision": "556782aadd295d186e2c0540ba68e4c4b3636292e59012892429359d3f5f5e57",
+  "imageRevision": "6a255ba294144f7ed417a53f510a7fc70a19438862183f2b86e0b3f77291343d",
+  "source": "Crazy Cakes.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-crazy-cakes-fd272661/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.1395598,
+            "y": 0.1371528,
+            "w": 0.7171229,
+            "h": 0.0944444
+          },
+          "audio": "library/audio/63cfa3563dd20b9d67a0865651d6bb60e75b3a6e02f22fca3ecde671749fc1c2.mp3",
+          "audioName": "Crazy Cakes.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 1.67,
+          "text": "Crazy Cakes"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-crazy-cakes-fd272661/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.136876,
+            "y": 0.0621528,
+            "w": 0.7139023,
+            "h": 0.0916667
+          },
+          "audio": "library/audio/63cfa3563dd20b9d67a0865651d6bb60e75b3a6e02f22fca3ecde671749fc1c2.mp3",
+          "audioName": "Crazy Cakes.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 1.67,
+          "text": "Crazy Cakes"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.2292002,
+            "y": 0.7513889,
+            "w": 0.5228127,
+            "h": 0.1104167
+          },
+          "audio": "library/audio/63cfa3563dd20b9d67a0865651d6bb60e75b3a6e02f22fca3ecde671749fc1c2.mp3",
+          "audioName": "Crazy Cakes.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 4.8,
+          "end": 13.37,
+          "text": "Focus Question What kinds of crazy cakes can bakers make?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-crazy-cakes-fd272661/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-crazy-cakes-fd272661/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.7107639,
+            "w": 0.5882984,
+            "h": 0.1805556
+          },
+          "audio": "library/audio/63cfa3563dd20b9d67a0865651d6bb60e75b3a6e02f22fca3ecde671749fc1c2.mp3",
+          "audioName": "Crazy Cakes.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 13.37,
+          "end": 26.26,
+          "text": "Some artists use paint or marble to make their art. Other artists use cake and frosting!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-crazy-cakes-fd272661/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1406334,
+            "y": 0.4767361,
+            "w": 0.4889962,
+            "h": 0.1802083
+          },
+          "audio": "library/audio/63cfa3563dd20b9d67a0865651d6bb60e75b3a6e02f22fca3ecde671749fc1c2.mp3",
+          "audioName": "Crazy Cakes.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 26.26,
+          "end": 36.83,
+          "text": "Some of their cakes just look pretty. Other cakes look like something else."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-crazy-cakes-fd272661/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.4310252,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/63cfa3563dd20b9d67a0865651d6bb60e75b3a6e02f22fca3ecde671749fc1c2.mp3",
+          "audioName": "Crazy Cakes.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 36.83,
+          "end": 42.63,
+          "text": "This cake looks like a pretty peacock."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-crazy-cakes-fd272661/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1529791,
+            "y": 0.8086806,
+            "w": 0.4310252,
+            "h": 0.0864583
+          },
+          "audio": "library/audio/63cfa3563dd20b9d67a0865651d6bb60e75b3a6e02f22fca3ecde671749fc1c2.mp3",
+          "audioName": "Crazy Cakes.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 42.63,
+          "end": 48.69,
+          "text": "This cake looks like a giant rooster."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-crazy-cakes-fd272661/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.4310252,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/63cfa3563dd20b9d67a0865651d6bb60e75b3a6e02f22fca3ecde671749fc1c2.mp3",
+          "audioName": "Crazy Cakes.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 48.69,
+          "end": 54.16,
+          "text": "This cake looks like a fancy crown."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-crazy-cakes-fd272661/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.8090278,
+            "w": 0.4304885,
+            "h": 0.0743056
+          },
+          "audio": "library/audio/63cfa3563dd20b9d67a0865651d6bb60e75b3a6e02f22fca3ecde671749fc1c2.mp3",
+          "audioName": "Crazy Cakes.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 54.16,
+          "end": 60.94,
+          "text": "This cake looks like a fish and hook."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-crazy-cakes-fd272661/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.4310252,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/63cfa3563dd20b9d67a0865651d6bb60e75b3a6e02f22fca3ecde671749fc1c2.mp3",
+          "audioName": "Crazy Cakes.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 60.94,
+          "end": 66.98,
+          "text": "This cake looks like a busy beehive."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-crazy-cakes-fd272661/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.8090278,
+            "w": 0.4304885,
+            "h": 0.0743056
+          },
+          "audio": "library/audio/63cfa3563dd20b9d67a0865651d6bb60e75b3a6e02f22fca3ecde671749fc1c2.mp3",
+          "audioName": "Crazy Cakes.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 66.98,
+          "end": 73.45,
+          "text": "This cake looks like a treasure chest."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-crazy-cakes-fd272661/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.4310252,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/63cfa3563dd20b9d67a0865651d6bb60e75b3a6e02f22fca3ecde671749fc1c2.mp3",
+          "audioName": "Crazy Cakes.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 73.45,
+          "end": 79.88,
+          "text": "This cake looks like a magic unicorn."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-crazy-cakes-fd272661/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.7111111,
+            "w": 0.5582394,
+            "h": 0.1802083
+          },
+          "audio": "library/audio/63cfa3563dd20b9d67a0865651d6bb60e75b3a6e02f22fca3ecde671749fc1c2.mp3",
+          "audioName": "Crazy Cakes.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 79.88,
+          "end": 93.07,
+          "text": "These cakes look almost too good to eat. They taste as good as they look!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-crazy-cakes-fd272661/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.1674718,
+            "y": 0.3871528,
+            "w": 0.6736447,
+            "h": 0.35625
+          },
+          "audio": "library/audio/63cfa3563dd20b9d67a0865651d6bb60e75b3a6e02f22fca3ecde671749fc1c2.mp3",
+          "audioName": "Crazy Cakes.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 93.07,
+          "end": 120.54,
+          "text": "Crazy Cakes Connections Writing and Art How would you decorate a cake? Why? Draw a picture of your cake and write about it. Math Count the cakes in the book. How many look like cakes? How many look like something A-z"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/63cfa3563dd20b9d67a0865651d6bb60e75b3a6e02f22fca3ecde671749fc1c2.mp3",
+  "fullAudioName": "Crazy Cakes.mp3",
+  "cover": "library/books/e-crazy-cakes-fd272661/cover.webp"
+}

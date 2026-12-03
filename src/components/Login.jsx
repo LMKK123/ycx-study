@@ -1,12 +1,21 @@
 import { useState } from 'react'
-import { normalizeUsername, saveSession, verifyLogin } from '../lib/auth'
-import PartyMascot from './PartyMascot'
+import { normalizeUsername, saveSession, saveAdminSession, verifyLogin, verifyAdminLogin, createGrowthSession, clearActiveSession, rememberAccount, getRememberedAccounts, activateRememberedAccount } from '../lib/auth'
 
-export default function Login({ onSuccess }) {
-  const [username, setUsername] = useState('')
+export default function Login({ onSuccess, initialUsername = '', cloudUpgrade = false, rememberedAccounts }) {
+  const [username, setUsername] = useState(initialUsername)
   const [password, setPassword] = useState('')
   const [err, setErr] = useState('')
   const [checking, setChecking] = useState(false)
+  const remembered = rememberedAccounts ?? getRememberedAccounts()
+
+  const quickSwitch = async (account) => {
+    try {
+      await activateRememberedAccount(account)
+      window.location.reload()
+    } catch (e) {
+      setErr(e?.message || '切换账号失败，请重新登录。')
+    }
+  }
 
   const submit = async () => {
     if (checking) return
@@ -19,9 +28,19 @@ export default function Login({ onSuccess }) {
     try {
       const ok = await verifyLogin(account, password)
       if (ok) {
-        saveSession(account)
+        // Master admin accounts enter the student management console
+        // instead of a personal learning page.
+        const isAdmin = await verifyAdminLogin(account, password)
+        await createGrowthSession(account, password)
+        await clearActiveSession()
+        await rememberAccount(account, isAdmin)
+        if (isAdmin) {
+          await saveAdminSession(account)
+        } else {
+          await saveSession(account)
+        }
         setErr('')
-        onSuccess(account)
+        onSuccess(account, isAdmin)
       } else {
         setErr('账号或密码不对哦，再试试～')
       }
@@ -49,7 +68,6 @@ export default function Login({ onSuccess }) {
             <h1>蛋仔<br />学习派对</h1>
             <p>每天闯一关，成长看得见。</p>
           </div>
-          <PartyMascot className="login-mascot" />
           <div className="login-cloud cloud-a" />
           <div className="login-cloud cloud-b" />
           <div className="login-perks">
@@ -63,7 +81,7 @@ export default function Login({ onSuccess }) {
           <div className="login-logo">👋</div>
           <span className="login-card-kicker">WELCOME BACK</span>
           <h2 className="login-title">欢迎回来，小蛋仔！</h2>
-          <p className="login-sub">登录后领取今天的闯关任务</p>
+          <p className="login-sub">{cloudUpgrade ? '收藏云端同步已升级，请重新登录一次。本浏览器原有收藏会自动补传。' : '登录后领取今天的闯关任务'}</p>
 
         <div className={`login-field ${err ? 'error' : ''}`}>
           <span className="login-icon">👤</span>
@@ -93,6 +111,12 @@ export default function Login({ onSuccess }) {
           <button className="login-btn" onClick={submit} disabled={checking}>
             {checking ? '正在进入学习岛…' : '开始今天的派对  →'}
           </button>
+          {remembered.length > 0 && <div className="login-remembered">
+            <span>本机已登录账号 · 点击快捷切换</span>
+            <div>{remembered.map((account) => <button type="button" key={account.username} onClick={() => quickSwitch(account.username)} disabled={checking}>
+              <i>{account.username.slice(0, 1).toUpperCase()}</i>{account.username}{account.isAdmin && <small>管理员</small>}
+            </button>)}</div>
+          </div>}
           <p className="login-foot"><span>★</span> 勇敢出发，今天也会闪闪发光</p>
         </section>
       </main>

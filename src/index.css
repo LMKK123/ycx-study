@@ -2432,7 +2432,14 @@ button:disabled {
 .word-book-chips strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; }
 .word-book-chips span { color: var(--text-light); font-size: 9px; }
 
-.book-settings { display: grid; grid-template-columns: 1fr 60px auto; align-items: center; gap: 8px; }
+.book-settings { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 8px; }
+.word-plan-settings { margin-bottom: 16px; }
+.word-plan-settings p { font-size: 13px; line-height: 1.7; color: var(--text-light); }
+.word-plan-settings-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 14px 0; }
+.word-plan-settings-fields label { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.word-plan-settings-fields label > div { display: flex; align-items: center; gap: 8px; }
+.word-plan-settings-fields input { width: 72px; min-width: 0; }
+.word-plan-settings-fields small { color: var(--text-light); font-size: 12px; }
 .book-settings h3 { margin: 0; }
 .book-settings > div { display: flex; flex-direction: column; }
 .book-settings > div span { color: var(--text-light); font-size: 9px; }
@@ -2839,24 +2846,287 @@ select:focus-visible { outline: 3px solid rgba(255, 216, 77, .88); outline-offse
 .today-badge { padding: 4px 9px; border: 1px solid #f5b8cb; background: #fff0f5; color: #e5527d; font-size: 9px; box-shadow: 0 3px 0 #f4ccda; }
 .day-heading-count { padding: 6px 10px; border-radius: 11px; background: #fff4c8; color: #d49516; font-size: 12px; }
 
-.word-today-card {
-  border: 3px solid #fff;
-  border-radius: 26px;
-  background: linear-gradient(135deg, #4dcbf4 0%, #5f92eb 48%, #8067dc 100%);
-  box-shadow: 0 8px 0 #5960ba, 0 15px 24px rgba(69,74,166,.22);
+/* 学习启动器卡片 - 简约玻璃态设计 */
+
+.quick-learning {
+  display: grid;
+  gap: 14px;
 }
-.word-today-card::before { position: absolute; width: 125px; height: 125px; right: -38px; bottom: -62px; border: 18px solid rgba(255,255,255,.1); border-radius: 50%; content: ''; }
-.word-today-card::after { width: 104px; height: 104px; right: -18px; top: -30px; background: radial-gradient(circle, rgba(255,245,139,.65) 0 5%, transparent 7%); opacity: 1; }
-.word-today-kicker { color: #fff3a5; letter-spacing: 1.5px; }
-.word-today-head h2 { color: #fff; text-shadow: 0 3px 0 rgba(63,52,146,.22); }
-.word-today-open { border: 1px solid rgba(255,255,255,.3); background: rgba(57,47,144,.22); color: #fff; }
-.word-today-progress strong { color: #fff; }
-.word-today-progress span { color: rgba(255,255,255,.75); }
-.word-today-actions { gap: 9px; }
-.word-action { border: 2px solid rgba(255,255,255,.84); border-radius: 18px; box-shadow: 0 5px 0 rgba(44,50,130,.22); }
-.word-action.learn { background: linear-gradient(145deg, #fff8d9, #ffe377); color: #695129; }
-.word-action.review { background: linear-gradient(145deg, #fff0f5, #ffb3c6); color: #753a5d; }
-.word-action-icon { display: grid; width: 42px; height: 42px; place-items: center; border-radius: 14px; background: rgba(255,255,255,.62); }
+
+.learning-shortcut {
+  position: relative;
+  overflow: hidden;
+  border: none;
+  border-radius: 20px;
+  padding: 18px 20px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: grid;
+  grid-template-columns: 52px 1fr auto;
+  gap: 14px;
+  align-items: center;
+  min-height: 96px;
+}
+
+.learning-shortcut:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.learning-shortcut:active {
+  transform: translateY(0);
+}
+
+.learning-shortcut.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ========== 单词认读 - 渐变蓝色 ========== */
+.learning-shortcut.words {
+  background: linear-gradient(120deg, #a8edea 0%, #fed6e3 100%);
+  position: relative;
+}
+
+.learning-shortcut.words::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -20%;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(255,255,255,0.8) 0 10%, transparent 11%);
+  opacity: 0.4;
+  animation: words-wave 15s ease-in-out infinite;
+}
+
+@keyframes words-wave {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  50% { transform: translate(30px, -30px) rotate(180deg); }
+}
+
+.learning-shortcut.words .shortcut-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafb 100%);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2c5282;
+  font-size: 24px;
+  position: relative;
+  z-index: 1;
+}
+
+.learning-shortcut.words .shortcut-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.learning-shortcut.words .shortcut-copy strong {
+  color: #1a365d;
+}
+
+.learning-shortcut.words .shortcut-status {
+  color: #4a5568;
+}
+
+.learning-shortcut.words .shortcut-cta {
+  background: linear-gradient(135deg, #ebf4ff 0%, #dbeafe 100%);
+  color: #2b6cb0;
+}
+
+/* ========== 每日练习 - 渐变绿色 ========== */
+.learning-shortcut.exercises {
+  background: linear-gradient(120deg, #d4fc79 0%, #96e6a1 100%);
+  position: relative;
+}
+
+.learning-shortcut.exercises::before {
+  content: '';
+  position: absolute;
+  bottom: -30%;
+  left: -15%;
+  width: 350px;
+  height: 350px;
+  background: radial-gradient(circle, rgba(255,255,255,0.8) 0 10%, transparent 11%);
+  opacity: 0.4;
+  animation: exercises-wave 18s ease-in-out infinite reverse;
+}
+
+@keyframes exercises-wave {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  50% { transform: translate(-25px, 25px) rotate(180deg); }
+}
+
+.learning-shortcut.exercises .shortcut-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafb 100%);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #276749;
+  font-size: 24px;
+  position: relative;
+  z-index: 1;
+}
+
+.learning-shortcut.exercises .shortcut-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.learning-shortcut.exercises .shortcut-copy strong {
+  color: #1a365d;
+}
+
+.learning-shortcut.exercises .shortcut-status {
+  color: #4a5568;
+}
+
+.learning-shortcut.exercises .shortcut-cta {
+  background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+  color: #2f855a;
+}
+
+/* ========== 课内默写 - 渐变紫色 ========== */
+.learning-shortcut.course {
+  background: linear-gradient(120deg, #fbb6ce 0%, #f9d423 100%);
+  position: relative;
+}
+
+.learning-shortcut.course::before {
+  content: '';
+  position: absolute;
+  top: 10%;
+  left: -10%;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(255,255,255,0.8) 0 10%, transparent 11%);
+  opacity: 0.4;
+  animation: course-wave 16s ease-in-out infinite;
+}
+
+@keyframes course-wave {
+  0%, 100% { transform: translate(0, 0) rotate(0deg) scale(1); }
+  50% { transform: translate(20px, 15px) rotate(90deg) scale(1.1); }
+}
+
+.learning-shortcut.course .shortcut-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafb 100%);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6b46c1;
+  font-size: 24px;
+  position: relative;
+  z-index: 1;
+}
+
+.learning-shortcut.course .shortcut-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.learning-shortcut.course .shortcut-copy strong {
+  color: #1a365d;
+}
+
+.learning-shortcut.course .shortcut-status {
+  color: #4a5568;
+}
+
+.learning-shortcut.course .shortcut-cta {
+  background: linear-gradient(135deg, #fdf4ff 0%, #fae8ff 100%);
+  color: #805ad5;
+}
+
+/* 图标容器 */
+.shortcut-icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* 内容区域 */
+.shortcut-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  flex: 1;
+  position: relative;
+  z-index: 1;
+}
+
+.shortcut-copy strong {
+  font-size: 17px;
+  font-weight: 600;
+  color: #1a202c;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+}
+
+.shortcut-description {
+  font-size: 11px;
+  color: #718096;
+  line-height: 1.45;
+}
+
+/* 底部状态区 */
+.shortcut-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  min-width: 130px;
+  position: relative;
+  z-index: 1;
+}
+
+.shortcut-status {
+  font-size: 11px;
+  font-weight: 500;
+  color: #718096;
+  line-height: 1.45;
+  text-align: right;
+}
+
+.shortcut-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 8px 14px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+  color: #4a5568;
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+}
+
+.learning-shortcut:hover .shortcut-cta {
+  transform: translateX(2px);
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08), 0 2px 4px rgba(0,0,0,0.04);
+}
+
+.learning-shortcut:active .shortcut-cta {
+  transform: translateX(1px);
+}
 
 .flower-banner { width: 100%; border: 3px solid #fff; border-radius: 22px; background: linear-gradient(135deg, #fff3bd, #ffbed0); color: var(--text); box-shadow: 0 7px 0 #e9a7b3, 0 13px 20px rgba(147,79,110,.15); text-align: left; }
 .flower-banner:hover { transform: translateY(-2px); }
@@ -3067,4 +3337,21 @@ select:focus-visible { outline: 3px solid rgba(255, 216, 77, .88); outline-offse
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+}
+
+/* Word study plan selector and sketch status */
+.word-plan-mode-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 12px 0 18px; }
+.word-plan-mode-card { min-width: 0; padding: 13px 10px; border: 2px solid #dce6f5; border-radius: 16px; background: #fff; color: #4a5d7a; text-align: left; box-shadow: 0 3px 10px rgba(73, 104, 150, .08); }
+.word-plan-mode-card strong, .word-plan-mode-card span { display: block; }
+.word-plan-mode-card strong { color: #315488; font-size: 15px; }
+.word-plan-mode-card span { margin-top: 4px; color: #8290a6; font-size: 12px; line-height: 1.45; }
+.word-plan-mode-card.active { border-color: #4f8df7; background: #eef5ff; box-shadow: 0 0 0 2px rgba(79, 141, 247, .12); }
+.word-plan-mode-card:disabled { opacity: .62; cursor: not-allowed; }
+.word-plan-mode-label { color: #687a98; font-size: 12px; font-weight: 700; }
+.word-plan-mode-status { display: inline-flex; align-items: center; gap: 6px; color: #5f7393; font-size: 12px; }
+.word-plan-mode-status.is-pending { color: #b7791f; }
+@media (max-width: 560px) {
+  .word-plan-mode-options { grid-template-columns: 1fr; gap: 8px; }
+  .word-plan-mode-card { padding: 11px 12px; }
+  .word-plan-mode-card span { margin-top: 2px; }
 }
