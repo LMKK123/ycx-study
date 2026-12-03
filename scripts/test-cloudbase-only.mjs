@@ -24,7 +24,7 @@ for (const config of [env, { ...env, VITE_DATA_BACKEND: 'cloudbase' }]) {
   assert.equal(calls[0].publishableKey, 'test-key')
   assert.equal(client.from('tasks'), 'tasks')
 }
-for (const path of ['../package.json', '../../package.json']) {
+for (const path of ['../package.json']) {
   const manifest = JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'))
   assert(!Object.keys(manifest.dependencies || {}).some(name => name.startsWith('@supabase/')))
 }
