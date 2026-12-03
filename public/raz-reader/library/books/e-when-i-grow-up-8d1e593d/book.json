@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "id": "e-when-i-grow-up-8d1e593d",
+  "title": "When I Grow Up",
+  "level": "E",
+  "revision": "656906144edad199cb372b260dd9290b6efc28ac54bbbb268a9f309cdf26ab00",
+  "source": "E.PDF/When I Grow Up.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-when-i-grow-up-8d1e593d/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1695297,
+            "y": 0.1850564,
+            "w": 0.017562,
+            "h": 0.0237585
+          },
+          "audio": "library/audio/62c682f115e6f7520164015c80656ecc42d5117aabb1143afc3435c9a1c58b25.mp3",
+          "audioName": "raz_whenigrowup_le09_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-when-i-grow-up-8d1e593d/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.1712302,
+            "y": 0.113124,
+            "w": 0.0168302,
+            "h": 0.023752
+          },
+          "audio": "library/audio/62c682f115e6f7520164015c80656ecc42d5117aabb1143afc3435c9a1c58b25.mp3",
+          "audioName": "raz_whenigrowup_le09_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-when-i-grow-up-8d1e593d/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1058802,
+            "y": 0.6696771,
+            "w": 0.0182937,
+            "h": 0.0248865
+          },
+          "audio": "library/audio/0b9a67f86240313c5802dd8575f375e31e4047f0dc7a49e5714c7c7d79294568.mp3",
+          "audioName": "raz_whenigrowup_le09_p3_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-when-i-grow-up-8d1e593d/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1156167,
+            "y": 0.5984106,
+            "w": 0.0168307,
+            "h": 0.023756
+          },
+          "audio": "library/audio/e35c3c67c34d830b50808263dd89327eda2bb42915f91d54e49b1d92803004b6.mp3",
+          "audioName": "raz_whenigrowup_le09_p4_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-when-i-grow-up-8d1e593d/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1031771,
+            "y": 0.596149,
+            "w": 0.0168302,
+            "h": 0.0260177
+          },
+          "audio": "library/audio/ae9574963a991b15ab52ea47890856e909f41876de6fea55f731869e39362ab6.mp3",
+          "audioName": "raz_whenigrowup_le09_p5_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-when-i-grow-up-8d1e593d/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1141536,
+            "y": 0.5950177,
+            "w": 0.0190255,
+            "h": 0.0248865
+          },
+          "audio": "library/audio/1772d766c1b39b8f2ed70af6056f14822c6714631b5168d354f75a33b86d9bfc.mp3",
+          "audioName": "raz_whenigrowup_le09_p6_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-when-i-grow-up-8d1e593d/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1053724,
+            "y": 0.6708084,
+            "w": 0.0182937,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/48f75071f2c9331881d6d0442c32951cad99607ce6a2ae16d16a61fda7bf4424.mp3",
+          "audioName": "raz_whenigrowup_le09_p7_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-when-i-grow-up-8d1e593d/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1134219,
+            "y": 0.5904928,
+            "w": 0.0182937,
+            "h": 0.0248865
+          },
+          "audio": "library/audio/b958f6e71f69d0fe86b5c5d22e8e8c5dfea707b3cae66570a07cdd070a1dcb7f.mp3",
+          "audioName": "raz_whenigrowup_le09_p8_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-when-i-grow-up-8d1e593d/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1053724,
+            "y": 0.5882303,
+            "w": 0.0160984,
+            "h": 0.0248865
+          },
+          "audio": "library/audio/fdfa96f7e2dea077bd10a4ffd78965731575b6b9bbaba0b6107e50bed035d350.mp3",
+          "audioName": "raz_whenigrowup_le09_p9_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-when-i-grow-up-8d1e593d/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1134219,
+            "y": 0.5882303,
+            "w": 0.0190255,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/a7268175c8280c104a518396a5f678f90b5efb42da2130735e8369b8aa9c634f.mp3",
+          "audioName": "raz_whenigrowup_le09_p10_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-when-i-grow-up-8d1e593d/pages/011.webp",
+      "hotspots": [],
+      "unsupportedMedia": [
+        {
+          "type": "unsupported-swf",
+          "pdfPage": 11,
+          "annotation": 0,
+          "assets": [
+            "rk_000550_listen.swf"
+          ]
+        }
+      ],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [
+    {
+      "type": "unsupported-swf",
+      "pdfPage": 11,
+      "annotation": 0,
+      "assets": [
+        "rk_000550_listen.swf"
+      ]
+    }
+  ],
+  "fullAudio": "library/audio/c2c8ca06e82ecace957e8ae0720eea5577fefc221e250fefc931d106ecf7c15a.mp3",
+  "fullAudioName": "When I Grow Up.mp3",
+  "cover": "library/books/e-when-i-grow-up-8d1e593d/cover.webp"
+}

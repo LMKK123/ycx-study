@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-lost-and-found-46e174b2",
+  "title": "Lost and Found",
+  "level": "E",
+  "revision": "e8716040df99c3c9defa934ff42dfd8f2332f6a7b7f0803ea853dae051b6fb80",
+  "imageRevision": "3be88056b21a3633fc335442d88ae363709b64e10baba2957c97073d923252bf",
+  "source": "Lost and Found.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-lost-and-found-46e174b2/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.2302738,
+            "y": 0.1322917,
+            "w": 0.5276436,
+            "h": 0.1694444
+          },
+          "audio": "library/audio/f0de25717e6828c26afc9620a420a87ad2bcd5e321800c71aa3b9498eeec2da1.mp3",
+          "audioName": "Lost and Found.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 1.69,
+          "text": "Lost and Found"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-lost-and-found-46e174b2/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.2302738,
+            "y": 0.0586806,
+            "w": 0.5276436,
+            "h": 0.1697917
+          },
+          "audio": "library/audio/f0de25717e6828c26afc9620a420a87ad2bcd5e321800c71aa3b9498eeec2da1.mp3",
+          "audioName": "Lost and Found.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 1.69,
+          "text": "Lost and Found"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.1551261,
+            "y": 0.7513889,
+            "w": 0.6097692,
+            "h": 0.1104167
+          },
+          "audio": "library/audio/f0de25717e6828c26afc9620a420a87ad2bcd5e321800c71aa3b9498eeec2da1.mp3",
+          "audioName": "Lost and Found.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 10.78,
+          "end": 17.68,
+          "text": "Focus Question What should you do if you get lost in a store?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-lost-and-found-46e174b2/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-lost-and-found-46e174b2/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8576389,
+            "w": 0.4557166,
+            "h": 0.0256944
+          },
+          "audio": "library/audio/f0de25717e6828c26afc9620a420a87ad2bcd5e321800c71aa3b9498eeec2da1.mp3",
+          "audioName": "Lost and Found.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 17.68,
+          "end": 20.54,
+          "text": "I'm lost in the store."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-lost-and-found-46e174b2/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1213097,
+            "y": 0.8493056,
+            "w": 0.3574879,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/f0de25717e6828c26afc9620a420a87ad2bcd5e321800c71aa3b9498eeec2da1.mp3",
+          "audioName": "Lost and Found.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 20.54,
+          "end": 22.41,
+          "text": "Where is Mom?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-lost-and-found-46e174b2/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.7597222,
+            "w": 0.5856146,
+            "h": 0.1232639
+          },
+          "audio": "library/audio/f0de25717e6828c26afc9620a420a87ad2bcd5e321800c71aa3b9498eeec2da1.mp3",
+          "audioName": "Lost and Found.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 22.41,
+          "end": 30.36,
+          "text": "Should I go outside? No. Mom can't find me there."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-lost-and-found-46e174b2/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.7597222,
+            "w": 0.6065486,
+            "h": 0.1315972
+          },
+          "audio": "library/audio/f0de25717e6828c26afc9620a420a87ad2bcd5e321800c71aa3b9498eeec2da1.mp3",
+          "audioName": "Lost and Found.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 30.36,
+          "end": 37.93,
+          "text": "Should I ask her for help? No. She's a stranger."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-lost-and-found-46e174b2/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.7597222,
+            "w": 0.6076221,
+            "h": 0.1315972
+          },
+          "audio": "library/audio/f0de25717e6828c26afc9620a420a87ad2bcd5e321800c71aa3b9498eeec2da1.mp3",
+          "audioName": "Lost and Found.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 37.93,
+          "end": 45.57,
+          "text": "Should I ask him for help? No. He's a stranger."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-lost-and-found-46e174b2/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.7597222,
+            "w": 0.6430488,
+            "h": 0.1315972
+          },
+          "audio": "library/audio/f0de25717e6828c26afc9620a420a87ad2bcd5e321800c71aa3b9498eeec2da1.mp3",
+          "audioName": "Lost and Found.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 45.57,
+          "end": 52.92,
+          "text": "Should I ask them for help? No. They're strangers."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-lost-and-found-46e174b2/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.129898,
+            "y": 0.6618056,
+            "w": 0.6838433,
+            "h": 0.2295139
+          },
+          "audio": "library/audio/f0de25717e6828c26afc9620a420a87ad2bcd5e321800c71aa3b9498eeec2da1.mp3",
+          "audioName": "Lost and Found.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 52.92,
+          "end": 65.9,
+          "text": "Should I ask that salesperson for help? He's a safe stranger. He has a nametag. He's busy though."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-lost-and-found-46e174b2/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.7107639,
+            "w": 0.5523349,
+            "h": 0.1725694
+          },
+          "audio": "library/audio/f0de25717e6828c26afc9620a420a87ad2bcd5e321800c71aa3b9498eeec2da1.mp3",
+          "audioName": "Lost and Found.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 65.9,
+          "end": 76.34,
+          "text": "Should I ask that guard for help? She's a safe stranger. She has a uniform."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-lost-and-found-46e174b2/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.7604167,
+            "w": 0.5018787,
+            "h": 0.1229167
+          },
+          "audio": "library/audio/f0de25717e6828c26afc9620a420a87ad2bcd5e321800c71aa3b9498eeec2da1.mp3",
+          "audioName": "Lost and Found.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 76.34,
+          "end": 83.88,
+          "text": "Yes. I tell her that I'm lost. She calls Mom."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-lost-and-found-46e174b2/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.1282877,
+            "y": 0.7055556,
+            "w": 0.7187332,
+            "h": 0.1847222
+          },
+          "audio": "library/audio/f0de25717e6828c26afc9620a420a87ad2bcd5e321800c71aa3b9498eeec2da1.mp3",
+          "audioName": "Lost and Found.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 83.88,
+          "end": 99.18,
+          "text": "I'm so happy to see Mom! Mom says I did the right thing. I stayed put and only talked to safe strangers."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-lost-and-found-46e174b2/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.1674718,
+            "y": 0.2399306,
+            "w": 0.6709608,
+            "h": 0.5131944
+          },
+          "audio": "library/audio/f0de25717e6828c26afc9620a420a87ad2bcd5e321800c71aa3b9498eeec2da1.mp3",
+          "audioName": "Lost and Found.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 99.18,
+          "end": 133.74,
+          "text": "Lost and Found Connections Writing and Art Draw two pictures of the girl, one from the beginning of the story and one from the end. For each picture, write a sentence that describes her feelings at the time. Social Studies Create a poster giving your classmates tips about how to stay safe if they get lost. Hang up your poster in your classroom. A-z"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/f0de25717e6828c26afc9620a420a87ad2bcd5e321800c71aa3b9498eeec2da1.mp3",
+  "fullAudioName": "Lost and Found.mp3",
+  "cover": "library/books/e-lost-and-found-46e174b2/cover.webp"
+}

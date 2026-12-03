@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "bookId": "e-a-sweet-tale-efaf38a3",
+  "title": "A Sweet Tale",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-a-sweet-tale-efaf38a3/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1643816,
+            "y": 0.118776,
+            "w": 0.0314775,
+            "h": 0.0169688
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-a-sweet-tale-efaf38a3/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1521401,
+            "y": 0.0667396,
+            "w": 0.0262319,
+            "h": 0.0181042
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p003",
+      "imagePath": "public/raz-reader/library/books/e-a-sweet-tale-efaf38a3/pages/003.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p003-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.5088833,
+            "y": 0.8540687,
+            "w": 0.0262311,
+            "h": 0.0180995
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-a-sweet-tale-efaf38a3/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.6470338,
+            "y": 0.8529375,
+            "w": 0.0279799,
+            "h": 0.0169682
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-a-sweet-tale-efaf38a3/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.4022101,
+            "y": 0.8574625,
+            "w": 0.0297287,
+            "h": 0.0169682
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-a-sweet-tale-efaf38a3/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.4826522,
+            "y": 0.8552,
+            "w": 0.0279799,
+            "h": 0.0169682
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-a-sweet-tale-efaf38a3/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.573587,
+            "y": 0.8529375,
+            "w": 0.0279799,
+            "h": 0.0169682
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-a-sweet-tale-efaf38a3/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.5158784,
+            "y": 0.8518062,
+            "w": 0.0279799,
+            "h": 0.0180995
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-a-sweet-tale-efaf38a3/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.5700894,
+            "y": 0.8529375,
+            "w": 0.0297287,
+            "h": 0.0180995
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-a-sweet-tale-efaf38a3/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.5858285,
+            "y": 0.8540687,
+            "w": 0.0279799,
+            "h": 0.0192307
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-a-sweet-tale-efaf38a3/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.8219082,
+            "y": 0.8280505,
+            "w": 0.0262319,
+            "h": 0.0180995
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-a-sweet-tale-efaf38a3/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.393467,
+            "y": 0.8540687,
+            "w": 0.0297287,
+            "h": 0.0180995
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

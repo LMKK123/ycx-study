@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "bookId": "e-carlos-s-first-halloween-45e1b63e",
+  "title": "Carlos's First Halloween",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-carlos-s-first-halloween-45e1b63e/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2290853,
+            "y": 0.1210417,
+            "w": 0.0262311,
+            "h": 0.0169687
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-carlos-s-first-halloween-45e1b63e/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2185926,
+            "y": 0.0723958,
+            "w": 0.0314775,
+            "h": 0.0192344
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p003",
+      "imagePath": "public/raz-reader/library/books/e-carlos-s-first-halloween-45e1b63e/pages/003.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p003-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.5403607,
+            "y": 0.8518062,
+            "w": 0.0297287,
+            "h": 0.0192307
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-carlos-s-first-halloween-45e1b63e/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.6522802,
+            "y": 0.8382318,
+            "w": 0.0279799,
+            "h": 0.0180995
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-carlos-s-first-halloween-45e1b63e/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.4092053,
+            "y": 0.8518062,
+            "w": 0.0279799,
+            "h": 0.0169682
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-carlos-s-first-halloween-45e1b63e/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.7624509,
+            "y": 0.8337068,
+            "w": 0.0279799,
+            "h": 0.020362
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-carlos-s-first-halloween-45e1b63e/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.4092053,
+            "y": 0.8563312,
+            "w": 0.0244823,
+            "h": 0.0180995
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-carlos-s-first-halloween-45e1b63e/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.7467126,
+            "y": 0.8529375,
+            "w": 0.0279799,
+            "h": 0.0169682
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-carlos-s-first-halloween-45e1b63e/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.3969646,
+            "y": 0.8563312,
+            "w": 0.0262311,
+            "h": 0.0169682
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-carlos-s-first-halloween-45e1b63e/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.8131643,
+            "y": 0.8438875,
+            "w": 0.0262319,
+            "h": 0.0180995
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-carlos-s-first-halloween-45e1b63e/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.3952158,
+            "y": 0.8540687,
+            "w": 0.0244823,
+            "h": 0.0180995
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-carlos-s-first-halloween-45e1b63e/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.4774066,
+            "y": 0.8529375,
+            "w": 0.0279799,
+            "h": 0.0180995
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

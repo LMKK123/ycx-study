@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "bookId": "e-animals-animals-95d1e796",
+  "pages": [
+    {
+      "pageId": "p001",
+      "segments": [
+        {
+          "hotspotId": "p001-a001",
+          "english": "Animals, Animals",
+          "chinese": "动物，动物",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "segments": [
+        {
+          "hotspotId": "p002-a001",
+          "english": "Animals, Animals",
+          "chinese": "动物，动物",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p003",
+      "segments": [
+        {
+          "hotspotId": "p003-a001",
+          "english": "There are many kinds of animals. Elk run fast. Elk live in the mountains.",
+          "chinese": "动物有很多种。麋鹿跑得很快。麋鹿生活在山区。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "segments": [
+        {
+          "hotspotId": "p004-a001",
+          "english": "Giraffes are tall. Giraffes have spots.",
+          "chinese": "长颈鹿很高。长颈鹿身上有斑点。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "segments": [
+        {
+          "hotspotId": "p005-a001",
+          "english": "Elephants are strong. Elephants have long trunks.",
+          "chinese": "大象很强壮。大象有长长的鼻子。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "segments": [
+        {
+          "hotspotId": "p006-a001",
+          "english": "Camels live in deserts. Camels can go without water for a long time.",
+          "chinese": "骆驼生活在沙漠里。骆驼可以很长时间不喝水。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "segments": [
+        {
+          "hotspotId": "p007-a001",
+          "english": "Foxes have bushy tails. Foxes live in holes in the ground.",
+          "chinese": "狐狸有毛茸茸的尾巴。狐狸住在地洞里。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "segments": [
+        {
+          "hotspotId": "p008-a001",
+          "english": "Zebras have stripes. Zebras live in grassy places.",
+          "chinese": "斑马身上有条纹。斑马生活在长满草的地方。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "segments": [
+        {
+          "hotspotId": "p009-a001",
+          "english": "Hippos live near water. Hippos have almost no hair.",
+          "chinese": "河马生活在水边。河马身上几乎没有毛。",
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "segments": [
+        {
+          "hotspotId": "p010-a001",
+          "english": "Polar bears live in cold places. Polar bears eat seals. There are many kinds of animals.",
+          "chinese": "北极熊生活在寒冷的地方。北极熊吃海豹。动物有很多种。",
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

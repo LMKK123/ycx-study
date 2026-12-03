@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "id": "e-happy-birthday-snag-b680a484",
+  "title": "Happy Birthday,Snag",
+  "level": "E",
+  "revision": "7a299c7544332fd06b0d476d42bb3137a6e9561bb80c6308352a57cc980e1e80",
+  "source": "E.PDF/Happy Birthday,Snag.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-happy-birthday-snag-b680a484/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.2640596,
+            "y": 0.1176458,
+            "w": 0.0262311,
+            "h": 0.0169687
+          },
+          "audio": "library/audio/006ff62da25b08943768faffd2587da552d6698fe99af83d3968122f5a1bb86d.mp3",
+          "audioName": "raz_happybirthdaysnag_ltm19_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-happy-birthday-snag-b680a484/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.2710548,
+            "y": 0.0610833,
+            "w": 0.0297287,
+            "h": 0.0192344
+          },
+          "audio": "library/audio/006ff62da25b08943768faffd2587da552d6698fe99af83d3968122f5a1bb86d.mp3",
+          "audioName": "raz_happybirthdaysnag_ltm19_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-happy-birthday-snag-b680a484/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.484401,
+            "y": 0.8529375,
+            "w": 0.0297287,
+            "h": 0.020362
+          },
+          "audio": "library/audio/627c274fadc253863a1fd0174b767173832a041c5f27405dbe8e514be765b890.mp3",
+          "audioName": "raz_happybirthdaysnag_ltm19_p3_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-happy-birthday-snag-b680a484/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1521401,
+            "y": 0.6312188,
+            "w": 0.0297287,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/7ce60ecd45fb333d5835b4f6c8acfa846e6a004e7b2c56b10a6d3cc42611803a.mp3",
+          "audioName": "raz_happybirthdaysnag_ltm19_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-happy-birthday-snag-b680a484/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1451457,
+            "y": 0.627825,
+            "w": 0.0314775,
+            "h": 0.020362
+          },
+          "audio": "library/audio/9b6ca1066fd557cff67ca9aec7e87ac948300eacda6fd7e0d43317e5b608efdc.mp3",
+          "audioName": "raz_happybirthdaysnag_ltm19_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-happy-birthday-snag-b680a484/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1573865,
+            "y": 0.63235,
+            "w": 0.0332262,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/3063955f7f70e06566597b2ae9e7aede37f8f24fc7e34de3002836694ed9bb2d.mp3",
+          "audioName": "raz_happybirthdaysnag_ltm19_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-happy-birthday-snag-b680a484/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1398994,
+            "y": 0.63235,
+            "w": 0.0332262,
+            "h": 0.020362
+          },
+          "audio": "library/audio/d2dbac9dd6ca1b507a1a7b0a912afcc789763826dcca6b6b46c82a20d3b6afc3.mp3",
+          "audioName": "raz_happybirthdaysnag_ltm19_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-happy-birthday-snag-b680a484/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1468945,
+            "y": 0.7330286,
+            "w": 0.036723,
+            "h": 0.0203615
+          },
+          "audio": "library/audio/7a44e3b379716d43cb90f11087806392a09c25633ef8ae39a98fd304d95b2e5c.mp3",
+          "audioName": "raz_happybirthdaysnag_ltm19_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-happy-birthday-snag-b680a484/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1381506,
+            "y": 0.7398156,
+            "w": 0.0332262,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/16e11cca50436de5e4b5162e8aeaefb53a8e3b38794f0d99fef1971656f328e5.mp3",
+          "audioName": "raz_happybirthdaysnag_ltm19_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-happy-birthday-snag-b680a484/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1486433,
+            "y": 0.7828021,
+            "w": 0.0314767,
+            "h": 0.020362
+          },
+          "audio": "library/audio/afc19194f53ddadf5cad14e78c6ff34d47641473cdc6971e4e9a319c51fd3889.mp3",
+          "audioName": "raz_happybirthdaysnag_ltm19_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-happy-birthday-snag-b680a484/pages/011.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/f59a320beae22284ddc48ad60980ea9b04deae79219ac47594298c14c10fa05b.mp3",
+  "fullAudioName": "Happy Birthday, Snag!.mp3",
+  "cover": "library/books/e-happy-birthday-snag-b680a484/cover.webp"
+}

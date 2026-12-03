@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "bookId": "e-tiny-tugboat-24689106",
+  "title": "Tiny Tugboat",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-tiny-tugboat-24689106/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "Tiny Tugboat",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2742888,
+            "y": 0.7267361,
+            "w": 0.5931294,
+            "h": 0.0864583
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-tiny-tugboat-24689106/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "Tiny Tugboat",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2324208,
+            "y": 0.065625,
+            "w": 0.4793344,
+            "h": 0.1770833
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p003",
+      "imagePath": "public/raz-reader/library/books/e-tiny-tugboat-24689106/pages/003.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p003-aligned-03",
+          "english": "Ships and boats are stuck in the bay! cry •",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.7597222,
+            "w": 0.5990338,
+            "h": 0.1315972
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-tiny-tugboat-24689106/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "\"I can help!\" says Tiny Tugboat. Tiny Tugboat goes to work.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1234568,
+            "y": 0.8086806,
+            "w": 0.7273215,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-tiny-tugboat-24689106/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "Tiny Tugboat pulls out a sailboat. The other ships and boats are still stuck.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.7111111,
+            "w": 0.6044015,
+            "h": 0.171875
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-tiny-tugboat-24689106/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "Tiny Tugboat pulls out a motorboat. The other ships and boats are still stuck.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.7111111,
+            "w": 0.6044015,
+            "h": 0.1722222
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-tiny-tugboat-24689106/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "Tiny Tugboat pulls out a fishing boat. The other ships and boats are still stuck.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.7111111,
+            "w": 0.6044015,
+            "h": 0.171875
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-tiny-tugboat-24689106/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "Tiny Tugboat pulls out a cruise ship. The other ships and boats are still stuck.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.7111111,
+            "w": 0.6044015,
+            "h": 0.1722222
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-tiny-tugboat-24689106/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "Tiny Tugboat pulls out a pirate ship. The other ships and boats are still stuck.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.7111111,
+            "w": 0.6044015,
+            "h": 0.171875
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-tiny-tugboat-24689106/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "Tiny Tugboat pulls out a submarine.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.809375,
+            "w": 0.5061728,
+            "h": 0.0739583
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-tiny-tugboat-24689106/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "All the ships and boats are finally free!",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.52657,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-tiny-tugboat-24689106/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "\"I need a nap!\" says Tiny Tugboat.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1239936,
+            "y": 0.8086806,
+            "w": 0.47343,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "id": "e-i-am-your-new-plant-82133b51",
+  "title": "I Am Your New Plant",
+  "level": "E",
+  "revision": "36860c765245a69753def998f5b2eb00d8e98c968aa97cd9ac190675b3a5f3fa",
+  "imageRevision": "1d01b10252baf65b4aa5415babd017ea00289c050fcbad955bb6623438b3bd4a",
+  "source": "I Am Your New Plant.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-i-am-your-new-plant-82133b51/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.1685454,
+            "y": 0.1298611,
+            "w": 0.6135266,
+            "h": 0.1631944
+          },
+          "audio": "library/audio/ec0c068da0e78d2f996eae68f792967b96adfc72234f24ce67197a88ebe2c540.mp3",
+          "audioName": "I Am Your New Plant.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 1.89,
+          "text": "I Am Your New Plant"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-i-am-your-new-plant-82133b51/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.187869,
+            "y": 0.0635417,
+            "w": 0.6135266,
+            "h": 0.1548611
+          },
+          "audio": "library/audio/ec0c068da0e78d2f996eae68f792967b96adfc72234f24ce67197a88ebe2c540.mp3",
+          "audioName": "I Am Your New Plant.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 1.89,
+          "text": "I Am Your New Plant"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-i-am-your-new-plant-82133b51/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-aligned-03",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.7604167,
+            "w": 0.6215781,
+            "h": 0.1309028
+          },
+          "audio": "library/audio/ec0c068da0e78d2f996eae68f792967b96adfc72234f24ce67197a88ebe2c540.mp3",
+          "audioName": "I Am Your New Plant.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 3 页原音",
+          "start": 8.88,
+          "end": 17.64,
+          "text": "I am your new plant. Thank you for bringing me into your home."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-i-am-your-new-plant-82133b51/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.809375,
+            "w": 0.4981213,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/ec0c068da0e78d2f996eae68f792967b96adfc72234f24ce67197a88ebe2c540.mp3",
+          "audioName": "I Am Your New Plant.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 17.64,
+          "end": 23.27,
+          "text": "Please give me a pot. Then, be patient."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-i-am-your-new-plant-82133b51/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.4476651,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/ec0c068da0e78d2f996eae68f792967b96adfc72234f24ce67197a88ebe2c540.mp3",
+          "audioName": "I Am Your New Plant.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 23.27,
+          "end": 28.31,
+          "text": "Please give me soil. Then, be patient."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-i-am-your-new-plant-82133b51/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.809375,
+            "w": 0.5061728,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/ec0c068da0e78d2f996eae68f792967b96adfc72234f24ce67197a88ebe2c540.mp3",
+          "audioName": "I Am Your New Plant.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 28.31,
+          "end": 33.8,
+          "text": "Please give me water. Then, be patient."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-i-am-your-new-plant-82133b51/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.5501879,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/ec0c068da0e78d2f996eae68f792967b96adfc72234f24ce67197a88ebe2c540.mp3",
+          "audioName": "I Am Your New Plant.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 33.8,
+          "end": 38.73,
+          "text": "Please give me sunlight. Then, be patient."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-i-am-your-new-plant-82133b51/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.809375,
+            "w": 0.589372,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/ec0c068da0e78d2f996eae68f792967b96adfc72234f24ce67197a88ebe2c540.mp3",
+          "audioName": "I Am Your New Plant.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 38.73,
+          "end": 44.23,
+          "text": "Please give me company. Then, be patient."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-i-am-your-new-plant-82133b51/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.5856146,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/ec0c068da0e78d2f996eae68f792967b96adfc72234f24ce67197a88ebe2c540.mp3",
+          "audioName": "I Am Your New Plant.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 44.23,
+          "end": 49.44,
+          "text": "Please give me attention. Then, be patient."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-i-am-your-new-plant-82133b51/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8086806,
+            "w": 0.6376812,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/ec0c068da0e78d2f996eae68f792967b96adfc72234f24ce67197a88ebe2c540.mp3",
+          "audioName": "I Am Your New Plant.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 49.44,
+          "end": 53.99,
+          "text": "Give me these things, and something will happen."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-i-am-your-new-plant-82133b51/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.809375,
+            "w": 0.582394,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/ec0c068da0e78d2f996eae68f792967b96adfc72234f24ce67197a88ebe2c540.mp3",
+          "audioName": "I Am Your New Plant.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 53.99,
+          "end": 60.3,
+          "text": "I will not talk or sing. I will not do magic tricks."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-i-am-your-new-plant-82133b51/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.809375,
+            "w": 0.3558776,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/ec0c068da0e78d2f996eae68f792967b96adfc72234f24ce67197a88ebe2c540.mp3",
+          "audioName": "I Am Your New Plant.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 60.3,
+          "end": 64.6,
+          "text": "Be patient, and I will grow."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-i-am-your-new-plant-82133b51/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/ec0c068da0e78d2f996eae68f792967b96adfc72234f24ce67197a88ebe2c540.mp3",
+  "fullAudioName": "I Am Your New Plant.mp3",
+  "cover": "library/books/e-i-am-your-new-plant-82133b51/cover.webp"
+}

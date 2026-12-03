@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 1,
+  "id": "e-the-storm-952a1a87",
+  "title": "The Storm",
+  "level": "E",
+  "revision": "d596aee0f7a7bb9464b6aabaf250388fcf701ed0d32ec7a42e3155a677673fa2",
+  "source": "E.PDF/The Storm.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-the-storm-952a1a87/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.2094161,
+            "y": 0.1947021,
+            "w": 0.0171406,
+            "h": 0.0241932
+          },
+          "audio": "library/audio/c7a843d1de955f0a8a0066e70245d6af9167ac787fe07c4b82b5dad218292463.mp3",
+          "audioName": "raz_thestorm_le07_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-the-storm-952a1a87/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.2131422,
+            "y": 0.104839,
+            "w": 0.0193766,
+            "h": 0.0230435
+          },
+          "audio": "library/audio/c7a843d1de955f0a8a0066e70245d6af9167ac787fe07c4b82b5dad218292463.mp3",
+          "audioName": "raz_thestorm_le07_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-the-storm-952a1a87/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1192406,
+            "y": 0.6359493,
+            "w": 0.0171406,
+            "h": 0.024194
+          },
+          "audio": "library/audio/8442766fe0c0d9569edb83c89bcdb0d01cab2f2b4a1a2e73e47a4a6f241ba59a.mp3",
+          "audioName": "raz_thestorm_le07_p3_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-the-storm-952a1a87/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1259479,
+            "y": 0.7154428,
+            "w": 0.0186312,
+            "h": 0.0253462
+          },
+          "audio": "library/audio/7ffd2a82864fb34b71ea5625234cb2869d4ef64c53d821f30a36708194cde460.mp3",
+          "audioName": "raz_thestorm_le07_p4_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-the-storm-952a1a87/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.121476,
+            "y": 0.7154428,
+            "w": 0.0178865,
+            "h": 0.0253462
+          },
+          "audio": "library/audio/69fbf33dcfe0f51ef98916b76adb63f3502f27cb68fa5076b8920774e4b24efe.mp3",
+          "audioName": "raz_thestorm_le07_p5_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-the-storm-952a1a87/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1281833,
+            "y": 0.7223551,
+            "w": 0.0163958,
+            "h": 0.024194
+          },
+          "audio": "library/audio/a5fcc4b55e1dab023cd05104479e7f140014ae7307c413d8d33a48cea65f8a0a.mp3",
+          "audioName": "raz_thestorm_le07_p6_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-the-storm-952a1a87/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1184953,
+            "y": 0.7154428,
+            "w": 0.0186313,
+            "h": 0.0253462
+          },
+          "audio": "library/audio/314a7164fa978ceb27b79ba9fc70fd4e9849db5a03311bcd56d6dc7fdfcf8e1f.mp3",
+          "audioName": "raz_thestorm_le07_p7_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-the-storm-952a1a87/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.127438,
+            "y": 0.716595,
+            "w": 0.0201219,
+            "h": 0.0253454
+          },
+          "audio": "library/audio/e4776c1969d1e512186b1000041fb6358cf8b44e4c39937058772aac0fd3a45a.mp3",
+          "audioName": "raz_thestorm_le07_p8_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-the-storm-952a1a87/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1184953,
+            "y": 0.7096828,
+            "w": 0.0193766,
+            "h": 0.0264976
+          },
+          "audio": "library/audio/4b080e1bfed6cfa400f83d7f88588306e6e444fb48b4da024a1658068a34b87c.mp3",
+          "audioName": "raz_thestorm_le07_p9_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-the-storm-952a1a87/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1244573,
+            "y": 0.7188994,
+            "w": 0.0186313,
+            "h": 0.0253454
+          },
+          "audio": "library/audio/aed910136cae0c658c6a471f87e909583a43a0bf7780191c5deb9aa40281e124.mp3",
+          "audioName": "raz_thestorm_le07_p10_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-the-storm-952a1a87/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.1170047,
+            "y": 0.7188994,
+            "w": 0.0171406,
+            "h": 0.0230411
+          },
+          "audio": "library/audio/8c416b216ec1be39102fe618552fd0d04606fbaf50553960b59e966eb42e9f60.mp3",
+          "audioName": "raz_thestorm_le07_p11_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-the-storm-952a1a87/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.1266932,
+            "y": 0.7188994,
+            "w": 0.0171406,
+            "h": 0.0241932
+          },
+          "audio": "library/audio/b1fa8fa0131eddd3e633591f98a5f68c6d60800a6438f06aed74883ee955d54e.mp3",
+          "audioName": "raz_thestorm_le07_p12_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-the-storm-952a1a87/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [
+        {
+          "type": "unsupported-swf",
+          "pdfPage": 13,
+          "annotation": 0,
+          "assets": [
+            "rk_000089_listen.swf"
+          ]
+        }
+      ],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [
+    {
+      "type": "unsupported-swf",
+      "pdfPage": 13,
+      "annotation": 0,
+      "assets": [
+        "rk_000089_listen.swf"
+      ]
+    }
+  ],
+  "fullAudio": "library/audio/a842a5167252471ab79a480269b5eff833a3dbd4d1e95fc990d5a957e28b20a8.mp3",
+  "fullAudioName": "The Storm.mp3",
+  "cover": "library/books/e-the-storm-952a1a87/cover.webp"
+}

@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-five-seconds-to-blastoff-c084a493",
+  "title": "Five Seconds to Blastoff!",
+  "level": "E",
+  "revision": "3f276d3e585c35f93c5916bc6e8e35ca579c2eec383976ec4ea7f6ffb62c3804",
+  "imageRevision": "8ad48184faee71c77a97bf31779f7edaa211db55ccb7b3b15115e2cd3edb99f1",
+  "source": "Five Seconds to Blastoff!.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-five-seconds-to-blastoff-c084a493/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.1519055,
+            "y": 0.146875,
+            "w": 0.6849168,
+            "h": 0.1423611
+          },
+          "audio": "library/audio/c8dd154e015b1c360c572d00361cbdd3a6f41f9922b6eeab94c8308c9e05fb38.mp3",
+          "audioName": "Five Seconds to Blastoff!.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 2.03,
+          "text": "Five Seconds to Blastoff!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-five-seconds-to-blastoff-c084a493/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.1519055,
+            "y": 0.0618056,
+            "w": 0.6849168,
+            "h": 0.1427083
+          },
+          "audio": "library/audio/c8dd154e015b1c360c572d00361cbdd3a6f41f9922b6eeab94c8308c9e05fb38.mp3",
+          "audioName": "Five Seconds to Blastoff!.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 2.03,
+          "text": "Five Seconds to Blastoff!"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.1551261,
+            "y": 0.7829861,
+            "w": 0.6162104,
+            "h": 0.1177083
+          },
+          "audio": "library/audio/c8dd154e015b1c360c572d00361cbdd3a6f41f9922b6eeab94c8308c9e05fb38.mp3",
+          "audioName": "Five Seconds to Blastoff!.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 9.46,
+          "end": 17.42,
+          "text": "Focus Question Who is telling this story? What can you tell about this person?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-five-seconds-to-blastoff-c084a493/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-five-seconds-to-blastoff-c084a493/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.7576389,
+            "w": 0.496511,
+            "h": 0.1347222
+          },
+          "audio": "library/audio/c8dd154e015b1c360c572d00361cbdd3a6f41f9922b6eeab94c8308c9e05fb38.mp3",
+          "audioName": "Five Seconds to Blastoff!.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 17.42,
+          "end": 23.54,
+          "text": "are five seconds to blastoff. The rocket is ready."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-five-seconds-to-blastoff-c084a493/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.7576389,
+            "w": 0.4959742,
+            "h": 0.1347222
+          },
+          "audio": "library/audio/c8dd154e015b1c360c572d00361cbdd3a6f41f9922b6eeab94c8308c9e05fb38.mp3",
+          "audioName": "Five Seconds to Blastoff!.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 23.54,
+          "end": 28.94,
+          "text": "There are four seconds to blastoff. The crowd is ready."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-five-seconds-to-blastoff-c084a493/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.7086806,
+            "w": 0.4380032,
+            "h": 0.1836806
+          },
+          "audio": "library/audio/c8dd154e015b1c360c572d00361cbdd3a6f41f9922b6eeab94c8308c9e05fb38.mp3",
+          "audioName": "Five Seconds to Blastoff!.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 28.94,
+          "end": 34.81,
+          "text": "There are three seconds to blastoff. The control room is ready."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-five-seconds-to-blastoff-c084a493/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.7579861,
+            "w": 0.5716586,
+            "h": 0.134375
+          },
+          "audio": "library/audio/c8dd154e015b1c360c572d00361cbdd3a6f41f9922b6eeab94c8308c9e05fb38.mp3",
+          "audioName": "Five Seconds to Blastoff!.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 34.81,
+          "end": 40.47,
+          "text": "There are two seconds to blastoff. The fire truck is ready."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-five-seconds-to-blastoff-c084a493/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.7086806,
+            "w": 0.5131508,
+            "h": 0.1836806
+          },
+          "audio": "library/audio/c8dd154e015b1c360c572d00361cbdd3a6f41f9922b6eeab94c8308c9e05fb38.mp3",
+          "audioName": "Five Seconds to Blastoff!.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 40.47,
+          "end": 47.08,
+          "text": "There is one second to blastoff. The space explorers are ready."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-five-seconds-to-blastoff-c084a493/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1604938,
+            "y": 0.8520833,
+            "w": 0.5340848,
+            "h": 0.0375
+          },
+          "audio": "library/audio/c8dd154e015b1c360c572d00361cbdd3a6f41f9922b6eeab94c8308c9e05fb38.mp3",
+          "audioName": "Five Seconds to Blastoff!.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 47.08,
+          "end": 49.89,
+          "text": "Blastoffl. The rocket is moving!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-five-seconds-to-blastoff-c084a493/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1175523,
+            "y": 0.7524306,
+            "w": 0.3891573,
+            "h": 0.1295139
+          },
+          "audio": "library/audio/c8dd154e015b1c360c572d00361cbdd3a6f41f9922b6eeab94c8308c9e05fb38.mp3",
+          "audioName": "Five Seconds to Blastoff!.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 49.89,
+          "end": 52.95,
+          "text": "Wait! What's that out the window?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-five-seconds-to-blastoff-c084a493/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.8555556,
+            "w": 0.4347826,
+            "h": 0.0368056
+          },
+          "audio": "library/audio/c8dd154e015b1c360c572d00361cbdd3a6f41f9922b6eeab94c8308c9e05fb38.mp3",
+          "audioName": "Five Seconds to Blastoff!.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 52.95,
+          "end": 55.38,
+          "text": "It's a giant T. rex!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-five-seconds-to-blastoff-c084a493/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.8065972,
+            "w": 0.2801932,
+            "h": 0.0857639
+          },
+          "audio": "library/audio/c8dd154e015b1c360c572d00361cbdd3a6f41f9922b6eeab94c8308c9e05fb38.mp3",
+          "audioName": "Five Seconds to Blastoff!.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 55.38,
+          "end": 58.09,
+          "text": "Oh no! He's got us!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-five-seconds-to-blastoff-c084a493/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8065972,
+            "w": 0.4798712,
+            "h": 0.0857639
+          },
+          "audio": "library/audio/c8dd154e015b1c360c572d00361cbdd3a6f41f9922b6eeab94c8308c9e05fb38.mp3",
+          "audioName": "Five Seconds to Blastoff!.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 58.09,
+          "end": 60.78,
+          "text": "We won't be going to space today."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-five-seconds-to-blastoff-c084a493/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.1803543,
+            "y": 0.3086806,
+            "w": 0.6414385,
+            "h": 0.39375
+          },
+          "audio": "library/audio/c8dd154e015b1c360c572d00361cbdd3a6f41f9922b6eeab94c8308c9e05fb38.mp3",
+          "audioName": "Five Seconds to Blastoff!.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 60.78,
+          "end": 83.22,
+          "text": "Five Seconds to Blastoff! Wordcount: 81 Connections Writing and Art If you were telling this story, what would you pretend happened to the rocket? Draw a picture and write a sentence. Science Where do you think the rocket was going in space? Share your ideas with a partner. A-Z"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/c8dd154e015b1c360c572d00361cbdd3a6f41f9922b6eeab94c8308c9e05fb38.mp3",
+  "fullAudioName": "Five Seconds to Blastoff!.mp3",
+  "cover": "library/books/e-five-seconds-to-blastoff-c084a493/cover.webp"
+}

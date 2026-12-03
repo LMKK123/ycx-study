@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "bookId": "e-how-many-teeth-c2d5ee30",
+  "title": "How Many Teeth",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-how-many-teeth-c2d5ee30/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "How Many Teeth",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2410091,
+            "y": 0.1128472,
+            "w": 0.6188943,
+            "h": 0.1857639
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-how-many-teeth-c2d5ee30/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "How Many Teeth",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.187869,
+            "y": 0.0635417,
+            "w": 0.6162104,
+            "h": 0.1559028
+          },
+          "chunks": []
+        },
+        {
+          "hotspotId": "p002-aligned-03",
+          "english": "Focus Question How many teeth do different animals have?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1561997,
+            "y": 0.7510417,
+            "w": 0.5807837,
+            "h": 0.1107639
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-how-many-teeth-c2d5ee30/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "Different animals have different numbers of teeth.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1320451,
+            "y": 0.7479167,
+            "w": 0.6908213,
+            "h": 0.1350694
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-how-many-teeth-c2d5ee30/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "A snake can have two fangs.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.8003472,
+            "w": 0.5759528,
+            "h": 0.0930556
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-how-many-teeth-c2d5ee30/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "A vampire bat can have teeth.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.8003472,
+            "w": 0.6006441,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-how-many-teeth-c2d5ee30/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "A horse can have teeth.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.8003472,
+            "w": 0.5743425,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-how-many-teeth-c2d5ee30/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "An opossum can have fifty teeth.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.129898,
+            "y": 0.8003472,
+            "w": 0.7004831,
+            "h": 0.0930556
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-how-many-teeth-c2d5ee30/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "An alligator can have teeth.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.8003472,
+            "w": 0.6870639,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-how-many-teeth-c2d5ee30/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "A sand tiger shark can have ninety-six teeth.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.7479167,
+            "w": 0.5968867,
+            "h": 0.1350694
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-how-many-teeth-c2d5ee30/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "A dolphin can have two hundred fifty teeth.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.7482639,
+            "w": 0.6258722,
+            "h": 0.1347222
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-how-many-teeth-c2d5ee30/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "A snail can have twenty-five thousand teeth!",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.7482639,
+            "w": 0.5362319,
+            "h": 0.1347222
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p013",
+      "imagePath": "public/raz-reader/library/books/e-how-many-teeth-c2d5ee30/pages/013.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p013-aligned-13",
+          "english": "How many teeth do you have?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.143854,
+            "y": 0.8003472,
+            "w": 0.5083199,
+            "h": 0.0930556
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p014",
+      "imagePath": "public/raz-reader/library/books/e-how-many-teeth-c2d5ee30/pages/014.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p014-aligned-14",
+          "english": "How Many Teeth? Connections Writing and Art Pick an animal from this book. Draw a picture of its teeth. Write a sentence describing its teeth and why they look like they do. Math Choose one animal from this book. Work with a partner to compare and contrast that animal's teeth to a human's teeth using a Venn diagram. Share your Venn diagram with your class.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.164788,
+            "y": 0.2336806,
+            "w": 0.6607622,
+            "h": 0.5430556
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

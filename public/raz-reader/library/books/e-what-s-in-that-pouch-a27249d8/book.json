@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "e-what-s-in-that-pouch-a27249d8",
+  "title": "What's In That Pouch",
+  "level": "E",
+  "revision": "64a13b13616e0ad7d4223af74c4d1d54718682479f0f356b0a45d20aacb53177",
+  "source": "E.PDF/What's In That Pouch.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-what-s-in-that-pouch-a27249d8/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.2012318,
+            "y": 0.1945652,
+            "w": 0.019026,
+            "h": 0.0237585
+          },
+          "audio": "library/audio/0a0db190ee76e002742243dc9943d33c39f244ad5fbb77dc9cae5578413dd514.mp3",
+          "audioName": "raz_whatsinpouch_le44_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-what-s-in-that-pouch-a27249d8/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.2012318,
+            "y": 0.1018116,
+            "w": 0.0168307,
+            "h": 0.0248873
+          },
+          "audio": "library/audio/0a0db190ee76e002742243dc9943d33c39f244ad5fbb77dc9cae5578413dd514.mp3",
+          "audioName": "raz_whatsinpouch_le44_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-what-s-in-that-pouch-a27249d8/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1229344,
+            "y": 0.7318937,
+            "w": 0.0146349,
+            "h": 0.0226248
+          },
+          "audio": "library/audio/513dc518a6f96d7cbcd7f9513edfdd489e3f035fb94125ef1523717ba5e42a4d.mp3",
+          "audioName": "raz_whatsinpouch_le44_p3_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-what-s-in-that-pouch-a27249d8/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1258615,
+            "y": 0.7307625,
+            "w": 0.017562,
+            "h": 0.0226248
+          },
+          "audio": "library/audio/2593179bd9e3df783a209cfe857d2cbd9410cf98d0534df2c8e60793d47d00ec.mp3",
+          "audioName": "raz_whatsinpouch_le44_p4_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-what-s-in-that-pouch-a27249d8/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1243979,
+            "y": 0.7307625,
+            "w": 0.0182938,
+            "h": 0.023756
+          },
+          "audio": "library/audio/a1d7fffbcddab7dd150e50850c5d30342865a05e2fb59dd37a3beec8115948de.mp3",
+          "audioName": "raz_whatsinpouch_le44_p5_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-what-s-in-that-pouch-a27249d8/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1309839,
+            "y": 0.733025,
+            "w": 0.0190255,
+            "h": 0.023756
+          },
+          "audio": "library/audio/d56d9eafb903e9b7942c3615e8e64f52fcb9a80ed15001436a5b9c308edd676e.mp3",
+          "audioName": "raz_whatsinpouch_le44_p6_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-what-s-in-that-pouch-a27249d8/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1229344,
+            "y": 0.7352874,
+            "w": 0.0182938,
+            "h": 0.0248865
+          },
+          "audio": "library/audio/5f2e857d653f7e9639dfcde34250c19d069e48c6c387e4aac6069f62851ee773.mp3",
+          "audioName": "raz_whatsinpouch_le44_p7_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-what-s-in-that-pouch-a27249d8/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1287885,
+            "y": 0.7285,
+            "w": 0.0190255,
+            "h": 0.0248873
+          },
+          "audio": "library/audio/fd47edcf8d7e30b2c7a4e0eaf5f6c38a4acc1e7dc68ff0ae99de61f892e40a2b.mp3",
+          "audioName": "raz_whatsinpouch_le44_p8_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-what-s-in-that-pouch-a27249d8/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1243979,
+            "y": 0.7307625,
+            "w": 0.017562,
+            "h": 0.023756
+          },
+          "audio": "library/audio/1540b7d71a29c528f2b301f87c002b048a3492dd5076370ff7123bb1e5b4a450.mp3",
+          "audioName": "raz_whatsinpouch_le44_p9_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-what-s-in-that-pouch-a27249d8/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1287885,
+            "y": 0.7285,
+            "w": 0.017562,
+            "h": 0.0248873
+          },
+          "audio": "library/audio/4ae00fe39f8f6e0ef8a39f5d5e63394a5fbeab49d69dd9260ef81ed8d2742737.mp3",
+          "audioName": "raz_whatsinpouch_le44_p10_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-what-s-in-that-pouch-a27249d8/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.1236661,
+            "y": 0.7307625,
+            "w": 0.0168302,
+            "h": 0.023756
+          },
+          "audio": "library/audio/74ffcddbbcb04e908c17e04720d91daee624940d055294e8745720a93acfdc81.mp3",
+          "audioName": "raz_whatsinpouch_le44_p11_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-what-s-in-that-pouch-a27249d8/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.127325,
+            "y": 0.7307625,
+            "w": 0.0182938,
+            "h": 0.023756
+          },
+          "audio": "library/audio/812bf570a44b8e1ccc6a8dac65dc0ef95797aa562689a531bfd04fc5aa137902.mp3",
+          "audioName": "raz_whatsinpouch_le44_p12_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-what-s-in-that-pouch-a27249d8/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/3d17333845a86d8ecb505911a3d03ed234771ce304a183f790b26063997b93cd.mp3",
+  "fullAudioName": "What's In That Pouch.mp3",
+  "cover": "library/books/e-what-s-in-that-pouch-a27249d8/cover.webp"
+}

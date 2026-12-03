@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "bookId": "e-all-kinds-of-musical-instruments-33b10f8e",
+  "title": "All Kinds of Musical Instruments",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "All Kinds of Musical Instruments",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1733763,
+            "y": 0.1138889,
+            "w": 0.6188943,
+            "h": 0.2190972
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "All Kinds of Musical Instruments",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1851852,
+            "y": 0.0875,
+            "w": 0.6167472,
+            "h": 0.2138889
+          },
+          "chunks": []
+        },
+        {
+          "hotspotId": "p002-aligned-03",
+          "english": "Focus Question What are some different ways to play musical instruments?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1551261,
+            "y": 0.7732639,
+            "w": 0.6092324,
+            "h": 0.1177083
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "There are four main groups of instruments. There are many kinds of instruments in each group.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.7107639,
+            "w": 0.6505636,
+            "h": 0.1805556
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "harp These instruments use strings to make sounds.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.809375,
+            "w": 0.6731079,
+            "h": 0.0739583
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "Use a bow or your fingers to play them.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.8076389,
+            "w": 0.610306,
+            "h": 0.0881944
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "These instruments use air from your mouth to make sounds.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.8090278,
+            "w": 0.7139023,
+            "h": 0.0822917
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "Blow into them to play them.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1320451,
+            "y": 0.8583333,
+            "w": 0.6629093,
+            "h": 0.0329861
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "trumpet These instruments use moving air and lips to make sounds.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.809375,
+            "w": 0.6929683,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "Make your lips buzz to play them.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.129898,
+            "y": 0.809375,
+            "w": 0.4589372,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "bongo drums These instruments use sticks or hands to make sounds.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.809375,
+            "w": 0.6419753,
+            "h": 0.0739583
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "Hit them to play them.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1315083,
+            "y": 0.8583333,
+            "w": 0.5147611,
+            "h": 0.0329861
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p013",
+      "imagePath": "public/raz-reader/library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/013.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p013-aligned-13",
+          "english": "You can play instruments to make music!",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.809375,
+            "w": 0.582394,
+            "h": 0.0739583
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p014",
+      "imagePath": "public/raz-reader/library/books/e-all-kinds-of-musical-instruments-33b10f8e/pages/014.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p014-aligned-14",
+          "english": "All Kinds of Musical Instruments Connections Writing and Art If you could play any musical instrument, which instrument would you play and why? Draw a picture and write about it. Math What shapes do you see when looking at the musical instruments in this book? Share your answers with a partner. A-z",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1663983,
+            "y": 0.3208333,
+            "w": 0.675255,
+            "h": 0.4329861
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

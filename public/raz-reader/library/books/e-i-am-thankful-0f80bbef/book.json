@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-i-am-thankful-0f80bbef",
+  "title": "I Am Thankful",
+  "level": "E",
+  "revision": "27c5f3786fc1e0c6bce8d4833127f0a44bf165fd5d5859d51cd97a111a42fbd3",
+  "imageRevision": "eb3972d30d3c1bbddcec848fe4389f50b328fb9c9482cb443d77f87feb188897",
+  "source": "I Am Thankful.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-i-am-thankful-0f80bbef/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.2265164,
+            "y": 0.2034722,
+            "w": 0.5217391,
+            "h": 0.0649306
+          },
+          "audio": "library/audio/4f466740ce27b276de4ee8ee52e61169d0f7ac4452ef8d00dd4200964bd7d21a.mp3",
+          "audioName": "I Am Thankful.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 3.03,
+          "text": "I Am Thankful"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-i-am-thankful-0f80bbef/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.2420827,
+            "y": 0.1711806,
+            "w": 0.5110038,
+            "h": 0.0645833
+          },
+          "audio": "library/audio/4f466740ce27b276de4ee8ee52e61169d0f7ac4452ef8d00dd4200964bd7d21a.mp3",
+          "audioName": "I Am Thankful.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 3.03,
+          "text": "I Am Thankful"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.187869,
+            "y": 0.8232639,
+            "w": 0.6113795,
+            "h": 0.0784722
+          },
+          "audio": "library/audio/4f466740ce27b276de4ee8ee52e61169d0f7ac4452ef8d00dd4200964bd7d21a.mp3",
+          "audioName": "I Am Thankful.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 10.84,
+          "end": 16.15,
+          "text": "Focus Question What are people thankful for?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-i-am-thankful-0f80bbef/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-i-am-thankful-0f80bbef/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.7597222,
+            "w": 0.6564681,
+            "h": 0.1232639
+          },
+          "audio": "library/audio/4f466740ce27b276de4ee8ee52e61169d0f7ac4452ef8d00dd4200964bd7d21a.mp3",
+          "audioName": "I Am Thankful.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 16.15,
+          "end": 25.7,
+          "text": "Some kids show what makes them thankful. Zion is thankful for music."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-i-am-thankful-0f80bbef/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8090278,
+            "w": 0.4090177,
+            "h": 0.0822917
+          },
+          "audio": "library/audio/4f466740ce27b276de4ee8ee52e61169d0f7ac4452ef8d00dd4200964bd7d21a.mp3",
+          "audioName": "I Am Thankful.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 25.7,
+          "end": 30.48,
+          "text": "Kalina is thankful for her curly hair."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-i-am-thankful-0f80bbef/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.8579861,
+            "w": 0.5974235,
+            "h": 0.0333333
+          },
+          "audio": "library/audio/4f466740ce27b276de4ee8ee52e61169d0f7ac4452ef8d00dd4200964bd7d21a.mp3",
+          "audioName": "I Am Thankful.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 30.48,
+          "end": 34.39,
+          "text": "Tyler is thankful for trains."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-i-am-thankful-0f80bbef/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.3424584,
+            "y": 0.8579861,
+            "w": 0.5297907,
+            "h": 0.0253472
+          },
+          "audio": "library/audio/4f466740ce27b276de4ee8ee52e61169d0f7ac4452ef8d00dd4200964bd7d21a.mp3",
+          "audioName": "I Am Thankful.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 34.39,
+          "end": 38.47,
+          "text": "Jazlene is thankful for her feet."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-i-am-thankful-0f80bbef/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.8579861,
+            "w": 0.6188943,
+            "h": 0.0253472
+          },
+          "audio": "library/audio/4f466740ce27b276de4ee8ee52e61169d0f7ac4452ef8d00dd4200964bd7d21a.mp3",
+          "audioName": "I Am Thankful.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 38.47,
+          "end": 41.94,
+          "text": "Jack is thankful for school."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-i-am-thankful-0f80bbef/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8090278,
+            "w": 0.3741278,
+            "h": 0.0739583
+          },
+          "audio": "library/audio/4f466740ce27b276de4ee8ee52e61169d0f7ac4452ef8d00dd4200964bd7d21a.mp3",
+          "audioName": "I Am Thankful.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 41.94,
+          "end": 46.23,
+          "text": "Rylee is thankful for her brother."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-i-am-thankful-0f80bbef/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.129898,
+            "y": 0.8090278,
+            "w": 0.431562,
+            "h": 0.0822917
+          },
+          "audio": "library/audio/4f466740ce27b276de4ee8ee52e61169d0f7ac4452ef8d00dd4200964bd7d21a.mp3",
+          "audioName": "I Am Thankful.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 46.23,
+          "end": 50.34,
+          "text": "Melania is thankful for her family."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-i-am-thankful-0f80bbef/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8579861,
+            "w": 0.689211,
+            "h": 0.0333333
+          },
+          "audio": "library/audio/4f466740ce27b276de4ee8ee52e61169d0f7ac4452ef8d00dd4200964bd7d21a.mp3",
+          "audioName": "I Am Thankful.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 50.34,
+          "end": 55.12,
+          "text": "Romeo is thankful for his dog."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-i-am-thankful-0f80bbef/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.7597222,
+            "w": 0.6151369,
+            "h": 0.1315972
+          },
+          "audio": "library/audio/4f466740ce27b276de4ee8ee52e61169d0f7ac4452ef8d00dd4200964bd7d21a.mp3",
+          "audioName": "I Am Thankful.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 55.12,
+          "end": 62.62,
+          "text": "Morgan is thankful for family trips. What makes you thankful?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-i-am-thankful-0f80bbef/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.7111111,
+            "w": 0.6398282,
+            "h": 0.1802083
+          },
+          "audio": "library/audio/4f466740ce27b276de4ee8ee52e61169d0f7ac4452ef8d00dd4200964bd7d21a.mp3",
+          "audioName": "I Am Thankful.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 62.62,
+          "end": 69.82,
+          "text": "I am thankful for Is it something or someone you love? How can you show what makes you thankful?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-i-am-thankful-0f80bbef/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.1572732,
+            "y": 0.0611111,
+            "w": 0.6859903,
+            "h": 0.7215278
+          },
+          "audio": "library/audio/4f466740ce27b276de4ee8ee52e61169d0f7ac4452ef8d00dd4200964bd7d21a.mp3",
+          "audioName": "I Am Thankful.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 69.82,
+          "end": 99.68,
+          "text": "I Am Thankful Connections Writing and Art What are you thankful for? Why? Draw a picture and write about it. Social Studies How are all of the kids in the book alike? How are they different? Share your ideas with a partner. A-z"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/4f466740ce27b276de4ee8ee52e61169d0f7ac4452ef8d00dd4200964bd7d21a.mp3",
+  "fullAudioName": "I Am Thankful.mp3",
+  "cover": "library/books/e-i-am-thankful-0f80bbef/cover.webp"
+}

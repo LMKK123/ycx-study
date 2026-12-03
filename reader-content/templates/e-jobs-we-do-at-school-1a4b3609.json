@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "bookId": "e-jobs-we-do-at-school-1a4b3609",
+  "title": "Jobs We Do at School",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-jobs-we-do-at-school-1a4b3609/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "Jobs We Do at School",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.0917874,
+            "y": 0.2222222,
+            "w": 0.6709608,
+            "h": 0.0722222
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-jobs-we-do-at-school-1a4b3609/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "Jobs We Do at School",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.171766,
+            "y": 0.0638889,
+            "w": 0.6441224,
+            "h": 0.1545139
+          },
+          "chunks": []
+        },
+        {
+          "hotspotId": "p002-aligned-03",
+          "english": "Focus Question What are some class jobs and why are they important?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1551261,
+            "y": 0.7513889,
+            "w": 0.5872249,
+            "h": 0.1177083
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-jobs-we-do-at-school-1a4b3609/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "'HélÅing Hinds Students in my class have jobs to do. We do our jobs each day.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.129898,
+            "y": 0.7597222,
+            "w": 0.7058508,
+            "h": 0.1315972
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-jobs-we-do-at-school-1a4b3609/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "HelpihöHandS The job I do is line leader. Energy",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.8583333,
+            "w": 0.6119163,
+            "h": 0.0329861
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-jobs-we-do-at-school-1a4b3609/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "As line leader, my job is to go first.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.5045625,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-jobs-we-do-at-school-1a4b3609/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "Helping Hands el arco iris The job I do is paper collector.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.8583333,
+            "w": 0.7257112,
+            "h": 0.0329861
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-jobs-we-do-at-school-1a4b3609/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "As paper collector, my job is to collect papers.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.619431,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-jobs-we-do-at-school-1a4b3609/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "Hands e/ arco iris The job I do is paper passer.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.8583333,
+            "w": 0.6747182,
+            "h": 0.0329861
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-jobs-we-do-at-school-1a4b3609/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "As paper passer, my job is to pass out papers.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.5673645,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-jobs-we-do-at-school-1a4b3609/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "HelpiögHånds The job I do is energy saver.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.8583333,
+            "w": 0.6731079,
+            "h": 0.0329861
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-jobs-we-do-at-school-1a4b3609/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "As energy saver, my job is to turn off lights.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.0595813,
+            "y": 0.7774306,
+            "w": 0.5700483,
+            "h": 0.1079861
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p013",
+      "imagePath": "public/raz-reader/library/books/e-jobs-we-do-at-school-1a4b3609/pages/013.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p013-aligned-13",
+          "english": "There are many more jobs to do in class. Our class works better when each job is done.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.7111111,
+            "w": 0.6725711,
+            "h": 0.1802083
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p014",
+      "imagePath": "public/raz-reader/library/books/e-jobs-we-do-at-school-1a4b3609/pages/014.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p014-aligned-14",
+          "english": "Jobs-we-Do Connections Writing and Art Draw a picture of your favorite job at school. Then, write about the job and why it is your favorite. Social Studies Why do teachers have class jobs for students? How do jobs help the teacher? How do jobs help the students? Discuss your ideas with a partner.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1637144,
+            "y": 0.2809028,
+            "w": 0.6623725,
+            "h": 0.471875
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

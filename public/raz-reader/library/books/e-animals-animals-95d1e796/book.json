@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "id": "e-animals-animals-95d1e796",
+  "title": "Animals,Animals",
+  "level": "E",
+  "revision": "966f937d38d8b26052c071e1196063e94a7d348ea7b0f8edb0ce3c1bb6f5ba14",
+  "source": "E.PDF/Animals,Animals.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-animals-animals-95d1e796/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1295203,
+            "y": 0.2002246,
+            "w": 0.0139031,
+            "h": 0.0203615
+          },
+          "audio": "library/audio/08362cbb40589bb422829bf9fda1f321866ad96b4f587ad14de651364b4f7790.mp3",
+          "audioName": "raz_animalsanimals_le28_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-animals-animals-95d1e796/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.1675714,
+            "y": 0.1165137,
+            "w": 0.0124396,
+            "h": 0.0180998
+          },
+          "audio": "library/audio/08362cbb40589bb422829bf9fda1f321866ad96b4f587ad14de651364b4f7790.mp3",
+          "audioName": "raz_animalsanimals_le28_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-animals-animals-95d1e796/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1236661,
+            "y": 0.5837053,
+            "w": 0.0139031,
+            "h": 0.022624
+          },
+          "audio": "library/audio/5b9b76f10eeb90eb924f15873f2ac11b41b51416212ef6dc53794c0183de091f.mp3",
+          "audioName": "raz_animalsanimals_le28_p3_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-animals-animals-95d1e796/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1287885,
+            "y": 0.0938889,
+            "w": 0.0131714,
+            "h": 0.0214976
+          },
+          "audio": "library/audio/a989190e2065dfb144d74d30335540b86e39a7a7883d5e1a1421dd8122b046f4.mp3",
+          "audioName": "raz_animalsanimals_le28_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-animals-animals-95d1e796/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1222026,
+            "y": 0.733025,
+            "w": 0.0131719,
+            "h": 0.0226248
+          },
+          "audio": "library/audio/8be14376efe4cb3238a648257e76f4dac98b3057145670b7aa0512c16f08fb6f.mp3",
+          "audioName": "raz_animalsanimals_le28_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-animals-animals-95d1e796/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1258615,
+            "y": 0.733025,
+            "w": 0.0146349,
+            "h": 0.0214936
+          },
+          "audio": "library/audio/82f9f78ccf167e3896f03aba8371ef64b3290ec4f2434018a3cf00a141e7a269.mp3",
+          "audioName": "raz_animalsanimals_le28_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-animals-animals-95d1e796/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.117812,
+            "y": 0.733025,
+            "w": 0.0139036,
+            "h": 0.0214936
+          },
+          "audio": "library/audio/f96101dbf89dfa8518146b6eef28f608a4d6d77b6d9a9c29c2da67b59fbd12ba.mp3",
+          "audioName": "raz_animalsanimals_le28_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-animals-animals-95d1e796/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1265932,
+            "y": 0.7285,
+            "w": 0.0146349,
+            "h": 0.023756
+          },
+          "audio": "library/audio/5b8092367f6a5520ade288fcd1c591ca0d708a2f94fed6216c26df53045d80b7.mp3",
+          "audioName": "raz_animalsanimals_le28_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-animals-animals-95d1e796/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1207391,
+            "y": 0.7318937,
+            "w": 0.0160984,
+            "h": 0.023756
+          },
+          "audio": "library/audio/ad403f2b00d0729677882a873944711b9d6691bc73799e7c0c7d437c699fbd38.mp3",
+          "audioName": "raz_animalsanimals_le28_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-animals-animals-95d1e796/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1280568,
+            "y": 0.6572343,
+            "w": 0.0146349,
+            "h": 0.0214928
+          },
+          "audio": "library/audio/5eebca7021ec2c7e9baa9671b2caf4ceebf09e5d0d46a09045f3f39eb77b40d8.mp3",
+          "audioName": "raz_animalsanimals_le28_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-animals-animals-95d1e796/pages/011.webp",
+      "hotspots": [],
+      "unsupportedMedia": [
+        {
+          "type": "unsupported-swf",
+          "pdfPage": 11,
+          "annotation": 0,
+          "assets": [
+            "rk_000552_listen.swf"
+          ]
+        }
+      ],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [
+    {
+      "type": "unsupported-swf",
+      "pdfPage": 11,
+      "annotation": 0,
+      "assets": [
+        "rk_000552_listen.swf"
+      ]
+    }
+  ],
+  "fullAudio": "library/audio/97c262bac1a991142510d9f707a7054ee6147cb1b4b9430410f257ff61dc532a.mp3",
+  "fullAudioName": "Animals, Animals.mp3",
+  "cover": "library/books/e-animals-animals-95d1e796/cover.webp"
+}

@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "bookId": "e-all-about-coyotes-6b2f5b06",
+  "title": "All About Coyotes",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-all-about-coyotes-6b2f5b06/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "All About Coyotes",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2,
+            "y": 0.12,
+            "w": 0.59,
+            "h": 0.19
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-all-about-coyotes-6b2f5b06/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "All About Coyotes",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2114868,
+            "y": 0.0631944,
+            "w": 0.5641439,
+            "h": 0.1774306
+          },
+          "chunks": []
+        },
+        {
+          "hotspotId": "p002-aligned-03",
+          "english": "Focus Question What makes coyotes interesting mammals?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1551261,
+            "y": 0.7527778,
+            "w": 0.6317767,
+            "h": 0.1107639
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-all-about-coyotes-6b2f5b06/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "Coyotes are wild dogs. Coyotes are mammals.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1315083,
+            "y": 0.8086806,
+            "w": 0.5303274,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-all-about-coyotes-6b2f5b06/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "Coyotes have a pointy face and pointy ears. Coyotes are mammals.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1433172,
+            "y": 0.7597222,
+            "w": 0.647343,
+            "h": 0.1315972
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-all-about-coyotes-6b2f5b06/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "Coyotes have long, bushy tails. Coyotes are mammals.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1315083,
+            "y": 0.8086806,
+            "w": 0.712292,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-all-about-coyotes-6b2f5b06/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "Coyotes have gray or brown fur. Coyotes are mammals.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1594203,
+            "y": 0.7635417,
+            "w": 0.5356951,
+            "h": 0.134375
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-all-about-coyotes-6b2f5b06/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "Coyotes sleep in dens. Coyotes are mammals.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1315083,
+            "y": 0.8086806,
+            "w": 0.5303274,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-all-about-coyotes-6b2f5b06/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "Coyotes hunt in packs. Coyotes are mammals.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1604938,
+            "y": 0.8065972,
+            "w": 0.5330113,
+            "h": 0.090625
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-all-about-coyotes-6b2f5b06/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "Coyotes howl loudly. Coyotes are mammals.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1465378,
+            "y": 0.8079861,
+            "w": 0.5324745,
+            "h": 0.0888889
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-all-about-coyotes-6b2f5b06/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "Coyotes care for their pups. Coyotes are mammals.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1556629,
+            "y": 0.8079861,
+            "w": 0.6580784,
+            "h": 0.0878472
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-all-about-coyotes-6b2f5b06/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "Coyotes live in many places. Coyotes live in deserts, forests, and cities.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1315083,
+            "y": 0.7597222,
+            "w": 0.712292,
+            "h": 0.1236111
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p013",
+      "imagePath": "public/raz-reader/library/books/e-all-about-coyotes-6b2f5b06/pages/013.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p013-aligned-13",
+          "english": "Have you ever seen a coyote?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.143854,
+            "y": 0.8576389,
+            "w": 0.7112185,
+            "h": 0.0336806
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p014",
+      "imagePath": "public/raz-reader/library/books/e-all-about-coyotes-6b2f5b06/pages/014.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p014-aligned-14",
+          "english": "A Reading Leveled*B00kj, Word fqunt.*79 Connections Writing and Art Create a poster about coyotes. Draw a picture and write three facts about coyotes. Science How are coyotes and dogs the same and different? Use a Venn diagram to compare them. Share your Venn diagram with a partner.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1674718,
+            "y": 0.2545139,
+            "w": 0.6307032,
+            "h": 0.4739583
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

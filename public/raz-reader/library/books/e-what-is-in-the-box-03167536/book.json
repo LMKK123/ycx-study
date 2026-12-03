@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "e-what-is-in-the-box-03167536",
+  "title": "What Is in the Box",
+  "level": "E",
+  "revision": "1fc7a5b5b29dd20bb3f4deb26af17d8690bc1790008897ac6b0e7b9488e774d4",
+  "source": "E.PDF/What Is in the Box.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-what-is-in-the-box-03167536/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1112266,
+            "y": 0.1527134,
+            "w": 0.017562,
+            "h": 0.0214895
+          },
+          "audio": "library/audio/cfae1c2375652c2cbfe169e915194038a41032bf3e6ff9d2eaefc7e993ad55e1.mp3",
+          "audioName": "raz_whatisinthebox_le19_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-what-is-in-the-box-03167536/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.0973229,
+            "y": 0.1006763,
+            "w": 0.0168307,
+            "h": 0.0226248
+          },
+          "audio": "library/audio/cfae1c2375652c2cbfe169e915194038a41032bf3e6ff9d2eaefc7e993ad55e1.mp3",
+          "audioName": "raz_whatisinthebox_le19_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-what-is-in-the-box-03167536/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1214708,
+            "y": 0.7307625,
+            "w": 0.0190255,
+            "h": 0.0226248
+          },
+          "audio": "library/audio/1d0b476011b67ee39488007b52ed34dd73e14ad15fba0fabae1e70537ed0f7fb.mp3",
+          "audioName": "raz_whatisinthebox_le19_p3_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-what-is-in-the-box-03167536/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1317156,
+            "y": 0.7307625,
+            "w": 0.0182937,
+            "h": 0.0248873
+          },
+          "audio": "library/audio/010de5bb7afac11fd55fd21c7b39fe4453b26bfbdd124d57134093b2cdffaa83.mp3",
+          "audioName": "raz_whatisinthebox_le19_p4_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-what-is-in-the-box-03167536/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1185438,
+            "y": 0.7296312,
+            "w": 0.0182937,
+            "h": 0.0248873
+          },
+          "audio": "library/audio/948cb6257bd20fc36669bf972ddd7b51a3b86704336500d8a729799c6ac20099.mp3",
+          "audioName": "raz_whatisinthebox_le19_p5_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-what-is-in-the-box-03167536/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1302521,
+            "y": 0.7285,
+            "w": 0.017562,
+            "h": 0.0214936
+          },
+          "audio": "library/audio/42402c6039b3f3245819173813de385b351e8cf7d6873f72ef406098b20bae5b.mp3",
+          "audioName": "raz_whatisinthebox_le19_p6_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-what-is-in-the-box-03167536/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1222026,
+            "y": 0.7239758,
+            "w": 0.017562,
+            "h": 0.0260177
+          },
+          "audio": "library/audio/9562450dcf2381a61aea31afe13f18141952587fe64618ef7b631e50d31df023.mp3",
+          "audioName": "raz_whatisinthebox_le19_p7_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-what-is-in-the-box-03167536/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.127325,
+            "y": 0.7273688,
+            "w": 0.0168302,
+            "h": 0.0248873
+          },
+          "audio": "library/audio/7a2aeae3647289f2c7cad1e991a09517002c5b2a116fef3fd37137c9c8088fee.mp3",
+          "audioName": "raz_whatisinthebox_le19_p8_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-what-is-in-the-box-03167536/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1214708,
+            "y": 0.7296312,
+            "w": 0.0168302,
+            "h": 0.023756
+          },
+          "audio": "library/audio/3039224b124d4e4ae0788fa9b7559aa9f86f53054c01e6523c04b2f322623eb5.mp3",
+          "audioName": "raz_whatisinthebox_le19_p9_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-what-is-in-the-box-03167536/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1302521,
+            "y": 0.7296312,
+            "w": 0.0160984,
+            "h": 0.0248873
+          },
+          "audio": "library/audio/9e0c7d0a70d2e5c7b20aa65faace718116d25588a527397d17c85179d14d4f76.mp3",
+          "audioName": "raz_whatisinthebox_le19_p10_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-what-is-in-the-box-03167536/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.1214708,
+            "y": 0.6538406,
+            "w": 0.0190255,
+            "h": 0.0248865
+          },
+          "audio": "library/audio/1b02d146ce91b81fd5cadfc397c8c827314cc357063afad3ff50adc74dd8321b.mp3",
+          "audioName": "raz_whatisinthebox_le19_p11_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-what-is-in-the-box-03167536/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.1441552,
+            "y": 0.7307625,
+            "w": 0.0160984,
+            "h": 0.0226248
+          },
+          "audio": "library/audio/2f17f87eef07f12e850942a6e5df9498db869dc8d2ad73ed6611ff9c63e8f64c.mp3",
+          "audioName": "raz_whatisinthebox_le19_p12_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-what-is-in-the-box-03167536/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/d112a90e206204dade2409980af732fb8ff36eb7c9b51e2229f41214588cc340.mp3",
+  "fullAudioName": "What Is in the Box.mp3",
+  "cover": "library/books/e-what-is-in-the-box-03167536/cover.webp"
+}

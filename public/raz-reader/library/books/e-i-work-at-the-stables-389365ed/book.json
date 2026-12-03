@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-i-work-at-the-stables-389365ed",
+  "title": "I Work at the Stables",
+  "level": "E",
+  "revision": "ebecf1e5cb5294dbfcb464ec1e7b2f76d3e96c2193913309f8130e604aa0ecfb",
+  "imageRevision": "ad209db8625896abdc2d1f5d612a116f2fc805b32587334cfd9a33d85ab66e06",
+  "source": "I Work at the Stables.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-i-work-at-the-stables-389365ed/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.2104133,
+            "y": 0.1180556,
+            "w": 0.6038647,
+            "h": 0.1545139
+          },
+          "audio": "library/audio/a9e11c93ae8a7585b205eee5fa3fd84aa708f02cc5e3df5c3286f7a081eb7248.mp3",
+          "audioName": "I Work at the Stables.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 3.19,
+          "text": "I Work at the Stables"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-i-work-at-the-stables-389365ed/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.1706924,
+            "y": 0.0635417,
+            "w": 0.6435856,
+            "h": 0.1552083
+          },
+          "audio": "library/audio/a9e11c93ae8a7585b205eee5fa3fd84aa708f02cc5e3df5c3286f7a081eb7248.mp3",
+          "audioName": "I Work at the Stables.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 3.19,
+          "text": "I Work at the Stables"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.1561997,
+            "y": 0.7527778,
+            "w": 0.5126141,
+            "h": 0.1107639
+          },
+          "audio": "library/audio/a9e11c93ae8a7585b205eee5fa3fd84aa708f02cc5e3df5c3286f7a081eb7248.mp3",
+          "audioName": "I Work at the Stables.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 7.96,
+          "end": 14.29,
+          "text": "Focus Question How do people take care of horses?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-i-work-at-the-stables-389365ed/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-i-work-at-the-stables-389365ed/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.7111111,
+            "w": 0.4911433,
+            "h": 0.1722222
+          },
+          "audio": "library/audio/a9e11c93ae8a7585b205eee5fa3fd84aa708f02cc5e3df5c3286f7a081eb7248.mp3",
+          "audioName": "I Work at the Stables.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 14.29,
+          "end": 25.1,
+          "text": "My name is Aria. I work at the stables. This is my horse. His name is Duke."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-i-work-at-the-stables-389365ed/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8576389,
+            "w": 0.6736447,
+            "h": 0.0256944
+          },
+          "audio": "library/audio/a9e11c93ae8a7585b205eee5fa3fd84aa708f02cc5e3df5c3286f7a081eb7248.mp3",
+          "audioName": "I Work at the Stables.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 25.1,
+          "end": 28.2,
+          "text": "Watch me brush Duke's coat."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-i-work-at-the-stables-389365ed/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.8576389,
+            "w": 0.6731079,
+            "h": 0.0253472
+          },
+          "audio": "library/audio/a9e11c93ae8a7585b205eee5fa3fd84aa708f02cc5e3df5c3286f7a081eb7248.mp3",
+          "audioName": "I Work at the Stables.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 28.2,
+          "end": 31.78,
+          "text": "Watch me clean Duke's hoof."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-i-work-at-the-stables-389365ed/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8576389,
+            "w": 0.6559313,
+            "h": 0.0256944
+          },
+          "audio": "library/audio/a9e11c93ae8a7585b205eee5fa3fd84aa708f02cc5e3df5c3286f7a081eb7248.mp3",
+          "audioName": "I Work at the Stables.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 31.78,
+          "end": 34.94,
+          "text": "Watch me clean Duke's stall."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-i-work-at-the-stables-389365ed/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.8576389,
+            "w": 0.6693505,
+            "h": 0.0336806
+          },
+          "audio": "library/audio/a9e11c93ae8a7585b205eee5fa3fd84aa708f02cc5e3df5c3286f7a081eb7248.mp3",
+          "audioName": "I Work at the Stables.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 34.94,
+          "end": 38.36,
+          "text": "Watch me stretch Duke's leg."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-i-work-at-the-stables-389365ed/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1529791,
+            "y": 0.8079861,
+            "w": 0.4857756,
+            "h": 0.0798611
+          },
+          "audio": "library/audio/a9e11c93ae8a7585b205eee5fa3fd84aa708f02cc5e3df5c3286f7a081eb7248.mp3",
+          "audioName": "I Work at the Stables.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 38.36,
+          "end": 42.43,
+          "text": "Watch me take Duke for a ride."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-i-work-at-the-stables-389365ed/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.8090278,
+            "w": 0.6183575,
+            "h": 0.0822917
+          },
+          "audio": "library/audio/a9e11c93ae8a7585b205eee5fa3fd84aa708f02cc5e3df5c3286f7a081eb7248.mp3",
+          "audioName": "I Work at the Stables.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 42.43,
+          "end": 46.51,
+          "text": "Watch Duke and his friend play together."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-i-work-at-the-stables-389365ed/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.809375,
+            "w": 0.554482,
+            "h": 0.0736111
+          },
+          "audio": "library/audio/a9e11c93ae8a7585b205eee5fa3fd84aa708f02cc5e3df5c3286f7a081eb7248.mp3",
+          "audioName": "I Work at the Stables.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 46.51,
+          "end": 50.68,
+          "text": "Watch Duke roll around in the dirt."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-i-work-at-the-stables-389365ed/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.129898,
+            "y": 0.8090278,
+            "w": 0.4938272,
+            "h": 0.0743056
+          },
+          "audio": "library/audio/a9e11c93ae8a7585b205eee5fa3fd84aa708f02cc5e3df5c3286f7a081eb7248.mp3",
+          "audioName": "I Work at the Stables.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 50.68,
+          "end": 54.41,
+          "text": "Watch me feed Duke from his pail."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-i-work-at-the-stables-389365ed/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.809375,
+            "w": 0.4836286,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/a9e11c93ae8a7585b205eee5fa3fd84aa708f02cc5e3df5c3286f7a081eb7248.mp3",
+          "audioName": "I Work at the Stables.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 54.41,
+          "end": 58.26,
+          "text": "Watch me give Duke a goodbye kiss."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-i-work-at-the-stables-389365ed/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.164788,
+            "y": 0.3357639,
+            "w": 0.6430488,
+            "h": 0.3545139
+          },
+          "audio": "library/audio/a9e11c93ae8a7585b205eee5fa3fd84aa708f02cc5e3df5c3286f7a081eb7248.mp3",
+          "audioName": "I Work at the Stables.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 58.26,
+          "end": 82.8,
+          "text": "theil Slabl&s A Reading -ZL ve Le le Boo word Jun;} 72 Connections Writing and Art a friendly letter to the author of the book explaining what you learned about taking care of horses. Science Draw a diagram of a horse and label at least five body parts."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/a9e11c93ae8a7585b205eee5fa3fd84aa708f02cc5e3df5c3286f7a081eb7248.mp3",
+  "fullAudioName": "I Work at the Stables.mp3",
+  "cover": "library/books/e-i-work-at-the-stables-389365ed/cover.webp"
+}

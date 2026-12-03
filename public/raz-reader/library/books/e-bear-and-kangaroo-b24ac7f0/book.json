@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "id": "e-bear-and-kangaroo-b24ac7f0",
+  "title": "Bear and Kangaroo",
+  "level": "E",
+  "revision": "7e5f9a79f641ebf7b14aaa5cf29c6281c3c56676490e9fa8bfd6aa49ca243897",
+  "source": "E.PDF/Bear and Kangaroo.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-bear-and-kangaroo-b24ac7f0/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1507411,
+            "y": 0.1798631,
+            "w": 0.0124396,
+            "h": 0.0214928
+          },
+          "audio": "library/audio/167c0fd3b22399f18864a7f49db92b312ce0a4baea4264885a68b4e6570084e6.mp3",
+          "audioName": "raz_bearandkangaroo_le06_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-bear-and-kangaroo-b24ac7f0/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.1507411,
+            "y": 0.1018116,
+            "w": 0.0131714,
+            "h": 0.0192271
+          },
+          "audio": "library/audio/167c0fd3b22399f18864a7f49db92b312ce0a4baea4264885a68b4e6570084e6.mp3",
+          "audioName": "raz_bearandkangaroo_le06_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-bear-and-kangaroo-b24ac7f0/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.0995182,
+            "y": 0.7149259,
+            "w": 0.0153672,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/d78f5cfa1cd12a6c28dacd2a81dd220ade9ef2d3ba7430ef7c7e1bae5cd2cccc.mp3",
+          "audioName": "raz_bearandkangaroo_le06_p3_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-bear-and-kangaroo-b24ac7f0/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1104948,
+            "y": 0.7126634,
+            "w": 0.0160984,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/29ba1ea21ffc3d62a2a54ccc77c4687645510211a67cdd26dac55692247de8d7.mp3",
+          "audioName": "raz_bearandkangaroo_le06_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-bear-and-kangaroo-b24ac7f0/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1068359,
+            "y": 0.7137947,
+            "w": 0.0160984,
+            "h": 0.0248865
+          },
+          "audio": "library/audio/5d89403408d21717d240fa89ef5fa52893170b96d003e5a333f7e02744cefe48.mp3",
+          "audioName": "raz_bearandkangaroo_le06_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-bear-and-kangaroo-b24ac7f0/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1119583,
+            "y": 0.7171884,
+            "w": 0.0160984,
+            "h": 0.022624
+          },
+          "audio": "library/audio/adfeca1c777927813a1addc41a5b00feeb8fb6e72c2204c585ae8294cf544f65.mp3",
+          "audioName": "raz_bearandkangaroo_le06_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-bear-and-kangaroo-b24ac7f0/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1075677,
+            "y": 0.7194509,
+            "w": 0.0160984,
+            "h": 0.0248865
+          },
+          "audio": "library/audio/6bd969f07d140cd3808492d291f541c124dfc57eec709f99b05e289d3dd526c5.mp3",
+          "audioName": "raz_bearandkangaroo_le06_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-bear-and-kangaroo-b24ac7f0/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1141536,
+            "y": 0.7171884,
+            "w": 0.0182937,
+            "h": 0.0248865
+          },
+          "audio": "library/audio/f6340682a80f3a6389edbf536a851fc0350226b3a5cb9e871605903bb403a163.mp3",
+          "audioName": "raz_bearandkangaroo_le06_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-bear-and-kangaroo-b24ac7f0/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1053724,
+            "y": 0.7149259,
+            "w": 0.0182937,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/6c1d5e4a748811b8c31070f8a47c6517d750c138ff36de0799869b72fed994d2.mp3",
+          "audioName": "raz_bearandkangaroo_le06_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-bear-and-kangaroo-b24ac7f0/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1119583,
+            "y": 0.7171884,
+            "w": 0.0190255,
+            "h": 0.022624
+          },
+          "audio": "library/audio/c6aecbad25db2df75af6bd722691993256ea1d67bd12f780e3034c96b93a1483.mp3",
+          "audioName": "raz_bearandkangaroo_le06_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-bear-and-kangaroo-b24ac7f0/pages/011.webp",
+      "hotspots": [],
+      "unsupportedMedia": [
+        {
+          "type": "unsupported-swf",
+          "pdfPage": 11,
+          "annotation": 0,
+          "assets": [
+            "rk_000026_listen.swf"
+          ]
+        }
+      ],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [
+    {
+      "type": "unsupported-swf",
+      "pdfPage": 11,
+      "annotation": 0,
+      "assets": [
+        "rk_000026_listen.swf"
+      ]
+    }
+  ],
+  "fullAudio": "library/audio/7c476b6479a6502b181d562d67704bc77c1810e2ccf4a72043b696fd6a2981b0.mp3",
+  "fullAudioName": "Bear and Kangaroo.mp3",
+  "cover": "library/books/e-bear-and-kangaroo-b24ac7f0/cover.webp"
+}

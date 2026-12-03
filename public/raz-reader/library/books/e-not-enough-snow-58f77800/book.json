@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "id": "e-not-enough-snow-58f77800",
+  "title": "Not Enough Snow",
+  "level": "E",
+  "revision": "e59c6d0754e2df3932ca1401d19a8ff5d622da7c1d47baf46267de0bc8a4123b",
+  "imageRevision": "d4e5586e8fe7e76e5c88d09686a1fe94f664ce80f6dd088232140ac0faccfe4a",
+  "source": "Not Enough Snow.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-not-enough-snow-58f77800/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.2769726,
+            "y": 0.1270833,
+            "w": 0.4337091,
+            "h": 0.2465278
+          },
+          "audio": "library/audio/85b04b4617eec3dbdd25ca3c299bfc99f35ea752f9372f4831fb87ff0809c1f0.mp3",
+          "audioName": "Not Enough Snow.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 1.91,
+          "text": "Not Enough Snow"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-not-enough-snow-58f77800/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.1513688,
+            "y": 0.0586806,
+            "w": 0.6849168,
+            "h": 0.1548611
+          },
+          "audio": "library/audio/85b04b4617eec3dbdd25ca3c299bfc99f35ea752f9372f4831fb87ff0809c1f0.mp3",
+          "audioName": "Not Enough Snow.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 1.91,
+          "text": "Not Enough Snow"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-not-enough-snow-58f77800/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-aligned-03",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.8086806,
+            "w": 0.5598497,
+            "h": 0.0746528
+          },
+          "audio": "library/audio/85b04b4617eec3dbdd25ca3c299bfc99f35ea752f9372f4831fb87ff0809c1f0.mp3",
+          "audioName": "Not Enough Snow.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 3 页原音",
+          "start": 8.6,
+          "end": 13.73,
+          "text": "It's the middle of winter. Where's all the snow?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-not-enough-snow-58f77800/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8583333,
+            "w": 0.6414385,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/85b04b4617eec3dbdd25ca3c299bfc99f35ea752f9372f4831fb87ff0809c1f0.mp3",
+          "audioName": "Not Enough Snow.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 13.73,
+          "end": 17.03,
+          "text": "My winter plans are ruined."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-not-enough-snow-58f77800/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.6323135,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/85b04b4617eec3dbdd25ca3c299bfc99f35ea752f9372f4831fb87ff0809c1f0.mp3",
+          "audioName": "Not Enough Snow.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 17.03,
+          "end": 23.79,
+          "text": "I can't make a snow family. I don't have enough snow."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-not-enough-snow-58f77800/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.8086806,
+            "w": 0.6215781,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/85b04b4617eec3dbdd25ca3c299bfc99f35ea752f9372f4831fb87ff0809c1f0.mp3",
+          "audioName": "Not Enough Snow.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 23.79,
+          "end": 29.5,
+          "text": "I can't build a snow fort. I don't have enough snow."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-not-enough-snow-58f77800/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.7597222,
+            "w": 0.6221149,
+            "h": 0.1315972
+          },
+          "audio": "library/audio/85b04b4617eec3dbdd25ca3c299bfc99f35ea752f9372f4831fb87ff0809c1f0.mp3",
+          "audioName": "Not Enough Snow.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 29.5,
+          "end": 36.55,
+          "text": "I can't roll a mountain of snowballs. I don't have enough snow."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-not-enough-snow-58f77800/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.8086806,
+            "w": 0.6215781,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/85b04b4617eec3dbdd25ca3c299bfc99f35ea752f9372f4831fb87ff0809c1f0.mp3",
+          "audioName": "Not Enough Snow.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 36.55,
+          "end": 42.38,
+          "text": "I can't dig snow tunnels. I don't have enough snow."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-not-enough-snow-58f77800/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.6457327,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/85b04b4617eec3dbdd25ca3c299bfc99f35ea752f9372f4831fb87ff0809c1f0.mp3",
+          "audioName": "Not Enough Snow.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 42.38,
+          "end": 48.35,
+          "text": "I can't have any winter fun! I don't have enough snow."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-not-enough-snow-58f77800/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.809375,
+            "w": 0.6591519,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/85b04b4617eec3dbdd25ca3c299bfc99f35ea752f9372f4831fb87ff0809c1f0.mp3",
+          "audioName": "Not Enough Snow.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 48.35,
+          "end": 52.0,
+          "text": "Dad says it will snow tonight."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-not-enough-snow-58f77800/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1084273,
+            "y": 0.7111111,
+            "w": 0.6994096,
+            "h": 0.1802083
+          },
+          "audio": "library/audio/85b04b4617eec3dbdd25ca3c299bfc99f35ea752f9372f4831fb87ff0809c1f0.mp3",
+          "audioName": "Not Enough Snow.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 52.0,
+          "end": 63.25,
+          "text": "It snowed last night! My winter plans are back on. \"First, please shovel the sidewalk,\" Dad says."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-not-enough-snow-58f77800/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.2614063,
+            "y": 0.8576389,
+            "w": 0.540526,
+            "h": 0.0256944
+          },
+          "audio": "library/audio/85b04b4617eec3dbdd25ca3c299bfc99f35ea752f9372f4831fb87ff0809c1f0.mp3",
+          "audioName": "Not Enough Snow.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 63.25,
+          "end": 65.94,
+          "text": "Ugh! There's too much snow!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-not-enough-snow-58f77800/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/85b04b4617eec3dbdd25ca3c299bfc99f35ea752f9372f4831fb87ff0809c1f0.mp3",
+  "fullAudioName": "Not Enough Snow.mp3",
+  "cover": "library/books/e-not-enough-snow-58f77800/cover.webp"
+}

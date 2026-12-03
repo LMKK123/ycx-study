@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "bookId": "e-dolly-s-drama-queen-day-0f5f14a4",
+  "title": "Dolly's Drama Queen Day",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-dolly-s-drama-queen-day-0f5f14a4/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1503921,
+            "y": 0.1063333,
+            "w": 0.0262311,
+            "h": 0.022625
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-dolly-s-drama-queen-day-0f5f14a4/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1101707,
+            "y": 0.0610833,
+            "w": 0.0279799,
+            "h": 0.0192344
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p003",
+      "imagePath": "public/raz-reader/library/books/e-dolly-s-drama-queen-day-0f5f14a4/pages/003.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p003-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.125909,
+            "y": 0.7285036,
+            "w": 0.034975,
+            "h": 0.020362
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-dolly-s-drama-queen-day-0f5f14a4/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.134653,
+            "y": 0.7760146,
+            "w": 0.0367238,
+            "h": 0.0214932
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-dolly-s-drama-queen-day-0f5f14a4/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1294066,
+            "y": 0.7318974,
+            "w": 0.0314775,
+            "h": 0.0214927
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-dolly-s-drama-queen-day-0f5f14a4/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1311554,
+            "y": 0.7782771,
+            "w": 0.0297287,
+            "h": 0.0226245
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-dolly-s-drama-queen-day-0f5f14a4/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1224122,
+            "y": 0.7816708,
+            "w": 0.0332254,
+            "h": 0.020362
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-dolly-s-drama-queen-day-0f5f14a4/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1329042,
+            "y": 0.7748833,
+            "w": 0.0297287,
+            "h": 0.0214932
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-dolly-s-drama-queen-day-0f5f14a4/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.125909,
+            "y": 0.7748833,
+            "w": 0.0332262,
+            "h": 0.0226245
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-dolly-s-drama-queen-day-0f5f14a4/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1416481,
+            "y": 0.7307661,
+            "w": 0.0332262,
+            "h": 0.0214927
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-dolly-s-drama-queen-day-0f5f14a4/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1224122,
+            "y": 0.7782771,
+            "w": 0.036723,
+            "h": 0.0226245
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-dolly-s-drama-queen-day-0f5f14a4/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1311554,
+            "y": 0.7341599,
+            "w": 0.034975,
+            "h": 0.0214927
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

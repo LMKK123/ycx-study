@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-all-about-orcas-8208c576",
+  "title": "All About Orcas",
+  "level": "E",
+  "revision": "021c4483b3319721e8ac6f126318b3c49b64ccf45705b89939c6a610cb02d495",
+  "imageRevision": "4b43540abd71d093ec7949172ffcbbd4ebec5b049c36bbb3ce2bfb6555618d36",
+  "source": "All About Orcas.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-all-about-orcas-8208c576/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.3188406,
+            "y": 0.2222222,
+            "w": 0.3499732,
+            "h": 0.0652778
+          },
+          "audio": "library/audio/3002e92cfc498c827ec4ae2d9dbb9701b2e7211b2dc343a4b2e65de205aa1d6c.mp3",
+          "audioName": "All About Orcas.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 2.57,
+          "text": "All About Orcas"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-all-about-orcas-8208c576/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.2114868,
+            "y": 0.0920139,
+            "w": 0.5641439,
+            "h": 0.1552083
+          },
+          "audio": "library/audio/3002e92cfc498c827ec4ae2d9dbb9701b2e7211b2dc343a4b2e65de205aa1d6c.mp3",
+          "audioName": "All About Orcas.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 2.57,
+          "text": "All About Orcas"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.1551261,
+            "y": 0.7510417,
+            "w": 0.5899087,
+            "h": 0.1107639
+          },
+          "audio": "library/audio/3002e92cfc498c827ec4ae2d9dbb9701b2e7211b2dc343a4b2e65de205aa1d6c.mp3",
+          "audioName": "All About Orcas.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 8.1,
+          "end": 13.83,
+          "text": "Focus Question What makes orcas interesting animals?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-all-about-orcas-8208c576/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-all-about-orcas-8208c576/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.8086806,
+            "w": 0.5442834,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/3002e92cfc498c827ec4ae2d9dbb9701b2e7211b2dc343a4b2e65de205aa1d6c.mp3",
+          "audioName": "All About Orcas.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 13.83,
+          "end": 19.26,
+          "text": "Orcas are mammals. Orcas are big dolphins."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-all-about-orcas-8208c576/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8086806,
+            "w": 0.5550188,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/3002e92cfc498c827ec4ae2d9dbb9701b2e7211b2dc343a4b2e65de205aa1d6c.mp3",
+          "audioName": "All About Orcas.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 19.26,
+          "end": 26.72,
+          "text": "Orcas live in the ocean. Orcas are big dolphins."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-all-about-orcas-8208c576/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.8086806,
+            "w": 0.5442834,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/3002e92cfc498c827ec4ae2d9dbb9701b2e7211b2dc343a4b2e65de205aa1d6c.mp3",
+          "audioName": "All About Orcas.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 26.72,
+          "end": 32.87,
+          "text": "Orcas breathe air. Orcas are big dolphins."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-all-about-orcas-8208c576/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8086806,
+            "w": 0.6328502,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/3002e92cfc498c827ec4ae2d9dbb9701b2e7211b2dc343a4b2e65de205aa1d6c.mp3",
+          "audioName": "All About Orcas.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 32.87,
+          "end": 39.82,
+          "text": "Orcas are black and white. Orcas are big dolphins."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-all-about-orcas-8208c576/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.8083333,
+            "w": 0.7198068,
+            "h": 0.0829861
+          },
+          "audio": "library/audio/3002e92cfc498c827ec4ae2d9dbb9701b2e7211b2dc343a4b2e65de205aa1d6c.mp3",
+          "audioName": "All About Orcas.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 39.82,
+          "end": 46.61,
+          "text": "Orcas are called \"killer whales.\" Orcas are strong hunters."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-all-about-orcas-8208c576/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8086806,
+            "w": 0.6001074,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/3002e92cfc498c827ec4ae2d9dbb9701b2e7211b2dc343a4b2e65de205aa1d6c.mp3",
+          "audioName": "All About Orcas.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 46.61,
+          "end": 53.45,
+          "text": "Orcas hunt in packs. Orcas are strong hunters."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-all-about-orcas-8208c576/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.8086806,
+            "w": 0.6001074,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/3002e92cfc498c827ec4ae2d9dbb9701b2e7211b2dc343a4b2e65de205aa1d6c.mp3",
+          "audioName": "All About Orcas.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 53.45,
+          "end": 59.84,
+          "text": "Orcas have sharp teeth. Orcas are strong hunters."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-all-about-orcas-8208c576/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8086806,
+            "w": 0.6001074,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/3002e92cfc498c827ec4ae2d9dbb9701b2e7211b2dc343a4b2e65de205aa1d6c.mp3",
+          "audioName": "All About Orcas.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 59.84,
+          "end": 66.53,
+          "text": "Orcas eat other animals. Orcas are strong hunters."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-all-about-orcas-8208c576/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.8086806,
+            "w": 0.6001074,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/3002e92cfc498c827ec4ae2d9dbb9701b2e7211b2dc343a4b2e65de205aa1d6c.mp3",
+          "audioName": "All About Orcas.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 66.53,
+          "end": 73.28,
+          "text": "Orcas have big fins. Orcas are strong hunters."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-all-about-orcas-8208c576/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.7597222,
+            "w": 0.6006441,
+            "h": 0.1315972
+          },
+          "audio": "library/audio/3002e92cfc498c827ec4ae2d9dbb9701b2e7211b2dc343a4b2e65de205aa1d6c.mp3",
+          "audioName": "All About Orcas.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 73.28,
+          "end": 80.98,
+          "text": "Orcas are called \"wolves of the sea.\" Orcas are strong hunters."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-all-about-orcas-8208c576/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.1674718,
+            "y": 0.3086806,
+            "w": 0.5582394,
+            "h": 0.3954861
+          },
+          "audio": "library/audio/3002e92cfc498c827ec4ae2d9dbb9701b2e7211b2dc343a4b2e65de205aa1d6c.mp3",
+          "audioName": "All About Orcas.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 80.98,
+          "end": 109.94,
+          "text": "All About Orcas Word C\"nt'$84 Connections Writing and Art Why do you think orcas are called \"wolves of the sea\"? Draw a picture and write about it. Science Make a poster about orcas. Include at least three facts and a picture. -—kGding A-z"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/3002e92cfc498c827ec4ae2d9dbb9701b2e7211b2dc343a4b2e65de205aa1d6c.mp3",
+  "fullAudioName": "All About Orcas.mp3",
+  "cover": "library/books/e-all-about-orcas-8208c576/cover.webp"
+}

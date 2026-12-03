@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "id": "e-all-kinds-of-farms-e746527f",
+  "title": "All Kinds of Farms",
+  "level": "E",
+  "revision": "8e30aceb825491d9c1f4b23014efc4e618e7089f90ce1bd22d02d4a5203b2b25",
+  "source": "E.PDF/All Kinds of Farms.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-all-kinds-of-farms-e746527f/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.18012,
+            "y": 0.1357448,
+            "w": 0.0262311,
+            "h": 0.0169687
+          },
+          "audio": "library/audio/f306809f96e8d670b26e749d8d0af0f05ffd7ea6e85eb878352b606d6ed30a94.mp3",
+          "audioName": "raz_allkindsfarms_le13_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-all-kinds-of-farms-e746527f/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.1871151,
+            "y": 0.0701354,
+            "w": 0.0279799,
+            "h": 0.0147083
+          },
+          "audio": "library/audio/f306809f96e8d670b26e749d8d0af0f05ffd7ea6e85eb878352b606d6ed30a94.mp3",
+          "audioName": "raz_allkindsfarms_le13_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-all-kinds-of-farms-e746527f/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-all-kinds-of-farms-e746527f/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.6277979,
+            "y": 0.8484125,
+            "w": 0.0279799,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/19773a5c4b1204880d63376b9668bd1c1f9c4e06b63854edac7d5d655497bf60.mp3",
+          "audioName": "raz_allkindsfarms_le13_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-all-kinds-of-farms-e746527f/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.7082399,
+            "y": 0.839363,
+            "w": 0.0314775,
+            "h": 0.0169682
+          },
+          "audio": "library/audio/11517d7072cf90b805ad4fa17a188d346c7f4b009a483e73f4ee632090fc9837.mp3",
+          "audioName": "raz_allkindsfarms_le13_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-all-kinds-of-farms-e746527f/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.4424316,
+            "y": 0.8472812,
+            "w": 0.0279799,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/15f15cc0b8f49de0aab0d5c7e847043654fdbd379083454b3f2bce0e3a3cf9d2.mp3",
+          "audioName": "raz_allkindsfarms_le13_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-all-kinds-of-farms-e746527f/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.4039589,
+            "y": 0.84615,
+            "w": 0.0262311,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/7d19644256dcc96accd7d463797f7cfc5c85e3390ec942e873969b3660bba12e.mp3",
+          "audioName": "raz_allkindsfarms_le13_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-all-kinds-of-farms-e746527f/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.6610242,
+            "y": 0.8495438,
+            "w": 0.0262311,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/1ee1eb320638b593c8c200573cfb43fe82725add5f3c0369dd571fbc51fc8947.mp3",
+          "audioName": "raz_allkindsfarms_le13_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-all-kinds-of-farms-e746527f/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.5823309,
+            "y": 0.8472812,
+            "w": 0.0227335,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/46213d2addd9b2cbd05988109f7f6042fea90da695cd19317fdff36fd6b85371.mp3",
+          "audioName": "raz_allkindsfarms_le13_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-all-kinds-of-farms-e746527f/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.3217681,
+            "y": 0.8518062,
+            "w": 0.0279799,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/6112b08f6e6ecb3a6ca8d68290c98192ddc1d0f999ed5f4d2a9099a4a8aa0820.mp3",
+          "audioName": "raz_allkindsfarms_le13_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-all-kinds-of-farms-e746527f/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.7537077,
+            "y": 0.8438875,
+            "w": 0.0279799,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/b38c5a52ff22a87d6c08257188366cb7677673257924c897bba3460c1cfff5cb.mp3",
+          "audioName": "raz_allkindsfarms_le13_p11_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-all-kinds-of-farms-e746527f/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.8219082,
+            "y": 0.839363,
+            "w": 0.0297262,
+            "h": 0.0214927
+          },
+          "audio": "library/audio/b5a66fafdeded390a1f738a8f6181123341c0102d3d939cfe9fb2584d4c0dbe8.mp3",
+          "audioName": "raz_allkindsfarms_le13_p12_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-all-kinds-of-farms-e746527f/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/be8be23b3bab2ec1aa28015427d9d892490144286392ab0ab4b9f8f3f2637554.mp3",
+  "fullAudioName": "All Kinds of Farms.mp3",
+  "cover": "library/books/e-all-kinds-of-farms-e746527f/cover.webp"
+}

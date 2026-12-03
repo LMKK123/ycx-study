@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "e-maddy-loves-to-march-145aa4e2",
+  "title": "Maddy Loves to March",
+  "level": "E",
+  "revision": "dccb0fc59b1b4114175d63a0f427d926f78caa61fc9b569119f13eb946d25351",
+  "source": "E.PDF/Maddy Loves to March.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-maddy-loves-to-march-145aa4e2/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.2363562,
+            "y": 0.2013559,
+            "w": 0.0124396,
+            "h": 0.0158366
+          },
+          "audio": "library/audio/ff78fe00797508e99b5421f19299c8ba88c4eb222217be21f68403cb4cde93b8.mp3",
+          "audioName": "raz_maddylovestomarch_le15_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-maddy-loves-to-march-145aa4e2/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.2356245,
+            "y": 0.1108615,
+            "w": 0.0139031,
+            "h": 0.0180998
+          },
+          "audio": "library/audio/ff78fe00797508e99b5421f19299c8ba88c4eb222217be21f68403cb4cde93b8.mp3",
+          "audioName": "raz_maddylovestomarch_le15_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-maddy-loves-to-march-145aa4e2/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.0870786,
+            "y": 0.7024823,
+            "w": 0.0131714,
+            "h": 0.0203623
+          },
+          "audio": "library/audio/4c723158cee46400ae1798073567cea228d3a7fb720d79b8466f54273fb796eb.mp3",
+          "audioName": "raz_maddylovestomarch_le15_p3_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-maddy-loves-to-march-145aa4e2/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1265932,
+            "y": 0.7217134,
+            "w": 0.0146349,
+            "h": 0.0192303
+          },
+          "audio": "library/audio/4ace3d0610446d88d5e75f155fe89f65067c0e0afa8951ac0e9e4ba900846e4b.mp3",
+          "audioName": "raz_maddylovestomarch_le15_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-maddy-loves-to-march-145aa4e2/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.0929328,
+            "y": 0.7115322,
+            "w": 0.0139031,
+            "h": 0.0203615
+          },
+          "audio": "library/audio/5dd9586e679398c2aa7b0a62edf9c8817a374354a739b147a5a48794b9bc0b8c.mp3",
+          "audioName": "raz_maddylovestomarch_le15_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-maddy-loves-to-march-145aa4e2/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1258615,
+            "y": 0.7205821,
+            "w": 0.0146349,
+            "h": 0.022624
+          },
+          "audio": "library/audio/3804ca25109195112b9334fba47d6e2feddc4b48182c04756deff20fc19c3b38.mp3",
+          "audioName": "raz_maddylovestomarch_le15_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-maddy-loves-to-march-145aa4e2/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.0878104,
+            "y": 0.7024823,
+            "w": 0.0146349,
+            "h": 0.0214936
+          },
+          "audio": "library/audio/1932f55222a67908bad55b28ec32e208b0923881c727afe9f16bde3d818fb819.mp3",
+          "audioName": "raz_maddylovestomarch_le15_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-maddy-loves-to-march-145aa4e2/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1265932,
+            "y": 0.7262383,
+            "w": 0.0146349,
+            "h": 0.022624
+          },
+          "audio": "library/audio/0b5875b866119338e349ffdf3abd9e0fe26a4be5e6aa1cbd97b2bb9feea44b70.mp3",
+          "audioName": "raz_maddylovestomarch_le15_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-maddy-loves-to-march-145aa4e2/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.089274,
+            "y": 0.632347,
+            "w": 0.0139031,
+            "h": 0.0192311
+          },
+          "audio": "library/audio/6150adc8d6067f05646326e47562a751adc87cc25b6a69ffb0c5b5cb15c818bf.mp3",
+          "audioName": "raz_maddylovestomarch_le15_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-maddy-loves-to-march-145aa4e2/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1185438,
+            "y": 0.7318937,
+            "w": 0.0146354,
+            "h": 0.0203623
+          },
+          "audio": "library/audio/8b9f2fb6d7365582316b5cd06a6fd0629da2ed265e4eea8ef155ea1ab6750d53.mp3",
+          "audioName": "raz_maddylovestomarch_le15_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-maddy-loves-to-march-145aa4e2/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.082688,
+            "y": 0.7036135,
+            "w": 0.0139031,
+            "h": 0.0214936
+          },
+          "audio": "library/audio/297dd309900550d5ec91c239190cadc586a2996d524cd0f991c22121c0943f19.mp3",
+          "audioName": "raz_maddylovestomarch_le15_p11_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-maddy-loves-to-march-145aa4e2/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.1280568,
+            "y": 0.7239758,
+            "w": 0.0146349,
+            "h": 0.022624
+          },
+          "audio": "library/audio/ee0821cc838762602e2bdc73c979c64959d4c0fd23a22acb1c9c27c78bd9b869.mp3",
+          "audioName": "raz_maddylovestomarch_le15_p12_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-maddy-loves-to-march-145aa4e2/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/357c66a55a47bbea6d45644a5668eefa2f7d15c3098ec2024b191050d736408b.mp3",
+  "fullAudioName": "Maddy Loves to March.mp3",
+  "cover": "library/books/e-maddy-loves-to-march-145aa4e2/cover.webp"
+}

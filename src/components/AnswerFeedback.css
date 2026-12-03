@@ -1,0 +1,49 @@
+.answer-feedback-controls { display: flex; align-items: center; gap: 10px; }
+button.answer-feedback-toggle {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid #dce9dd;
+  border-radius: 50%;
+  background: #f1f8f0;
+  font-size: 17px;
+  line-height: 1;
+  cursor: pointer;
+}
+button.answer-feedback-toggle:focus-visible { outline: 2px solid #36834e; outline-offset: 3px; }
+.answer-feedback-anchor { position: relative; }
+.correct-answer-pop {
+  position: absolute;
+  top: -12px;
+  right: 12px;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  color: #277844;
+  background: #e4f6e8;
+  box-shadow: 0 2px 10px #36834e20;
+  font-size: 21px;
+  font-weight: 700;
+  pointer-events: none;
+  user-select: none;
+  animation: correct-answer-pop 550ms ease-out both;
+}
+@keyframes correct-answer-pop {
+  0% { opacity: 0; transform: translateY(4px) scale(.6); }
+  25% { opacity: 1; transform: translateY(0) scale(1.08); }
+  65% { opacity: 1; transform: translateY(-4px) scale(1); }
+  100% { opacity: 0; transform: translateY(-14px) scale(.95); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .correct-answer-pop { animation-name: correct-answer-fade; }
+}
+@keyframes correct-answer-fade {
+  0%, 70% { opacity: 1; }
+  100% { opacity: 0; }
+}

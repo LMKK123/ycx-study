@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "bookId": "e-a-week-with-grandpa-a698a225",
+  "title": "A Week with Grandpa",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-a-week-with-grandpa-a698a225/pages/001.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p001-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1500094,
+            "y": 0.1877778,
+            "w": 0.0139031,
+            "h": 0.021496
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-a-week-with-grandpa-a698a225/pages/002.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p002-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1522047,
+            "y": 0.1119887,
+            "w": 0.0131714,
+            "h": 0.0192351
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p003",
+      "imagePath": "public/raz-reader/library/books/e-a-week-with-grandpa-a698a225/pages/003.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p003-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1243979,
+            "y": 0.7262383,
+            "w": 0.0139031,
+            "h": 0.0203615
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-a-week-with-grandpa-a698a225/pages/004.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p004-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1287885,
+            "y": 0.7273688,
+            "w": 0.0139031,
+            "h": 0.0203623
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-a-week-with-grandpa-a698a225/pages/005.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p005-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1243979,
+            "y": 0.7251071,
+            "w": 0.0139031,
+            "h": 0.0214928
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-a-week-with-grandpa-a698a225/pages/006.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p006-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309839,
+            "y": 0.7296312,
+            "w": 0.0146349,
+            "h": 0.0226248
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-a-week-with-grandpa-a698a225/pages/007.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p007-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1243979,
+            "y": 0.7239758,
+            "w": 0.0139031,
+            "h": 0.022624
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-a-week-with-grandpa-a698a225/pages/008.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p008-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1302521,
+            "y": 0.7262383,
+            "w": 0.0146349,
+            "h": 0.022624
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-a-week-with-grandpa-a698a225/pages/009.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p009-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1222026,
+            "y": 0.6413969,
+            "w": 0.0139036,
+            "h": 0.022624
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-a-week-with-grandpa-a698a225/pages/010.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p010-a001",
+          "english": "",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1339109,
+            "y": 0.6391345,
+            "w": 0.0153667,
+            "h": 0.0226248
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

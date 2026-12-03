@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "bookId": "e-ava-is-a-vegan-13508f9c",
+  "title": "Ava Is a Vegan",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-ava-is-a-vegan-13508f9c/pages/001.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "Ava Is a Vegan",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.18,
+            "y": 0.16,
+            "w": 0.65,
+            "h": 0.16
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-ava-is-a-vegan-13508f9c/pages/002.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "Ava Is a Vegan",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1864583,
+            "y": 0.1207729,
+            "w": 0.6166667,
+            "h": 0.1449275
+          },
+          "chunks": []
+        },
+        {
+          "hotspotId": "p002-aligned-03",
+          "english": "Focus Question What does it mean to be a vegan?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2663194,
+            "y": 0.7707998,
+            "w": 0.4538194,
+            "h": 0.115942
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-ava-is-a-vegan-13508f9c/pages/004.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "Ava and I eat fruits, vegetables, and grains.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1430556,
+            "y": 0.8105207,
+            "w": 0.6659722,
+            "h": 0.0515298
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-ava-is-a-vegan-13508f9c/pages/005.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "I also eat meat, dairy, and eggs.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1513889,
+            "y": 0.8110574,
+            "w": 0.4920139,
+            "h": 0.0515298
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-ava-is-a-vegan-13508f9c/pages/006.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "Ava does not eat meat, dairy, and eggs.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1430556,
+            "y": 0.8110574,
+            "w": 0.6090278,
+            "h": 0.0515298
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-ava-is-a-vegan-13508f9c/pages/007.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "Ava is a vegan. Vegans do not eat food made from animals.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1510417,
+            "y": 0.7353731,
+            "w": 0.6732639,
+            "h": 0.1266774
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-ava-is-a-vegan-13508f9c/pages/008.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "Ava and I like many of the same foods. We like some of them made different ways.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1430556,
+            "y": 0.7348363,
+            "w": 0.65625,
+            "h": 0.1277509
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-ava-is-a-vegan-13508f9c/pages/009.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "Ava and I like fried rice.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1510417,
+            "y": 0.8105207,
+            "w": 0.3659722,
+            "h": 0.0391841
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-ava-is-a-vegan-13508f9c/pages/010.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "Ava likes tofu in hers. I like chicken and egg in mine.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1430556,
+            "y": 0.7348363,
+            "w": 0.4618056,
+            "h": 0.1272142
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-ava-is-a-vegan-13508f9c/pages/011.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "Ava and I like burgers. IO",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1590278,
+            "y": 0.8174987,
+            "w": 0.3454861,
+            "h": 0.0499195
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-ava-is-a-vegan-13508f9c/pages/012.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "Ava likes hers made of black beans. I like mine made of ground beef.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.084375,
+            "y": 0.7348363,
+            "w": 0.5427083,
+            "h": 0.1272142
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p013",
+      "imagePath": "public/raz-reader/library/books/e-ava-is-a-vegan-13508f9c/pages/013.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p013-aligned-13",
+          "english": "Ava and I like oatmeal. We both like peanut butter and bananas in it!",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.0920139,
+            "y": 0.7353731,
+            "w": 0.6892361,
+            "h": 0.1272142
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p014",
+      "imagePath": "public/raz-reader/library/books/e-ava-is-a-vegan-13508f9c/pages/014.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p014-aligned-14",
+          "english": "Ava Is a Vegan Connections Writing and Art What is your favorite food to eat? Draw a picture and write about whether the food is likely to be Ava's favorite too and why or why not. Health What are the five food groups? Name a food from each food group. Discuss with a partner which foods fit a vegan diet. RGding A-Z",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.0857639,
+            "y": 0.2345679,
+            "w": 0.6961806,
+            "h": 0.5158347
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

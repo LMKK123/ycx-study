@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "e-let-s-make-lemonade-7d10e27e",
+  "title": "Let's Make Lemonade",
+  "level": "E",
+  "revision": "c885eeb81c8a1007fb62ef0f2a83b0caa7192a792d94842c8aecb59067a17473",
+  "source": "E.PDF/Let's Make Lemonade.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-let-s-make-lemonade-7d10e27e/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1608841,
+            "y": 0.0984167,
+            "w": 0.0297287,
+            "h": 0.0192292
+          },
+          "audio": "library/audio/117733d8fe1b55e68e00f5d7a5f989439c287b383616bd78868b03996db01f9d.mp3",
+          "audioName": "raz_makelemonade_le33_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-let-s-make-lemonade-7d10e27e/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.1398994,
+            "y": 0.0622188,
+            "w": 0.0314775,
+            "h": 0.0192292
+          },
+          "audio": "library/audio/117733d8fe1b55e68e00f5d7a5f989439c287b383616bd78868b03996db01f9d.mp3",
+          "audioName": "raz_makelemonade_le33_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-let-s-make-lemonade-7d10e27e/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.125909,
+            "y": 0.7816708,
+            "w": 0.0297287,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/c34b69a0c3728c72bdae0327d167cadda63085e493c6fbf8fd76b3e9b62d46f0.mp3",
+          "audioName": "raz_makelemonade_le33_p3_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-let-s-make-lemonade-7d10e27e/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1451457,
+            "y": 0.7794083,
+            "w": 0.0314775,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/92d621a17a0e05c8fcd99ed59577d34f3c55c59d5c5736532b213b7e08065337.mp3",
+          "audioName": "raz_makelemonade_le33_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-let-s-make-lemonade-7d10e27e/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.134653,
+            "y": 0.7828021,
+            "w": 0.034975,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/efed96a479dc7f3783aeecc3c0c61dc47aef5ac443d63bfd9ad6d9ae21ea1fad.mp3",
+          "audioName": "raz_makelemonade_le33_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-let-s-make-lemonade-7d10e27e/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1468945,
+            "y": 0.7828021,
+            "w": 0.0279799,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/ed3dc4548b77c1cf7dfb3f87ca693479bf86959668ec5de385a68582a4226179.mp3",
+          "audioName": "raz_makelemonade_le33_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-let-s-make-lemonade-7d10e27e/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1381506,
+            "y": 0.7828021,
+            "w": 0.0279799,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/178d2e0c1e9282ac09ee3a5258ceba4266dfee730a37344f023f0145bcedcd2d.mp3",
+          "audioName": "raz_makelemonade_le33_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-let-s-make-lemonade-7d10e27e/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1468945,
+            "y": 0.7828021,
+            "w": 0.0297287,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/f440920f304f4b25cf91090ac2f98e88eec32e7d9ad12f43b468e13e454fe65f.mp3",
+          "audioName": "raz_makelemonade_le33_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-let-s-make-lemonade-7d10e27e/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1398994,
+            "y": 0.7828021,
+            "w": 0.0279799,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/c3874d60d38f80ddccb8cdcd340607c0ffe3d67c052f39c38439b91ff927219b.mp3",
+          "audioName": "raz_makelemonade_le33_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-let-s-make-lemonade-7d10e27e/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1486433,
+            "y": 0.7816708,
+            "w": 0.0297287,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/99339314d87d805152a636184bace302c3a2c57ea2687850700cf9959068fd64.mp3",
+          "audioName": "raz_makelemonade_le33_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-let-s-make-lemonade-7d10e27e/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.1398994,
+            "y": 0.7839333,
+            "w": 0.0279799,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/4c57afc65316feffc3e9203a931f4b6cd79302474054566b37f00a5ad71913b4.mp3",
+          "audioName": "raz_makelemonade_le33_p11_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-let-s-make-lemonade-7d10e27e/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.1468945,
+            "y": 0.7805396,
+            "w": 0.0279799,
+            "h": 0.020362
+          },
+          "audio": "library/audio/ca17853c9c36aa0b4d16b0a75377fae046258c0adcb1553fdd838abebc483677.mp3",
+          "audioName": "raz_makelemonade_le33_p12_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-let-s-make-lemonade-7d10e27e/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/5aa420ac9d3344e39f7750104e56df4bd9dd4f3d9b7995e41ae48134d5738211.mp3",
+  "fullAudioName": "Let's Make Lemonade.mp3",
+  "cover": "library/books/e-let-s-make-lemonade-7d10e27e/cover.webp"
+}

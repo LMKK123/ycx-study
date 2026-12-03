@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "bookId": "e-class-pets-45afef3f",
+  "title": "Class Pets",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-class-pets-45afef3f/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "Class Pets",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2,
+            "y": 0.11,
+            "w": 0.6,
+            "h": 0.075
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-class-pets-45afef3f/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "Class Pets",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2066559,
+            "y": 0.0621528,
+            "w": 0.5743425,
+            "h": 0.0652778
+          },
+          "chunks": []
+        },
+        {
+          "hotspotId": "p002-aligned-03",
+          "english": "Focus Question What do class pets need?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2351047,
+            "y": 0.7902778,
+            "w": 0.5163714,
+            "h": 0.0788194
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-class-pets-45afef3f/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "Our classes have class pets. We help teachers take care of them.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.7597222,
+            "w": 0.6521739,
+            "h": 0.1232639
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-class-pets-45afef3f/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "Our class pet is a rabbit. We watch it eat.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.8086806,
+            "w": 0.5705851,
+            "h": 0.0743056
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-class-pets-45afef3f/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "Our class pet is a hamster. pet its fur.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1315083,
+            "y": 0.8086806,
+            "w": 0.6146001,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-class-pets-45afef3f/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "Our class pet is a lizard. We keep it warm.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.8086806,
+            "w": 0.5566291,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-class-pets-45afef3f/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "Our class pet is a fish. We see it swim.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.8086806,
+            "w": 0.5099302,
+            "h": 0.0746528
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-class-pets-45afef3f/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "Our class pet is a snake. We clean its cage.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.8086806,
+            "w": 0.5636071,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-class-pets-45afef3f/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "Our class pet is a turtle. We play with it.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.8086806,
+            "w": 0.5555556,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-class-pets-45afef3f/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "Our class pet is a guinea pig. We hear it squeak.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.8086806,
+            "w": 0.682233,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-class-pets-45afef3f/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "Do you know what all class pets need?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1320451,
+            "y": 0.809375,
+            "w": 0.626409,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p013",
+      "imagePath": "public/raz-reader/library/books/e-class-pets-45afef3f/pages/013.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p013-aligned-13",
+          "english": "o All class pets need love!",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.8583333,
+            "w": 0.5528717,
+            "h": 0.0329861
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p014",
+      "imagePath": "public/raz-reader/library/books/e-class-pets-45afef3f/pages/014.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p014-aligned-14",
+          "english": "Class Pets Connections Writing Write a letter telling your teacher why your class should or should not have a class pet. Science and Art Draw a picture of a class pet and list three ways a class can care for it. A-z",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1674718,
+            "y": 0.3086806,
+            "w": 0.6763285,
+            "h": 0.3489583
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

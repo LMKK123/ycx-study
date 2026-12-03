@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-sew-who-c529ef3e",
+  "title": "Sew Who",
+  "level": "E",
+  "revision": "ab43a50792d58fd9f281be3eb4158dbcb78fe787b4560d6847f4e15acdcc2624",
+  "imageRevision": "aab85cb74854dcf365918ed02bb8acd74a10bf09737449ab4e4d3a9b316c51d3",
+  "source": "Sew Who.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-sew-who-c529ef3e/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.3003472,
+            "y": 0.1830381,
+            "w": 0.3916667,
+            "h": 0.1003757
+          },
+          "audio": "library/audio/6deb609dc707d1c2879769d547edec14bb9561b762b4c936f3c43c90f0b8d2f9.mp3",
+          "audioName": "Sew Who.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 1.09,
+          "text": "Sew Who"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-sew-who-c529ef3e/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.2986111,
+            "y": 0.0885668,
+            "w": 0.3934028,
+            "h": 0.099839
+          },
+          "audio": "library/audio/6deb609dc707d1c2879769d547edec14bb9561b762b4c936f3c43c90f0b8d2f9.mp3",
+          "audioName": "Sew Who.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 1.09,
+          "text": "Sew Who"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.2434028,
+            "y": 0.7670424,
+            "w": 0.5010417,
+            "h": 0.1213097
+          },
+          "audio": "library/audio/6deb609dc707d1c2879769d547edec14bb9561b762b4c936f3c43c90f0b8d2f9.mp3",
+          "audioName": "Sew Who.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 9.14,
+          "end": 14.6,
+          "text": "Focus Question What are the steps for sewing an owl?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-sew-who-c529ef3e/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-sew-who-c529ef3e/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1430556,
+            "y": 0.7342995,
+            "w": 0.5684028,
+            "h": 0.1282877
+          },
+          "audio": "library/audio/6deb609dc707d1c2879769d547edec14bb9561b762b4c936f3c43c90f0b8d2f9.mp3",
+          "audioName": "Sew Who.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 14.6,
+          "end": 22.32,
+          "text": "Are you ready to make an owl? Here is what you need to get started."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-sew-who-c529ef3e/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1517361,
+            "y": 0.8105207,
+            "w": 0.5729167,
+            "h": 0.0520666
+          },
+          "audio": "library/audio/6deb609dc707d1c2879769d547edec14bb9561b762b4c936f3c43c90f0b8d2f9.mp3",
+          "audioName": "Sew Who.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 22.32,
+          "end": 25.92,
+          "text": "Cut two body shapes from brown felt."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-sew-who-c529ef3e/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.14375,
+            "y": 0.7342995,
+            "w": 0.7041667,
+            "h": 0.1277509
+          },
+          "audio": "library/audio/6deb609dc707d1c2879769d547edec14bb9561b762b4c936f3c43c90f0b8d2f9.mp3",
+          "audioName": "Sew Who.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 25.92,
+          "end": 37.02,
+          "text": "Cut two eyes and one belly from white felt. Cut two wings and one beak from orange felt."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-sew-who-c529ef3e/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1513889,
+            "y": 0.7348363,
+            "w": 0.6097222,
+            "h": 0.1277509
+          },
+          "audio": "library/audio/6deb609dc707d1c2879769d547edec14bb9561b762b4c936f3c43c90f0b8d2f9.mp3",
+          "audioName": "Sew Who.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 37.02,
+          "end": 43.63,
+          "text": "Pin the eyes on one of the body shapes. Sew them in place."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-sew-who-c529ef3e/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.14375,
+            "y": 0.7353731,
+            "w": 0.4336806,
+            "h": 0.1272142
+          },
+          "audio": "library/audio/6deb609dc707d1c2879769d547edec14bb9561b762b4c936f3c43c90f0b8d2f9.mp3",
+          "audioName": "Sew Who.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 43.63,
+          "end": 49.56,
+          "text": "Pin the beak under the eyes. Sew it in place."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-sew-who-c529ef3e/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1513889,
+            "y": 0.7353731,
+            "w": 0.4361111,
+            "h": 0.1272142
+          },
+          "audio": "library/audio/6deb609dc707d1c2879769d547edec14bb9561b762b4c936f3c43c90f0b8d2f9.mp3",
+          "audioName": "Sew Who.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 49.56,
+          "end": 55.21,
+          "text": "Pin the belly under the beak. Sew it in place."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-sew-who-c529ef3e/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1440972,
+            "y": 0.8115942,
+            "w": 0.5555556,
+            "h": 0.050993
+          },
+          "audio": "library/audio/6deb609dc707d1c2879769d547edec14bb9561b762b4c936f3c43c90f0b8d2f9.mp3",
+          "audioName": "Sew Who.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 55.21,
+          "end": 58.99,
+          "text": "Pin the wings and sew them in place."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-sew-who-c529ef3e/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1517361,
+            "y": 0.6596887,
+            "w": 0.5065972,
+            "h": 0.2023618
+          },
+          "audio": "library/audio/6deb609dc707d1c2879769d547edec14bb9561b762b4c936f3c43c90f0b8d2f9.mp3",
+          "audioName": "Sew Who.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 58.99,
+          "end": 67.25,
+          "text": "Pin and sew the two body shapes almost together. Place stuffing inside. IO"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-sew-who-c529ef3e/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.14375,
+            "y": 0.8105207,
+            "w": 0.7104167,
+            "h": 0.0520666
+          },
+          "audio": "library/audio/6deb609dc707d1c2879769d547edec14bb9561b762b4c936f3c43c90f0b8d2f9.mp3",
+          "audioName": "Sew Who.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 67.25,
+          "end": 72.42,
+          "text": "Sew the two body shapes all the way together."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-sew-who-c529ef3e/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.1517361,
+            "y": 0.8105207,
+            "w": 0.459375,
+            "h": 0.0520666
+          },
+          "audio": "library/audio/6deb609dc707d1c2879769d547edec14bb9561b762b4c936f3c43c90f0b8d2f9.mp3",
+          "audioName": "Sew Who.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 72.42,
+          "end": 75.56,
+          "text": "Use markers to finish your owl."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-sew-who-c529ef3e/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.0857639,
+            "y": 0.3075684,
+            "w": 0.7024306,
+            "h": 0.4294149
+          },
+          "audio": "library/audio/6deb609dc707d1c2879769d547edec14bb9561b762b4c936f3c43c90f0b8d2f9.mp3",
+          "audioName": "Sew Who.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 75.56,
+          "end": 99.88,
+          "text": "sew Who? Connections Writing and Art What is another animal you could sew? Draw a picture and write about the steps for making it. Science What do you know about owls? Share your ideas with a partner."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/6deb609dc707d1c2879769d547edec14bb9561b762b4c936f3c43c90f0b8d2f9.mp3",
+  "fullAudioName": "Sew Who.mp3",
+  "cover": "library/books/e-sew-who-c529ef3e/cover.webp"
+}

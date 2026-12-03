@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 1,
+  "id": "e-country-animals-9947a620",
+  "title": "Country Animals",
+  "level": "E",
+  "revision": "88292cd24f2f0869b95b3f2b84a563362dc744ae4173db9864fa27a3b770506c",
+  "source": "E.PDF/Country Animals.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-country-animals-9947a620/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1958591,
+            "y": 0.1402708,
+            "w": 0.0314775,
+            "h": 0.0192292
+          },
+          "audio": "library/audio/ea475144e860a031a9fcb22ac5547297b5f2dee1c511028e1dd8a12d16f585a0.mp3",
+          "audioName": "raz_countryanimals_le24_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-country-animals-9947a620/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.1888639,
+            "y": 0.0825781,
+            "w": 0.0314775,
+            "h": 0.018099
+          },
+          "audio": "library/audio/ea475144e860a031a9fcb22ac5547297b5f2dee1c511028e1dd8a12d16f585a0.mp3",
+          "audioName": "raz_countryanimals_le24_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-country-animals-9947a620/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.5176272,
+            "y": 0.850675,
+            "w": 0.0314775,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/1ad7c4a2c2cc6c757e5e43794049d5519efde50f9766a5043bdb6809b9c09d7a.mp3",
+          "audioName": "raz_countryanimals_le24_p3_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-country-animals-9947a620/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.7554557,
+            "y": 0.84615,
+            "w": 0.0314775,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/e9c233ee7e387ea687099085bb89de9cf8c16c37e85023867083c1ed1d9072a8.mp3",
+          "audioName": "raz_countryanimals_le24_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-country-animals-9947a620/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.7292246,
+            "y": 0.850675,
+            "w": 0.0297287,
+            "h": 0.020362
+          },
+          "audio": "library/audio/6ec9fbbff15a6577998e131633fabd70e5eb0d8a318df650711d5e5efe23369d.mp3",
+          "audioName": "raz_countryanimals_le24_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-country-animals-9947a620/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.7449638,
+            "y": 0.850675,
+            "w": 0.0332262,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/96ece87dc213aa6e3fd7d2849b8d7f5c7311f9c2acd0079d3b2b818c4cf1ee16.mp3",
+          "audioName": "raz_countryanimals_le24_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-country-animals-9947a620/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.5875773,
+            "y": 0.8484125,
+            "w": 0.0297279,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/332845cae562581cb73e619a23ed7359b6221c0b8ef444b6f40b3b79d4e0e747.mp3",
+          "audioName": "raz_countryanimals_le24_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-country-animals-9947a620/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.8323994,
+            "y": 0.8427563,
+            "w": 0.0332287,
+            "h": 0.020362
+          },
+          "audio": "library/audio/86c84ceae6d102fbb6293d57fafd7ef157e1cad92f98c3c37396256d7763f3f8.mp3",
+          "audioName": "raz_countryanimals_le24_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-country-animals-9947a620/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.7711948,
+            "y": 0.8495438,
+            "w": 0.0297287,
+            "h": 0.015837
+          },
+          "audio": "library/audio/f47024a3f1351d9e9f6f2dbc43dd8bdc306307bddd9b347b91694f4fb9049b8f.mp3",
+          "audioName": "raz_countryanimals_le24_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-country-animals-9947a620/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.7764412,
+            "y": 0.8484125,
+            "w": 0.0297262,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/b1f07cfea21f2e8e63d443ad1bf57d11ed9c4021a775eb4dc248065a8a9f8d79.mp3",
+          "audioName": "raz_countryanimals_le24_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-country-animals-9947a620/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.7834356,
+            "y": 0.8495438,
+            "w": 0.033223,
+            "h": 0.020362
+          },
+          "audio": "library/audio/4d8d4465ecc9f5f1bdc5a1f99a1455613938d10d51bd6524ea8da79a38af0d4b.mp3",
+          "audioName": "raz_countryanimals_le24_p11_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-country-animals-9947a620/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.4494267,
+            "y": 0.8529375,
+            "w": 0.0332254,
+            "h": 0.0214932
+          },
+          "audio": "library/audio/743a6f9f031db39f0ce23f34dc775558ab61040cc79fec5a84f6647659c3142f.mp3",
+          "audioName": "raz_countryanimals_le24_p12_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-country-animals-9947a620/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [
+        {
+          "type": "unsupported-swf",
+          "pdfPage": 13,
+          "annotation": 0,
+          "assets": [
+            "rk_000531_listen.swf"
+          ]
+        }
+      ],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [
+    {
+      "type": "unsupported-swf",
+      "pdfPage": 13,
+      "annotation": 0,
+      "assets": [
+        "rk_000531_listen.swf"
+      ]
+    }
+  ],
+  "fullAudio": "library/audio/a93bb0732d40fedae180b082501f0a1380fc6668745065a8bc8943d179acdedc.mp3",
+  "fullAudioName": "Country Animals.mp3",
+  "cover": "library/books/e-country-animals-9947a620/cover.webp"
+}

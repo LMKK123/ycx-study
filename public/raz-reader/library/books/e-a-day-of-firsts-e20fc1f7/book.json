@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "id": "e-a-day-of-firsts-e20fc1f7",
+  "title": "A Day of Firsts",
+  "level": "E",
+  "revision": "ab533a10e4bba0e928b2d47b362363b5709a7f8539b28d7c8fdd7b4ab5806683",
+  "imageRevision": "95f3e45b663a8b3be8632fefbe8b0a36794dded64696eb55762b8df03e3aa67c",
+  "source": "A Day of Firsts.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-a-day-of-firsts-e20fc1f7/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.1846484,
+            "y": 0.1333333,
+            "w": 0.6097692,
+            "h": 0.1861111
+          },
+          "audio": "library/audio/81a148d5dac91bbdbf61472e9cfd17a8906042935a0ca635bbeab16a7ead0350.mp3",
+          "audioName": "A Day of Firsts.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 2.01,
+          "text": "A Day of Firsts"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-a-day-of-firsts-e20fc1f7/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.1846484,
+            "y": 0.0555556,
+            "w": 0.6183575,
+            "h": 0.1861111
+          },
+          "audio": "library/audio/81a148d5dac91bbdbf61472e9cfd17a8906042935a0ca635bbeab16a7ead0350.mp3",
+          "audioName": "A Day of Firsts.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 2.01,
+          "text": "A Day of Firsts"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-a-day-of-firsts-e20fc1f7/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-aligned-03",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.6988728,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/81a148d5dac91bbdbf61472e9cfd17a8906042935a0ca635bbeab16a7ead0350.mp3",
+          "audioName": "A Day of Firsts.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 3 页原音",
+          "start": 5.86,
+          "end": 13.21,
+          "text": "It's the first day of first grade. It's a day of firsts."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-a-day-of-firsts-e20fc1f7/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8086806,
+            "w": 0.7096082,
+            "h": 0.0746528
+          },
+          "audio": "library/audio/81a148d5dac91bbdbf61472e9cfd17a8906042935a0ca635bbeab16a7ead0350.mp3",
+          "audioName": "A Day of Firsts.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 13.21,
+          "end": 19.08,
+          "text": "Students pack yummy lunches. What else is a first?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-a-day-of-firsts-e20fc1f7/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.8086806,
+            "w": 0.5501879,
+            "h": 0.0746528
+          },
+          "audio": "library/audio/81a148d5dac91bbdbf61472e9cfd17a8906042935a0ca635bbeab16a7ead0350.mp3",
+          "audioName": "A Day of Firsts.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 19.08,
+          "end": 25.64,
+          "text": "Students ride big buses. What else is a first?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-a-day-of-firsts-e20fc1f7/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.7597222,
+            "w": 0.5689748,
+            "h": 0.1236111
+          },
+          "audio": "library/audio/81a148d5dac91bbdbf61472e9cfd17a8906042935a0ca635bbeab16a7ead0350.mp3",
+          "audioName": "A Day of Firsts.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 25.64,
+          "end": 32.08,
+          "text": "Students meet their new teacher. What else is a first?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-a-day-of-firsts-e20fc1f7/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.8086806,
+            "w": 0.6097692,
+            "h": 0.0746528
+          },
+          "audio": "library/audio/81a148d5dac91bbdbf61472e9cfd17a8906042935a0ca635bbeab16a7ead0350.mp3",
+          "audioName": "A Day of Firsts.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 32.08,
+          "end": 38.58,
+          "text": "Science Students sit at large desks. What else is a first?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-a-day-of-firsts-e20fc1f7/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8086806,
+            "w": 0.6086957,
+            "h": 0.0746528
+          },
+          "audio": "library/audio/81a148d5dac91bbdbf61472e9cfd17a8906042935a0ca635bbeab16a7ead0350.mp3",
+          "audioName": "A Day of Firsts.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 38.58,
+          "end": 44.32,
+          "text": "Students learn new things. What else is a first?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-a-day-of-firsts-e20fc1f7/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.8086806,
+            "w": 0.5813205,
+            "h": 0.0746528
+          },
+          "audio": "library/audio/81a148d5dac91bbdbf61472e9cfd17a8906042935a0ca635bbeab16a7ead0350.mp3",
+          "audioName": "A Day of Firsts.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 44.32,
+          "end": 50.53,
+          "text": "Students play fun games. What else is a first?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-a-day-of-firsts-e20fc1f7/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8086806,
+            "w": 0.6800859,
+            "h": 0.0746528
+          },
+          "audio": "library/audio/81a148d5dac91bbdbf61472e9cfd17a8906042935a0ca635bbeab16a7ead0350.mp3",
+          "audioName": "A Day of Firsts.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 50.53,
+          "end": 56.3,
+          "text": "Students read exciting books. What else is a first?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-a-day-of-firsts-e20fc1f7/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8579861,
+            "w": 0.6301664,
+            "h": 0.025
+          },
+          "audio": "library/audio/81a148d5dac91bbdbf61472e9cfd17a8906042935a0ca635bbeab16a7ead0350.mp3",
+          "audioName": "A Day of Firsts.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 56.3,
+          "end": 60.07,
+          "text": "Students meet new friends."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-a-day-of-firsts-e20fc1f7/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.8090278,
+            "w": 0.6698873,
+            "h": 0.0763889
+          },
+          "audio": "library/audio/81a148d5dac91bbdbf61472e9cfd17a8906042935a0ca635bbeab16a7ead0350.mp3",
+          "audioName": "A Day of Firsts.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 60.07,
+          "end": 67.06,
+          "text": "Not everything is a first. Students see old friends, too."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-a-day-of-firsts-e20fc1f7/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/81a148d5dac91bbdbf61472e9cfd17a8906042935a0ca635bbeab16a7ead0350.mp3",
+  "fullAudioName": "A Day of Firsts.mp3",
+  "cover": "library/books/e-a-day-of-firsts-e20fc1f7/cover.webp"
+}

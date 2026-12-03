@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "e-make-a-tree-friend-b0546176",
+  "title": "Make a Tree Friend",
+  "level": "E",
+  "revision": "640da2c3d71d934cbacb2b4e68fbebfad22a53e08b9f3612420f1735201ce8e0",
+  "source": "E.PDF/Make a Tree Friend.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-make-a-tree-friend-b0546176/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.25007,
+            "y": 0.1233021,
+            "w": 0.0332262,
+            "h": 0.018099
+          },
+          "audio": "library/audio/54dd0eadef0597e10637b114146bfd265bdb02c79027e7def642df5aa235efc3.mp3",
+          "audioName": "raz_makeatreefriend_le42_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-make-a-tree-friend-b0546176/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.2430749,
+            "y": 0.067875,
+            "w": 0.0314775,
+            "h": 0.0203594
+          },
+          "audio": "library/audio/54dd0eadef0597e10637b114146bfd265bdb02c79027e7def642df5aa235efc3.mp3",
+          "audioName": "raz_makeatreefriend_le42_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-make-a-tree-friend-b0546176/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.134653,
+            "y": 0.8359693,
+            "w": 0.0279799,
+            "h": 0.0169682
+          },
+          "audio": "library/audio/e657a57ecf0fbe457b03e32f0ab3e29b448312ee9deae5917ede22b37b34fdc3.mp3",
+          "audioName": "raz_makeatreefriend_le42_p3_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-make-a-tree-friend-b0546176/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1398994,
+            "y": 0.7850646,
+            "w": 0.0297287,
+            "h": 0.0169682
+          },
+          "audio": "library/audio/b2ea7fec3d7411984177d55492418231fdc72ce25bd4625c5e024c5bbf48e4f4.mp3",
+          "audioName": "raz_makeatreefriend_le42_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-make-a-tree-friend-b0546176/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1311554,
+            "y": 0.7850646,
+            "w": 0.0279799,
+            "h": 0.0169682
+          },
+          "audio": "library/audio/1c34501bc5c8b7b2a6f15a1c0c7ea7ef6e4226ded366b2025f9e3f5fd7081a53.mp3",
+          "audioName": "raz_makeatreefriend_le42_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-make-a-tree-friend-b0546176/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1451457,
+            "y": 0.7850646,
+            "w": 0.0279799,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/8afced41399214d18ab63b8f74c7f0d45381dc52f599782daa5e5f31c5a2cd66.mp3",
+          "audioName": "raz_makeatreefriend_le42_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-make-a-tree-friend-b0546176/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1311554,
+            "y": 0.7850646,
+            "w": 0.0314775,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/e42ee2d29382905bd379597916be6beab52a47be5d93ec41a8086a91f93d5a8f.mp3",
+          "audioName": "raz_makeatreefriend_le42_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-make-a-tree-friend-b0546176/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1433969,
+            "y": 0.7850646,
+            "w": 0.0279799,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/b8d3223674b61c7a77acdd55c4c3deca4482b0a21e9c79be6af0d1091a9eca62.mp3",
+          "audioName": "raz_makeatreefriend_le42_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-make-a-tree-friend-b0546176/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.134653,
+            "y": 0.7861958,
+            "w": 0.0279799,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/b00e1327e15850b79a21eafbe330d77fdbcdb622ad6500366daf3625fb68e249.mp3",
+          "audioName": "raz_makeatreefriend_le42_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-make-a-tree-friend-b0546176/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1433969,
+            "y": 0.7839333,
+            "w": 0.0279799,
+            "h": 0.020362
+          },
+          "audio": "library/audio/58d89f0dd35dd52897f6ebcc66d12a45f256ce56f0c2c3409ffcc126361402ed.mp3",
+          "audioName": "raz_makeatreefriend_le42_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-make-a-tree-friend-b0546176/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.1329042,
+            "y": 0.7850646,
+            "w": 0.0297287,
+            "h": 0.015837
+          },
+          "audio": "library/audio/215e6fa61226932679b5eb70f2140d47ac7ce57b328905d02af0d5f7616a3028.mp3",
+          "audioName": "raz_makeatreefriend_le42_p11_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-make-a-tree-friend-b0546176/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.1468945,
+            "y": 0.6877797,
+            "w": 0.0262311,
+            "h": 0.0169682
+          },
+          "audio": "library/audio/3cec13878596167e8aa687d988654944fa5b60e490bcd5409482ff391ae0dbf6.mp3",
+          "audioName": "raz_makeatreefriend_le42_p12_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-make-a-tree-friend-b0546176/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/b05b7f48bb1fc992f7007ebbb0736ef04caecb5b03a6524c550bc156cdf63e57.mp3",
+  "fullAudioName": "Make a Tree Friend.mp3",
+  "cover": "library/books/e-make-a-tree-friend-b0546176/cover.webp"
+}

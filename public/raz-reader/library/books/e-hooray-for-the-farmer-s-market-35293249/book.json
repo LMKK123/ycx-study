@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "e-hooray-for-the-farmer-s-market-35293249",
+  "title": "Hooray for the Farmer's Market!",
+  "level": "E",
+  "revision": "3d28d7c205e5090504616a2f63af70e9ec1bb6e58d3195ad8ddbca9f5c87f6fa",
+  "source": "E.PDF/Hooray for the Farmer's Market!.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-hooray-for-the-farmer-s-market-35293249/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1888639,
+            "y": 0.6187755,
+            "w": 0.0332262,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/0998c3fb76bc1cc57a95240ff6d643909262722fc3f50a5220a2002d1c3e8004.mp3",
+          "audioName": "raz_hoorayforthefarmersmarket_le41_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-hooray-for-the-farmer-s-market-35293249/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.1731256,
+            "y": 0.067875,
+            "w": 0.0314775,
+            "h": 0.0169688
+          },
+          "audio": "library/audio/0998c3fb76bc1cc57a95240ff6d643909262722fc3f50a5220a2002d1c3e8004.mp3",
+          "audioName": "raz_hoorayforthefarmersmarket_le41_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-hooray-for-the-farmer-s-market-35293249/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1311554,
+            "y": 0.6877797,
+            "w": 0.0314775,
+            "h": 0.020362
+          },
+          "audio": "library/audio/b9afa55c8e2c7026f1e134f8c03909065506989e8702287b05abce61ad324b91.mp3",
+          "audioName": "raz_hoorayforthefarmersmarket_le41_p3_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-hooray-for-the-farmer-s-market-35293249/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1468945,
+            "y": 0.6809922,
+            "w": 0.0332254,
+            "h": 0.020362
+          },
+          "audio": "library/audio/832e79a25f606366c94e66620bac297ee133b7d3d6fcaa0c4cdb53d33717d749.mp3",
+          "audioName": "raz_hoorayforthefarmersmarket_le41_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-hooray-for-the-farmer-s-market-35293249/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1381506,
+            "y": 0.6821234,
+            "w": 0.0332262,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/d427d7d50f423308bb9f6ecb37e59c00577a95afb9c88d2e41ea75b8ac7380d1.mp3",
+          "audioName": "raz_hoorayforthefarmersmarket_le41_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-hooray-for-the-farmer-s-market-35293249/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1433969,
+            "y": 0.6889109,
+            "w": 0.0314775,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/d5087ffa1fe84c140f92a3a870152e8bd5bfbdd5ebafe196d984a9fd5e03e7fc.mp3",
+          "audioName": "raz_hoorayforthefarmersmarket_le41_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-hooray-for-the-farmer-s-market-35293249/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1311554,
+            "y": 0.6843859,
+            "w": 0.0314775,
+            "h": 0.020362
+          },
+          "audio": "library/audio/377c391e4ef84e94c33ed1f803be69b69e774d2d72304cae1dcbaff27918234f.mp3",
+          "audioName": "raz_hoorayforthefarmersmarket_le41_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-hooray-for-the-farmer-s-market-35293249/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1416481,
+            "y": 0.6821234,
+            "w": 0.0314775,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/11847ff2ac2441fbaf5ebc5176b5f65abca8f6dd0140931e4721cf02e91e282c.mp3",
+          "audioName": "raz_hoorayforthefarmersmarket_le41_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-hooray-for-the-farmer-s-market-35293249/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1311554,
+            "y": 0.6832547,
+            "w": 0.0314775,
+            "h": 0.020362
+          },
+          "audio": "library/audio/793faffcda55f70f4dc6d63550d8de3fcac885ec02f7dfcb57a56b3ba07d3613.mp3",
+          "audioName": "raz_hoorayforthefarmersmarket_le41_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-hooray-for-the-farmer-s-market-35293249/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1433969,
+            "y": 0.6843859,
+            "w": 0.0314775,
+            "h": 0.020362
+          },
+          "audio": "library/audio/e057529e6a78dca76c1526c741fd60db1a81bcb1cc05dc286052639d3e5865b8.mp3",
+          "audioName": "raz_hoorayforthefarmersmarket_le41_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-hooray-for-the-farmer-s-market-35293249/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.1364018,
+            "y": 0.6809922,
+            "w": 0.0297287,
+            "h": 0.020362
+          },
+          "audio": "library/audio/924c768b68c976ac2b6691155925f13318941c349bc97196693e71e86c0d24c0.mp3",
+          "audioName": "raz_hoorayforthefarmersmarket_le41_p11_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-hooray-for-the-farmer-s-market-35293249/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.1398994,
+            "y": 0.7296349,
+            "w": 0.0332262,
+            "h": 0.0214932
+          },
+          "audio": "library/audio/d50730e504cdac2b09d5a88492cc179c7a6a5f98dfebc9747da78c8b1510d97a.mp3",
+          "audioName": "raz_hoorayforthefarmersmarket_le41_p12_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-hooray-for-the-farmer-s-market-35293249/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/eb8fc74a46e9acc6e2a6d805b1c40f1778c446d2eea65e0b7f46af12faa9336c.mp3",
+  "fullAudioName": "Hooray for the Farmer's Market!.mp3",
+  "cover": "library/books/e-hooray-for-the-farmer-s-market-35293249/cover.webp"
+}

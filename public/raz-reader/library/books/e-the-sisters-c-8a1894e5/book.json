@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-the-sisters-c-8a1894e5",
+  "title": "The Sisters C",
+  "level": "E",
+  "revision": "4d3ceaabf85d673052e45e378f7d27dbe7bde12ac8b4c9548d7654b349ee5134",
+  "imageRevision": "ff6dbfb3596f83dc8edb4303f66fc89fce1cca0361d4d7b961e3236c6e8c7721",
+  "source": "The Sisters C.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-the-sisters-c-8a1894e5/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.1095008,
+            "y": 0.1177083,
+            "w": 0.7584541,
+            "h": 0.0649306
+          },
+          "audio": "library/audio/76a85b98db37aa26b79243f2412d64bceb725b3dab06b5d601ef142da4e2ea72.mp3",
+          "audioName": "The Sisters C.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 2.39,
+          "text": "The Sisters C"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-the-sisters-c-8a1894e5/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.2399356,
+            "y": 0.0583333,
+            "w": 0.5050993,
+            "h": 0.1555556
+          },
+          "audio": "library/audio/76a85b98db37aa26b79243f2412d64bceb725b3dab06b5d601ef142da4e2ea72.mp3",
+          "audioName": "The Sisters C.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 2.39,
+          "text": "The Sisters C"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.259796,
+            "y": 0.7510417,
+            "w": 0.4707461,
+            "h": 0.1177083
+          },
+          "audio": "library/audio/76a85b98db37aa26b79243f2412d64bceb725b3dab06b5d601ef142da4e2ea72.mp3",
+          "audioName": "The Sisters C.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 12.06,
+          "end": 20.94,
+          "text": "Focus Question What sounds are made by the letter c?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-the-sisters-c-8a1894e5/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-the-sisters-c-8a1894e5/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.129898,
+            "y": 0.7072917,
+            "w": 0.4417606,
+            "h": 0.1756944
+          },
+          "audio": "library/audio/76a85b98db37aa26b79243f2412d64bceb725b3dab06b5d601ef142da4e2ea72.mp3",
+          "audioName": "The Sisters C.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 20.94,
+          "end": 31.68,
+          "text": "Ceci and Coco are sisters. They both like the letter c."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-the-sisters-c-8a1894e5/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1223833,
+            "y": 0.8052083,
+            "w": 0.6178207,
+            "h": 0.0875
+          },
+          "audio": "library/audio/76a85b98db37aa26b79243f2412d64bceb725b3dab06b5d601ef142da4e2ea72.mp3",
+          "audioName": "The Sisters C.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 31.68,
+          "end": 40.64,
+          "text": "CönfraIAmerica Ceci likes the soft c. \"Certainly,\" says Ceci."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-the-sisters-c-8a1894e5/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1100376,
+            "y": 0.8052083,
+            "w": 0.670424,
+            "h": 0.0875
+          },
+          "audio": "library/audio/76a85b98db37aa26b79243f2412d64bceb725b3dab06b5d601ef142da4e2ea72.mp3",
+          "audioName": "The Sisters C.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 40.64,
+          "end": 48.72,
+          "text": "Coco likes the hard c. \"Clearly,\" says Coco."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-the-sisters-c-8a1894e5/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8052083,
+            "w": 0.475577,
+            "h": 0.0777778
+          },
+          "audio": "library/audio/76a85b98db37aa26b79243f2412d64bceb725b3dab06b5d601ef142da4e2ea72.mp3",
+          "audioName": "The Sisters C.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 48.72,
+          "end": 56.4,
+          "text": "Ceci likes celery. Coco likes corn."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-the-sisters-c-8a1894e5/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1320451,
+            "y": 0.8055556,
+            "w": 0.5324745,
+            "h": 0.0774306
+          },
+          "audio": "library/audio/76a85b98db37aa26b79243f2412d64bceb725b3dab06b5d601ef142da4e2ea72.mp3",
+          "audioName": "The Sisters C.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 56.4,
+          "end": 63.35,
+          "text": "likes cereal. Coco likes cookies."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-the-sisters-c-8a1894e5/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8052083,
+            "w": 0.6607622,
+            "h": 0.0875
+          },
+          "audio": "library/audio/76a85b98db37aa26b79243f2412d64bceb725b3dab06b5d601ef142da4e2ea72.mp3",
+          "audioName": "The Sisters C.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 63.35,
+          "end": 71.24,
+          "text": "Ceci likes the city. Coco likes the country."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-the-sisters-c-8a1894e5/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1320451,
+            "y": 0.8052083,
+            "w": 0.5088567,
+            "h": 0.0777778
+          },
+          "audio": "library/audio/76a85b98db37aa26b79243f2412d64bceb725b3dab06b5d601ef142da4e2ea72.mp3",
+          "audioName": "The Sisters C.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 71.24,
+          "end": 78.21,
+          "text": "Ceci likes cement. Coco likes cracks."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-the-sisters-c-8a1894e5/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8052083,
+            "w": 0.605475,
+            "h": 0.0777778
+          },
+          "audio": "library/audio/76a85b98db37aa26b79243f2412d64bceb725b3dab06b5d601ef142da4e2ea72.mp3",
+          "audioName": "The Sisters C.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 78.21,
+          "end": 86.23,
+          "text": "Ceci likes the ceiling. Coco likes the closet."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-the-sisters-c-8a1894e5/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.126,
+            "y": 0.802,
+            "w": 0.669,
+            "h": 0.081
+          },
+          "audio": "library/audio/76a85b98db37aa26b79243f2412d64bceb725b3dab06b5d601ef142da4e2ea72.mp3",
+          "audioName": "The Sisters C.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 86.23,
+          "end": 94.08,
+          "text": "Ceci likes the center. Coco likes the corners."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-the-sisters-c-8a1894e5/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.8055556,
+            "w": 0.68438,
+            "h": 0.0871528
+          },
+          "audio": "library/audio/76a85b98db37aa26b79243f2412d64bceb725b3dab06b5d601ef142da4e2ea72.mp3",
+          "audioName": "The Sisters C.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 94.08,
+          "end": 100.76,
+          "text": "They both like concerts. Can you c why?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-the-sisters-c-8a1894e5/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.1674718,
+            "y": 0.2184028,
+            "w": 0.6038647,
+            "h": 0.5524306
+          },
+          "audio": "library/audio/76a85b98db37aa26b79243f2412d64bceb725b3dab06b5d601ef142da4e2ea72.mp3",
+          "audioName": "The Sisters C.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 100.76,
+          "end": 145.36,
+          "text": "The Sisters C Connections Writing and Art Think of one more thing that Ceci would like and one more thing that Coco would like. Draw a picture of each and label it. Math How many soft c words are in the book? How many hard c words are in the book? Share your answer with a partner. A-z"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/76a85b98db37aa26b79243f2412d64bceb725b3dab06b5d601ef142da4e2ea72.mp3",
+  "fullAudioName": "The Sisters C.mp3",
+  "cover": "library/books/e-the-sisters-c-8a1894e5/cover.webp"
+}

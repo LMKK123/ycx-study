@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "bookId": "e-fantastic-phil-b6b20266",
+  "title": "Fantastic Phil",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-fantastic-phil-b6b20266/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "Fantastic Phil",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1502952,
+            "y": 0.1305556,
+            "w": 0.598497,
+            "h": 0.0760417
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-fantastic-phil-b6b20266/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "Fantastic Phil",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2372517,
+            "y": 0.0635417,
+            "w": 0.5120773,
+            "h": 0.1559028
+          },
+          "chunks": []
+        },
+        {
+          "hotspotId": "p002-aligned-03",
+          "english": "Focus Question What makes Phil so fantastic?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1551261,
+            "y": 0.7902778,
+            "w": 0.5845411,
+            "h": 0.0715278
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-fantastic-phil-b6b20266/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "Phil helps his whole family.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1315083,
+            "y": 0.8579861,
+            "w": 0.603328,
+            "h": 0.0333333
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-fantastic-phil-b6b20266/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "Phil helps his son say the alphabet.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1433172,
+            "y": 0.809375,
+            "w": 0.4025765,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-fantastic-phil-b6b20266/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "Phil helps his grandma find a photo.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1315083,
+            "y": 0.8090278,
+            "w": 0.6215781,
+            "h": 0.0822917
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-fantastic-phil-b6b20266/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "Phil helps his sister adopt an orphan.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.143854,
+            "y": 0.809375,
+            "w": 0.5764895,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-fantastic-phil-b6b20266/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "Phil helps his dad direct a dolphin.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1417069,
+            "y": 0.8083333,
+            "w": 0.5485776,
+            "h": 0.0861111
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-fantastic-phil-b6b20266/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "Phil helps his mom face a phantom.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.143854,
+            "y": 0.8090278,
+            "w": 0.5373054,
+            "h": 0.0822917
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-fantastic-phil-b6b20266/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "Phil helps his wife toil to triumph.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.129898,
+            "y": 0.8090278,
+            "w": 0.4820183,
+            "h": 0.0822917
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-fantastic-phil-b6b20266/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "Phil helps his brother budge an elephant.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.143854,
+            "y": 0.809375,
+            "w": 0.6484165,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-fantastic-phil-b6b20266/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "Phil is far too busy. \"Phooey,\" says Phil. Phil phones a friend.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1341922,
+            "y": 0.7600694,
+            "w": 0.4723564,
+            "h": 0.13125
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p013",
+      "imagePath": "public/raz-reader/library/books/e-fantastic-phil-b6b20266/pages/013.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p013-aligned-13",
+          "english": "Finally, Phil finds some relief. says Phil.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.143854,
+            "y": 0.8090278,
+            "w": 0.6468062,
+            "h": 0.0822917
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p014",
+      "imagePath": "public/raz-reader/library/books/e-fantastic-phil-b6b20266/pages/014.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p014-aligned-14",
+          "english": "Fantastic Phil Connections Writing and Art Think of a time when you helped someone. Draw a picture and write about it. Social Studies Make a family tree for Phil using information from the book. Describe Phil's family with a partner. A-z",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1674718,
+            "y": 0.0614583,
+            "w": 0.6580784,
+            "h": 0.6229167
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

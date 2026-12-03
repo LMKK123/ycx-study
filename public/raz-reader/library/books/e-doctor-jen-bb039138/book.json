@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "id": "e-doctor-jen-bb039138",
+  "title": "Doctor Jen",
+  "level": "E",
+  "revision": "4a9d17f112db2995284d0d2a2ed3c3cfd4047cdcc4536082e55f234447679b26",
+  "source": "E.PDF/Doctor Jen.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-doctor-jen-bb039138/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.2107448,
+            "y": 0.2024871,
+            "w": 0.0139031,
+            "h": 0.022624
+          },
+          "audio": "library/audio/89b23fe1d46fac2d1a677154ce215e40c363f4172ebeb075d94e9f1b82a0d82b.mp3",
+          "audioName": "raz_doctorjen_le04_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-doctor-jen-bb039138/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.2034271,
+            "y": 0.1097262,
+            "w": 0.016099,
+            "h": 0.0214976
+          },
+          "audio": "library/audio/89b23fe1d46fac2d1a677154ce215e40c363f4172ebeb075d94e9f1b82a0d82b.mp3",
+          "audioName": "raz_doctorjen_le04_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-doctor-jen-bb039138/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1200073,
+            "y": 0.6549718,
+            "w": 0.0153672,
+            "h": 0.0214928
+          },
+          "audio": "library/audio/3c5dbd8fe6ea8de1a6bbb4ed6fcc5eb4af4f3b1ed01301c009166817a083c70b.mp3",
+          "audioName": "raz_doctorjen_le04_p3_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-doctor-jen-bb039138/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1309839,
+            "y": 0.6538406,
+            "w": 0.0139031,
+            "h": 0.022624
+          },
+          "audio": "library/audio/37268df146a069666c00fefd7bec8517e1cbeaca0078f83abc3c5758687922d8.mp3",
+          "audioName": "raz_doctorjen_le04_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-doctor-jen-bb039138/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1207391,
+            "y": 0.6572343,
+            "w": 0.0160984,
+            "h": 0.022624
+          },
+          "audio": "library/audio/b9c287fd47223af66125593871c2fd34c31feeae05eb26d59f3fb66cb90243d7.mp3",
+          "audioName": "raz_doctorjen_le04_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-doctor-jen-bb039138/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1287885,
+            "y": 0.6549718,
+            "w": 0.0160984,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/1718fabedfb9e56781cb5bbb2a78804dd7bce51921fc51fc09eddd101e9242aa.mp3",
+          "audioName": "raz_doctorjen_le04_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-doctor-jen-bb039138/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1207391,
+            "y": 0.6504469,
+            "w": 0.0160984,
+            "h": 0.0248865
+          },
+          "audio": "library/audio/e2cde33acf0659483b84789984ec8e597a8543084dfc0a92df838edc8add3eb3.mp3",
+          "audioName": "raz_doctorjen_le04_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-doctor-jen-bb039138/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1258615,
+            "y": 0.6583655,
+            "w": 0.0160984,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/71b492c7ea619fb6c7506909dce4a052c1979d9fc91aaa70b76575ffadf7ec56.mp3",
+          "audioName": "raz_doctorjen_le04_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-doctor-jen-bb039138/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1185438,
+            "y": 0.7285,
+            "w": 0.016099,
+            "h": 0.0248873
+          },
+          "audio": "library/audio/be640ac645ff2fa8422dc3b6048831a601300f837a6ad78832b5de182e46f221.mp3",
+          "audioName": "raz_doctorjen_le04_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-doctor-jen-bb039138/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1280568,
+            "y": 0.5056514,
+            "w": 0.0160984,
+            "h": 0.0214936
+          },
+          "audio": "library/audio/9b175b4f852be2022275682aff08d6ad2d53e6b7598be076e36cf0904c6b4acb.mp3",
+          "audioName": "raz_doctorjen_le04_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-doctor-jen-bb039138/pages/011.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/b6540fa16494c97dc0258b9d56e13d8412a27b1e40302eaef989d8d2b7dcd0cd.mp3",
+  "fullAudioName": "Doctor Jen.mp3",
+  "cover": "library/books/e-doctor-jen-bb039138/cover.webp"
+}

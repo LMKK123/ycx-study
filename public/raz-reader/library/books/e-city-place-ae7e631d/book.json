@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 1,
+  "id": "e-city-place-ae7e631d",
+  "title": "City Places",
+  "level": "E",
+  "revision": "fd3cfbe82f2cf045eed66cf5d97b02b2ec3337e66c2b2cda3de33277bb463f18",
+  "imageRevision": "fee8fdd3b59a6c7ebea815e9b0c5c0c0570310931cf73b86e7aac6617c465647",
+  "source": "E.PDF/city Place.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-city-place-ae7e631d/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.2590406,
+            "y": 0.1809903,
+            "w": 0.0139031,
+            "h": 0.0192343
+          },
+          "audio": "library/audio/60c30c7a22d63ad73f4d1c191d9fe077ce30f169decb75f12deef51b8e17733c.mp3",
+          "audioName": "raz_cityplaces_le08_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-city-place-ae7e631d/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.2597724,
+            "y": 0.1142512,
+            "w": 0.0146349,
+            "h": 0.0192351
+          },
+          "audio": "library/audio/60c30c7a22d63ad73f4d1c191d9fe077ce30f169decb75f12deef51b8e17733c.mp3",
+          "audioName": "raz_cityplaces_le08_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-city-place-ae7e631d/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1214708,
+            "y": 0.7126634,
+            "w": 0.0153667,
+            "h": 0.022624
+          },
+          "audio": "library/audio/924fe6ffee1c27fa6f561483494bcd3d87001ece230678ae77b7afd5ae120b10.mp3",
+          "audioName": "raz_cityplaces_le08_p3_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-city-place-ae7e631d/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1302521,
+            "y": 0.6391345,
+            "w": 0.0153667,
+            "h": 0.0226248
+          },
+          "audio": "library/audio/46a32f2f8f8cd0f50d4d2de6fe1e2dbfe6fdb6c92e82998151149a8f54e7364f.mp3",
+          "audioName": "raz_cityplaces_le08_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-city-place-ae7e631d/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1156167,
+            "y": 0.6334783,
+            "w": 0.0168307,
+            "h": 0.0226248
+          },
+          "audio": "library/audio/dac6fb88017f6df05ffb11f4990fe6d7617bbeb65a6e8b7f073a298f089315ab.mp3",
+          "audioName": "raz_cityplaces_le08_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-city-place-ae7e631d/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1265932,
+            "y": 0.6402657,
+            "w": 0.0160984,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/edb3e2be20b453fd23880361f89777a07dbd7d221e2f8a4937cc35d4c464e6e4.mp3",
+          "audioName": "raz_cityplaces_le08_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-city-place-ae7e631d/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1192755,
+            "y": 0.6380032,
+            "w": 0.016099,
+            "h": 0.0226248
+          },
+          "audio": "library/audio/72f1f8c5aee6e0f662dacecc4cfbc4172568fb967ff6256c94060b4b55f70947.mp3",
+          "audioName": "raz_cityplaces_le08_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-city-place-ae7e631d/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1324474,
+            "y": 0.6425282,
+            "w": 0.0160984,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/355b251453e6eb55a7f481c9d6894b68f4374d10715af1764105692f06bd1765.mp3",
+          "audioName": "raz_cityplaces_le08_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-city-place-ae7e631d/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.117812,
+            "y": 0.636872,
+            "w": 0.0153672,
+            "h": 0.0214936
+          },
+          "audio": "library/audio/19ed541dbac3325d5f66197da521e416c5a85b5004d59283b572e539ed7f35d3.mp3",
+          "audioName": "raz_cityplaces_le08_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-city-place-ae7e631d/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1309839,
+            "y": 0.6346095,
+            "w": 0.017562,
+            "h": 0.023756
+          },
+          "audio": "library/audio/aad9e8f4b73a773fcf1001eb82ffb6505bbbeb40b33db96af899a7da2d277dff.mp3",
+          "audioName": "raz_cityplaces_le08_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-city-place-ae7e631d/pages/011.webp",
+      "hotspots": [],
+      "unsupportedMedia": [
+        {
+          "type": "unsupported-swf",
+          "pdfPage": 11,
+          "annotation": 0,
+          "assets": [
+            "rk_000158_listen.swf"
+          ]
+        }
+      ],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [
+    {
+      "type": "unsupported-swf",
+      "pdfPage": 11,
+      "annotation": 0,
+      "assets": [
+        "rk_000158_listen.swf"
+      ]
+    }
+  ],
+  "fullAudio": "library/audio/9fa9148430d6c8969b32fcebd23466f165daebb2547d8e2bb70794774b3630bb.mp3",
+  "fullAudioName": "City Places.mp3",
+  "cover": "library/books/e-city-place-ae7e631d/cover.webp"
+}

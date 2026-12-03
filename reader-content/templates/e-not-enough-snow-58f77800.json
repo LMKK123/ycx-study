@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "bookId": "e-not-enough-snow-58f77800",
+  "title": "Not Enough Snow",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-not-enough-snow-58f77800/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "Not Enough Snow",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2769726,
+            "y": 0.1270833,
+            "w": 0.4337091,
+            "h": 0.2465278
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-not-enough-snow-58f77800/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "Not Enough Snow",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1513688,
+            "y": 0.0586806,
+            "w": 0.6849168,
+            "h": 0.1548611
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p003",
+      "imagePath": "public/raz-reader/library/books/e-not-enough-snow-58f77800/pages/003.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p003-aligned-03",
+          "english": "It's the middle of winter. Where's all the snow?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.8086806,
+            "w": 0.5598497,
+            "h": 0.0746528
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-not-enough-snow-58f77800/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "My winter plans are ruined.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.143854,
+            "y": 0.8583333,
+            "w": 0.6414385,
+            "h": 0.0329861
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-not-enough-snow-58f77800/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "I can't make a snow family. I don't have enough snow.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.6323135,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-not-enough-snow-58f77800/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "I can't build a snow fort. I don't have enough snow.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1433172,
+            "y": 0.8086806,
+            "w": 0.6215781,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-not-enough-snow-58f77800/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "I can't roll a mountain of snowballs. I don't have enough snow.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.7597222,
+            "w": 0.6221149,
+            "h": 0.1315972
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-not-enough-snow-58f77800/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "I can't dig snow tunnels. I don't have enough snow.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1433172,
+            "y": 0.8086806,
+            "w": 0.6215781,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-not-enough-snow-58f77800/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "I can't have any winter fun! I don't have enough snow.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.6457327,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-not-enough-snow-58f77800/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "Dad says it will snow tonight.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.143854,
+            "y": 0.809375,
+            "w": 0.6591519,
+            "h": 0.0329861
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-not-enough-snow-58f77800/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "It snowed last night! My winter plans are back on. \"First, please shovel the sidewalk,\" Dad says.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1084273,
+            "y": 0.7111111,
+            "w": 0.6994096,
+            "h": 0.1802083
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-not-enough-snow-58f77800/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "Ugh! There's too much snow!",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2614063,
+            "y": 0.8576389,
+            "w": 0.540526,
+            "h": 0.0256944
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

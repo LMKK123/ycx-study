@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "type": "translation",
+      "stem": "Tom usually goes to school by bus.",
+      "translation": {
+        "reference": "汤姆通常坐公交车去上学。",
+        "keywords": [
+          {
+            "id": "subject",
+            "text": "Tom",
+            "meaning": "汤姆（允许保留 Tom）",
+            "words": []
+          },
+          {
+            "id": "frequency",
+            "text": "usually",
+            "meaning": "通常、一般情况下",
+            "words": [
+              {
+                "spelling": "usually"
+              }
+            ]
+          },
+          {
+            "id": "action",
+            "text": "goes to school",
+            "meaning": "去上学，整个动作作为一个语义单位",
+            "words": [
+              {
+                "spelling": "go"
+              },
+              {
+                "spelling": "school"
+              }
+            ]
+          },
+          {
+            "id": "transport",
+            "text": "by bus",
+            "meaning": "乘坐公交车",
+            "words": [
+              {
+                "spelling": "by"
+              },
+              {
+                "spelling": "bus"
+              }
+            ]
+          }
+        ]
+      },
+      "explanation": "usually 表示通常；goes to school 表示去上学；by bus 表示乘公交车。"
+    }
+  ]
+}

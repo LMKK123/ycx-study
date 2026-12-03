@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-how-many-teeth-c2d5ee30",
+  "title": "How Many Teeth",
+  "level": "E",
+  "revision": "0e6602343bec1243a594af087159707f269bf302ed85b46bd1c3ca2e989461ba",
+  "imageRevision": "a0091db869a010c6f7c1d8e30910aa9394e4a90e124cb68b68e6624519fe021f",
+  "source": "How Many Teeth.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-how-many-teeth-c2d5ee30/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.2410091,
+            "y": 0.1128472,
+            "w": 0.6188943,
+            "h": 0.1857639
+          },
+          "audio": "library/audio/a60aebe46638e48bb059edf71db94b3f5db0bf245cf0e36fddcce18a624a2d3e.mp3",
+          "audioName": "How Many Teeth.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 1.97,
+          "text": "How Many Teeth"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-how-many-teeth-c2d5ee30/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.187869,
+            "y": 0.0635417,
+            "w": 0.6162104,
+            "h": 0.1559028
+          },
+          "audio": "library/audio/a60aebe46638e48bb059edf71db94b3f5db0bf245cf0e36fddcce18a624a2d3e.mp3",
+          "audioName": "How Many Teeth.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 1.97,
+          "text": "How Many Teeth"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.1561997,
+            "y": 0.7510417,
+            "w": 0.5807837,
+            "h": 0.1107639
+          },
+          "audio": "library/audio/a60aebe46638e48bb059edf71db94b3f5db0bf245cf0e36fddcce18a624a2d3e.mp3",
+          "audioName": "How Many Teeth.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 6.56,
+          "end": 13.54,
+          "text": "Focus Question How many teeth do different animals have?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-how-many-teeth-c2d5ee30/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-how-many-teeth-c2d5ee30/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1320451,
+            "y": 0.7479167,
+            "w": 0.6908213,
+            "h": 0.1350694
+          },
+          "audio": "library/audio/a60aebe46638e48bb059edf71db94b3f5db0bf245cf0e36fddcce18a624a2d3e.mp3",
+          "audioName": "How Many Teeth.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 13.54,
+          "end": 18.12,
+          "text": "Different animals have different numbers of teeth."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-how-many-teeth-c2d5ee30/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8003472,
+            "w": 0.5759528,
+            "h": 0.0930556
+          },
+          "audio": "library/audio/a60aebe46638e48bb059edf71db94b3f5db0bf245cf0e36fddcce18a624a2d3e.mp3",
+          "audioName": "How Many Teeth.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 18.12,
+          "end": 22.02,
+          "text": "A snake can have two fangs."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-how-many-teeth-c2d5ee30/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.8003472,
+            "w": 0.6006441,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/a60aebe46638e48bb059edf71db94b3f5db0bf245cf0e36fddcce18a624a2d3e.mp3",
+          "audioName": "How Many Teeth.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 22.02,
+          "end": 26.65,
+          "text": "A vampire bat can have teeth."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-how-many-teeth-c2d5ee30/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8003472,
+            "w": 0.5743425,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/a60aebe46638e48bb059edf71db94b3f5db0bf245cf0e36fddcce18a624a2d3e.mp3",
+          "audioName": "How Many Teeth.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 26.65,
+          "end": 30.26,
+          "text": "A horse can have teeth."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-how-many-teeth-c2d5ee30/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.129898,
+            "y": 0.8003472,
+            "w": 0.7004831,
+            "h": 0.0930556
+          },
+          "audio": "library/audio/a60aebe46638e48bb059edf71db94b3f5db0bf245cf0e36fddcce18a624a2d3e.mp3",
+          "audioName": "How Many Teeth.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 30.26,
+          "end": 34.76,
+          "text": "An opossum can have fifty teeth."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-how-many-teeth-c2d5ee30/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8003472,
+            "w": 0.6870639,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/a60aebe46638e48bb059edf71db94b3f5db0bf245cf0e36fddcce18a624a2d3e.mp3",
+          "audioName": "How Many Teeth.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 34.76,
+          "end": 38.91,
+          "text": "An alligator can have teeth."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-how-many-teeth-c2d5ee30/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.7479167,
+            "w": 0.5968867,
+            "h": 0.1350694
+          },
+          "audio": "library/audio/a60aebe46638e48bb059edf71db94b3f5db0bf245cf0e36fddcce18a624a2d3e.mp3",
+          "audioName": "How Many Teeth.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 38.91,
+          "end": 44.09,
+          "text": "A sand tiger shark can have ninety-six teeth."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-how-many-teeth-c2d5ee30/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.7482639,
+            "w": 0.6258722,
+            "h": 0.1347222
+          },
+          "audio": "library/audio/a60aebe46638e48bb059edf71db94b3f5db0bf245cf0e36fddcce18a624a2d3e.mp3",
+          "audioName": "How Many Teeth.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 44.09,
+          "end": 49.03,
+          "text": "A dolphin can have two hundred fifty teeth."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-how-many-teeth-c2d5ee30/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.7482639,
+            "w": 0.5362319,
+            "h": 0.1347222
+          },
+          "audio": "library/audio/a60aebe46638e48bb059edf71db94b3f5db0bf245cf0e36fddcce18a624a2d3e.mp3",
+          "audioName": "How Many Teeth.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 49.03,
+          "end": 54.36,
+          "text": "A snail can have twenty-five thousand teeth!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-how-many-teeth-c2d5ee30/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8003472,
+            "w": 0.5083199,
+            "h": 0.0930556
+          },
+          "audio": "library/audio/a60aebe46638e48bb059edf71db94b3f5db0bf245cf0e36fddcce18a624a2d3e.mp3",
+          "audioName": "How Many Teeth.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 54.36,
+          "end": 57.14,
+          "text": "How many teeth do you have?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-how-many-teeth-c2d5ee30/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.164788,
+            "y": 0.2336806,
+            "w": 0.6607622,
+            "h": 0.5430556
+          },
+          "audio": "library/audio/a60aebe46638e48bb059edf71db94b3f5db0bf245cf0e36fddcce18a624a2d3e.mp3",
+          "audioName": "How Many Teeth.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 57.14,
+          "end": 96.2,
+          "text": "How Many Teeth? Connections Writing and Art Pick an animal from this book. Draw a picture of its teeth. Write a sentence describing its teeth and why they look like they do. Math Choose one animal from this book. Work with a partner to compare and contrast that animal's teeth to a human's teeth using a Venn diagram. Share your Venn diagram with your class."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/a60aebe46638e48bb059edf71db94b3f5db0bf245cf0e36fddcce18a624a2d3e.mp3",
+  "fullAudioName": "How Many Teeth.mp3",
+  "cover": "library/books/e-how-many-teeth-c2d5ee30/cover.webp"
+}

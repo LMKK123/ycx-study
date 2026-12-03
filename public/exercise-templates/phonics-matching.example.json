@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "questions": [
+    {
+      "type": "preposition_match",
+      "stem": "把单词与其中 ai 的读音配对。",
+      "pairs": [
+        { "left": "rain", "right": "/eɪ/" },
+        { "left": "train", "right": "/eɪ/" },
+        { "left": "paint", "right": "/eɪ/" },
+        { "left": "wait", "right": "/eɪ/" },
+        { "left": "mail", "right": "/eɪ/" },
+        { "left": "said", "right": "/e/" }
+      ],
+      "explanation": "rain、train、paint、wait、mail 中的 ai 读 /eɪ/；said 中的 ai 读 /e/。"
+    }
+  ]
+}

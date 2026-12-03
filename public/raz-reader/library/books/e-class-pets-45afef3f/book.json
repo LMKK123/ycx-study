@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-class-pets-45afef3f",
+  "title": "Class Pets",
+  "level": "E",
+  "revision": "6372ca3288e35586552652d232622c80e8cf1a88a91abe0803289fe632589922",
+  "imageRevision": "40d44b02ab64d0ba8de1322177ab9d3e511f96732d4ef6bc77ac683b975b40ca",
+  "source": "Class Pets.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-class-pets-45afef3f/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.2,
+            "y": 0.11,
+            "w": 0.6,
+            "h": 0.075
+          },
+          "audio": "library/audio/e8b56290056a80b7e62cecdd9ecd05546de0cd98f58395ccbb1040a039335689.mp3",
+          "audioName": "Class Pets.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 1.25,
+          "text": "Class Pets"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-class-pets-45afef3f/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.2066559,
+            "y": 0.0621528,
+            "w": 0.5743425,
+            "h": 0.0652778
+          },
+          "audio": "library/audio/e8b56290056a80b7e62cecdd9ecd05546de0cd98f58395ccbb1040a039335689.mp3",
+          "audioName": "Class Pets.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 1.25,
+          "text": "Class Pets"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.2351047,
+            "y": 0.7902778,
+            "w": 0.5163714,
+            "h": 0.0788194
+          },
+          "audio": "library/audio/e8b56290056a80b7e62cecdd9ecd05546de0cd98f58395ccbb1040a039335689.mp3",
+          "audioName": "Class Pets.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 13.96,
+          "end": 22.3,
+          "text": "Focus Question What do class pets need?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-class-pets-45afef3f/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-class-pets-45afef3f/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.7597222,
+            "w": 0.6521739,
+            "h": 0.1232639
+          },
+          "audio": "library/audio/e8b56290056a80b7e62cecdd9ecd05546de0cd98f58395ccbb1040a039335689.mp3",
+          "audioName": "Class Pets.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 22.3,
+          "end": 35.48,
+          "text": "Our classes have class pets. We help teachers take care of them."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-class-pets-45afef3f/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8086806,
+            "w": 0.5705851,
+            "h": 0.0743056
+          },
+          "audio": "library/audio/e8b56290056a80b7e62cecdd9ecd05546de0cd98f58395ccbb1040a039335689.mp3",
+          "audioName": "Class Pets.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 35.48,
+          "end": 44.68,
+          "text": "Our class pet is a rabbit. We watch it eat."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-class-pets-45afef3f/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.8086806,
+            "w": 0.6146001,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/e8b56290056a80b7e62cecdd9ecd05546de0cd98f58395ccbb1040a039335689.mp3",
+          "audioName": "Class Pets.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 44.68,
+          "end": 53.98,
+          "text": "Our class pet is a hamster. pet its fur."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-class-pets-45afef3f/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8086806,
+            "w": 0.5566291,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/e8b56290056a80b7e62cecdd9ecd05546de0cd98f58395ccbb1040a039335689.mp3",
+          "audioName": "Class Pets.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 53.98,
+          "end": 63.22,
+          "text": "Our class pet is a lizard. We keep it warm."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-class-pets-45afef3f/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.8086806,
+            "w": 0.5099302,
+            "h": 0.0746528
+          },
+          "audio": "library/audio/e8b56290056a80b7e62cecdd9ecd05546de0cd98f58395ccbb1040a039335689.mp3",
+          "audioName": "Class Pets.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 63.22,
+          "end": 71.84,
+          "text": "Our class pet is a fish. We see it swim."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-class-pets-45afef3f/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8086806,
+            "w": 0.5636071,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/e8b56290056a80b7e62cecdd9ecd05546de0cd98f58395ccbb1040a039335689.mp3",
+          "audioName": "Class Pets.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 71.84,
+          "end": 81.08,
+          "text": "Our class pet is a snake. We clean its cage."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-class-pets-45afef3f/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.8086806,
+            "w": 0.5555556,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/e8b56290056a80b7e62cecdd9ecd05546de0cd98f58395ccbb1040a039335689.mp3",
+          "audioName": "Class Pets.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 81.08,
+          "end": 90.74,
+          "text": "Our class pet is a turtle. We play with it."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-class-pets-45afef3f/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8086806,
+            "w": 0.682233,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/e8b56290056a80b7e62cecdd9ecd05546de0cd98f58395ccbb1040a039335689.mp3",
+          "audioName": "Class Pets.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 90.74,
+          "end": 100.94,
+          "text": "Our class pet is a guinea pig. We hear it squeak."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-class-pets-45afef3f/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1320451,
+            "y": 0.809375,
+            "w": 0.626409,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/e8b56290056a80b7e62cecdd9ecd05546de0cd98f58395ccbb1040a039335689.mp3",
+          "audioName": "Class Pets.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 100.94,
+          "end": 107.48,
+          "text": "Do you know what all class pets need?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-class-pets-45afef3f/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.8583333,
+            "w": 0.5528717,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/e8b56290056a80b7e62cecdd9ecd05546de0cd98f58395ccbb1040a039335689.mp3",
+          "audioName": "Class Pets.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 107.48,
+          "end": 111.48,
+          "text": "o All class pets need love!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-class-pets-45afef3f/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.1674718,
+            "y": 0.3086806,
+            "w": 0.6763285,
+            "h": 0.3489583
+          },
+          "audio": "library/audio/e8b56290056a80b7e62cecdd9ecd05546de0cd98f58395ccbb1040a039335689.mp3",
+          "audioName": "Class Pets.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 111.48,
+          "end": 147.2,
+          "text": "Class Pets Connections Writing Write a letter telling your teacher why your class should or should not have a class pet. Science and Art Draw a picture of a class pet and list three ways a class can care for it. A-z"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/e8b56290056a80b7e62cecdd9ecd05546de0cd98f58395ccbb1040a039335689.mp3",
+  "fullAudioName": "Class Pets.mp3",
+  "cover": "library/books/e-class-pets-45afef3f/cover.webp"
+}

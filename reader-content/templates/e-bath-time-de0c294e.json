@@ -1,0 +1,251 @@
+{
+  "version": 1,
+  "bookId": "e-bath-time-de0c294e",
+  "title": "Bath Time",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-bath-time-de0c294e/pages/001.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "Bath Time",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.3204861,
+            "y": 0.1690821,
+            "w": 0.3541667,
+            "h": 0.1073537
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-bath-time-de0c294e/pages/002.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "Bath Time",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.3135417,
+            "y": 0.0848094,
+            "w": 0.3677083,
+            "h": 0.1111111
+          },
+          "chunks": []
+        },
+        {
+          "hotspotId": "p002-aligned-03",
+          "english": "Focus Question What is bath time?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.3743056,
+            "y": 0.7707998,
+            "w": 0.2399306,
+            "h": 0.1100376
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-bath-time-de0c294e/pages/004.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "P (11. O Mom says it is time for my bath. I get into the tub. 1 go SPLISH, SPLASH.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.14375,
+            "y": 0.6591519,
+            "w": 0.4760417,
+            "h": 0.2028986
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-bath-time-de0c294e/pages/005.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "My little rubber duck gets into the tub. It goes QUACK, QUACK.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1513889,
+            "y": 0.7353731,
+            "w": 0.5805556,
+            "h": 0.1266774
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-bath-time-de0c294e/pages/006.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "acob My little toy fish gets into the tub. It goes SWOOSH, SWOOSH.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.14375,
+            "y": 0.7348363,
+            "w": 0.4986111,
+            "h": 0.1272142
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-bath-time-de0c294e/pages/007.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "My little toy tugboat gets into the tub. It goes TOOT, TOOT.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1513889,
+            "y": 0.7353731,
+            "w": 0.5690972,
+            "h": 0.1266774
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-bath-time-de0c294e/pages/008.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "The big soap bubbles go up and up. They go POP, POP!",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1434028,
+            "y": 0.7353731,
+            "w": 0.5479167,
+            "h": 0.1272142
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-bath-time-de0c294e/pages/009.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "The soap slips out of my hand. It goes KERPLOP!",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1513889,
+            "y": 0.7348363,
+            "w": 0.4579861,
+            "h": 0.1272142
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-bath-time-de0c294e/pages/010.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "Mom says, \"It is time to get out.\" I get out of the tub. DRIP,",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.14375,
+            "y": 0.6586151,
+            "w": 0.4829861,
+            "h": 0.1943103
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-bath-time-de0c294e/pages/011.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "The water goes out of the tub. GURGLE, GURGLE, GLUB. IO",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1513889,
+            "y": 0.7348363,
+            "w": 0.4621528,
+            "h": 0.1180891
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-bath-time-de0c294e/pages/012.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "Bath Time Connections Writing What do you do during bath time? Write about it. Health Pick one way you stay clean. Share your idea with a partner.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.0680556,
+            "y": 0.2801932,
+            "w": 0.4510417,
+            "h": 0.4294149
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

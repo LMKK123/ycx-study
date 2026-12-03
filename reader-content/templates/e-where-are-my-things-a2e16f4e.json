@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "bookId": "e-where-are-my-things-a2e16f4e",
+  "title": "Where Are My Things",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-where-are-my-things-a2e16f4e/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "Where Are My Things",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1760601,
+            "y": 0.2107639,
+            "w": 0.6387547,
+            "h": 0.0864583
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-where-are-my-things-a2e16f4e/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "Where Are My Things",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1642512,
+            "y": 0.0635417,
+            "w": 0.6564681,
+            "h": 0.1770833
+          },
+          "chunks": []
+        },
+        {
+          "hotspotId": "p002-aligned-03",
+          "english": "Focus Question What things does Tosh lose, and does he find",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1551261,
+            "y": 0.7513889,
+            "w": 0.6392915,
+            "h": 0.1104167
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-where-are-my-things-a2e16f4e/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "STAMPS Tosh liked collecting things.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.8583333,
+            "w": 0.6231884,
+            "h": 0.0329861
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-where-are-my-things-a2e16f4e/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "One day a big storm came. When it was over, his things were gone.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.7597222,
+            "w": 0.6446592,
+            "h": 0.1315972
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-where-are-my-things-a2e16f4e/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "Tosh asked. He looked on the ground.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.5995706,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-where-are-my-things-a2e16f4e/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "Tosh asked. He looked in the grass.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.8090278,
+            "w": 0.5303274,
+            "h": 0.0822917
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-where-are-my-things-a2e16f4e/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "Tosh asked. He looked around his roots.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1293612,
+            "y": 0.809375,
+            "w": 0.640365,
+            "h": 0.0739583
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-where-are-my-things-a2e16f4e/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "Tosh asked. He looked behind his trunk.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.8090278,
+            "w": 0.633387,
+            "h": 0.0743056
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-where-are-my-things-a2e16f4e/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "Tosh asked. He looked across the field.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.129898,
+            "y": 0.809375,
+            "w": 0.617284,
+            "h": 0.0739583
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-where-are-my-things-a2e16f4e/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "Tosh asked. He looked behind Mac.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1417069,
+            "y": 0.809375,
+            "w": 0.5378422,
+            "h": 0.0736111
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-where-are-my-things-a2e16f4e/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "\"I can't find any of my collections,\" Tosh told Mac. \"Did you try looking up?\" Mac asked.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1105743,
+            "y": 0.7104167,
+            "w": 0.6360709,
+            "h": 0.1729167
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p013",
+      "imagePath": "public/raz-reader/library/books/e-where-are-my-things-a2e16f4e/pages/013.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p013-aligned-13",
+          "english": "Tosh found all his things. They were in his branches!",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1572732,
+            "y": 0.8076389,
+            "w": 0.6210413,
+            "h": 0.0888889
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p014",
+      "imagePath": "public/raz-reader/library/books/e-where-are-my-things-a2e16f4e/pages/014.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p014-aligned-14",
+          "english": "Where Are My Things? Connections Writing and Art STAMPS What do you collect? Draw a picture of your collection. Write about why you collect things, and how you would feel if you lost them. Math Count the total number of things in each collection and show the information in a bar graph. Compare your graph with a partner's. A-z",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1674718,
+            "y": 0.2791667,
+            "w": 0.6602254,
+            "h": 0.5131944
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

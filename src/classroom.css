@@ -1,0 +1,50 @@
+.classroom-home { display: flex; align-items: center; justify-content: space-between; gap: 28px; margin: 12px 0 36px; padding: 32px; border: 1px solid #d9e6ef; border-radius: 18px; background: #fff; color: #2d4050; }
+.classroom-home h2 { margin: 8px 0 10px; font-size: 25px; }
+.classroom-home p { margin: 0 0 10px; color: #6b7e8d; }
+.classroom-home-copy > span:last-child { color: #6b7e8d; font-size: 12px; }
+.classroom-home-actions { display: grid; gap: 10px; min-width: 195px; }
+.daily-home .classroom-home-actions button { display: flex; align-items: center; justify-content: center; gap: 14px; padding: 13px 20px; border: 1px solid #d9e6ef; border-radius: 10px; background: #f3f8fc; color: #416f90; font-weight: 600; box-shadow: none; }
+.daily-home .classroom-home-actions .primary-btn { color: #fff; background: #4b83ad; border-color: #4b83ad; }
+.classroom-home-actions svg { width: 18px; height: 18px; }
+.classroom-home-actions button:disabled { opacity: .5; cursor: not-allowed; }
+.classroom-intro { padding: 24px 0 28px; color: #2d4050; }
+.classroom-intro h1 { margin: 12px 0; font-size: clamp(24px, 4vw, 34px); }
+.classroom-intro p { color: #6b7e8d; line-height: 1.8; }
+.classroom-set-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 18px; }
+.classroom-set-card { min-width: 0; padding: 26px; border: 1px solid #d9e6ef; border-radius: 16px; background: #fff; color: #2d4050; text-align: left; overflow-wrap: anywhere; cursor: pointer; }
+.classroom-set-card:hover { border-color: #4b83ad; }
+.classroom-modules { margin-top: 36px; }
+.classroom-page .exercise-activity-layout { margin-top: 26px; }
+.classroom-modules-heading, .classroom-module-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.classroom-modules-heading h2 { margin: 8px 0; }
+.classroom-stat-help, .classroom-stat-detail { color: #6b7e8d; font-size: 13px; line-height: 1.8; }
+.classroom-export-bar { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; padding: 16px; margin: 20px 0; background: #eef5fa; border-radius: 12px; }
+.classroom-export-bar label, .classroom-module-top label { display: flex; align-items: center; gap: 8px; font-size: 13px; cursor: pointer; }
+.classroom-export-bar input, .classroom-module-top input { width: 18px; height: 18px; accent-color: #4b83ad; }
+.classroom-export-bar button, .classroom-module-actions button { padding: 12px 16px; border: 1px solid #4b83ad; border-radius: 10px; background: #4b83ad; color: white; cursor: pointer; }
+.classroom-export-bar button { margin-left: auto; }
+.classroom-export-bar button:disabled, .classroom-module-actions button:disabled { opacity: .45; cursor: not-allowed; }
+.classroom-module-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 22px 0 8px; }
+.classroom-module-stats span { display: grid; gap: 8px; color: #6b7e8d; font-size: 12px; }
+.classroom-module-stats b { color: #2d4050; font-size: 22px; }
+.classroom-module-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
+.classroom-module-actions .ghost { background: white; color: #416f90; border-color: #d9e6ef; }
+.classroom-mistakes { border-top: 1px solid #d9e6ef; padding-top: 16px; }
+.classroom-mistakes summary { cursor: pointer; color: #416f90; }
+.classroom-mistakes > ol { padding-left: 22px; }
+.classroom-mistakes > ol > li { padding: 14px 0; border-bottom: 1px solid #edf2f6; }
+.classroom-mistakes ul { padding-left: 18px; line-height: 1.8; font-size: 14px; }
+.classroom-mistakes small { letter-spacing: normal; }
+.classroom-page article.classroom-set-card { cursor: default; }
+.classroom-set-card small { color: #6b7e8d; letter-spacing: 2px; }
+.classroom-set-card h2 { margin: 14px 0 12px; font-size: 21px; }
+.classroom-set-card p { color: #6b7e8d; line-height: 1.8; font-size: 14px; }
+.classroom-set-card > span { display: block; margin-top: 24px; color: #416f90; font-weight: 600; }
+.classroom-home button:focus-visible, .classroom-set-card:focus-visible { outline: 3px solid #4b83ad; outline-offset: 4px; }
+@media (max-width: 600px) {
+  .classroom-home { flex-direction: column; align-items: stretch; padding: 24px; gap: 20px; }
+  .classroom-home-actions { width: 100%; }
+  .classroom-page .exercise-page-header { gap: 8px; }
+  .classroom-page .exercise-page-header > span { font-size: 15px; white-space: nowrap; }
+  .classroom-page .exercise-mode-switch { font-size: 12px; padding: 8px 10px; }
+}

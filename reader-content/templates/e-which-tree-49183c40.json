@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "bookId": "e-which-tree-49183c40",
+  "title": "Which Tree",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-which-tree-49183c40/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "Which Tree",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1374128,
+            "y": 0.1305556,
+            "w": 0.7085346,
+            "h": 0.0666667
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-which-tree-49183c40/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "Which Tree",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1535158,
+            "y": 0.0958333,
+            "w": 0.6790123,
+            "h": 0.0670139
+          },
+          "chunks": []
+        },
+        {
+          "hotspotId": "p002-aligned-03",
+          "english": "Focus Question are the trees and the leaves in this book different?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1567364,
+            "y": 0.75625,
+            "w": 0.6720344,
+            "h": 0.1104167
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-which-tree-49183c40/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "You can tell trees by their leaves.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1288245,
+            "y": 0.809375,
+            "w": 0.401503,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-which-tree-49183c40/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "See these leaves? Their tree can be hollow inside.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1454643,
+            "y": 0.8086806,
+            "w": 0.7316157,
+            "h": 0.0746528
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-which-tree-49183c40/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "See these leaves? Their tree has a sharp trunk.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.8086806,
+            "w": 0.6677402,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-which-tree-49183c40/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "See these leaves? Their tree makes",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.8086806,
+            "w": 0.4127751,
+            "h": 0.0746528
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-which-tree-49183c40/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "See these leaves? Their tree has many colors.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.8086806,
+            "w": 0.6360709,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-which-tree-49183c40/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "See these leaves? Their tree looks like an umbrella.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.8086806,
+            "w": 0.7418143,
+            "h": 0.0746528
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-which-tree-49183c40/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "See these leaves? Their tree is the tallest.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.8086806,
+            "w": 0.5260333,
+            "h": 0.0746528
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-which-tree-49183c40/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "See these leaves? Their tree is covered in fruit.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1454643,
+            "y": 0.8086806,
+            "w": 0.6596887,
+            "h": 0.0746528
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-which-tree-49183c40/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "See these leaves? Their tree grows roots from branches.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.7597222,
+            "w": 0.5163714,
+            "h": 0.1236111
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p013",
+      "imagePath": "public/raz-reader/library/books/e-which-tree-49183c40/pages/013.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p013-aligned-13",
+          "english": "All trees have their own special leaves. All leaves have their own special trees!",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1476114,
+            "y": 0.7111111,
+            "w": 0.5394525,
+            "h": 0.1802083
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p014",
+      "imagePath": "public/raz-reader/library/books/e-which-tree-49183c40/pages/014.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p014-aligned-14",
+          "english": "Which Tree? Connections Writing and Art Draw a leaf from another tree. Write about the tree and its leaves. Science What do all trees need to grow? Share your ideas with a partner. —æaumg",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1771337,
+            "y": 0.2024306,
+            "w": 0.6527107,
+            "h": 0.3152778
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

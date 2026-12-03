@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "id": "e-sloth-wants-to-snooze-8acb5b71",
+  "title": "Sloth Wants to Snooze",
+  "level": "E",
+  "revision": "cee94dda07272227922009a7ffe7c5bb57aa4b85b2e5c67a1de096f6ebfdaa6e",
+  "imageRevision": "260d074b7a90290eb7c0a100a1741523dec2fcb9b0212cad096e06326f803331",
+  "source": "Sloth Wants to Snooze.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-sloth-wants-to-snooze-8acb5b71/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.1642512,
+            "y": 0.1309028,
+            "w": 0.6591519,
+            "h": 0.1451389
+          },
+          "audio": "library/audio/b841a7b38a5c97384fda0087d13ca67c400575dd18f053ea23c9ae7e641dc76f.mp3",
+          "audioName": "Sloth Wants to Snooze.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 2.19,
+          "text": "Sloth Wants to Snooze"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-sloth-wants-to-snooze-8acb5b71/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.1502952,
+            "y": 0.0621528,
+            "w": 0.6854536,
+            "h": 0.15625
+          },
+          "audio": "library/audio/b841a7b38a5c97384fda0087d13ca67c400575dd18f053ea23c9ae7e641dc76f.mp3",
+          "audioName": "Sloth Wants to Snooze.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 2.19,
+          "text": "Sloth Wants to Snooze"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-sloth-wants-to-snooze-8acb5b71/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-aligned-03",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8579861,
+            "w": 0.5501879,
+            "h": 0.025
+          },
+          "audio": "library/audio/b841a7b38a5c97384fda0087d13ca67c400575dd18f053ea23c9ae7e641dc76f.mp3",
+          "audioName": "Sloth Wants to Snooze.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 3 页原音",
+          "start": 8.96,
+          "end": 11.38,
+          "text": "Sloth wanted to snooze."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-sloth-wants-to-snooze-8acb5b71/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.8086806,
+            "w": 0.6688137,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/b841a7b38a5c97384fda0087d13ca67c400575dd18f053ea23c9ae7e641dc76f.mp3",
+          "audioName": "Sloth Wants to Snooze.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 11.38,
+          "end": 16.87,
+          "text": "buzz click She crawled into the bushes. The bugs were too noisy."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-sloth-wants-to-snooze-8acb5b71/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.6119163,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/b841a7b38a5c97384fda0087d13ca67c400575dd18f053ea23c9ae7e641dc76f.mp3",
+          "audioName": "Sloth Wants to Snooze.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 16.87,
+          "end": 22.88,
+          "text": "croak She swung over the pond. The frogs were too noisy."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-sloth-wants-to-snooze-8acb5b71/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.8086806,
+            "w": 0.668277,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/b841a7b38a5c97384fda0087d13ca67c400575dd18f053ea23c9ae7e641dc76f.mp3",
+          "audioName": "Sloth Wants to Snooze.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 22.88,
+          "end": 29.06,
+          "text": "She climbed into the vines. The monkeys were too noisy."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-sloth-wants-to-snooze-8acb5b71/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.6607622,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/b841a7b38a5c97384fda0087d13ca67c400575dd18f053ea23c9ae7e641dc76f.mp3",
+          "audioName": "Sloth Wants to Snooze.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 29.06,
+          "end": 35.34,
+          "text": "spJlsh splosh She swung onto the ground. The lizards were too noisy."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-sloth-wants-to-snooze-8acb5b71/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.8086806,
+            "w": 0.6666667,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/b841a7b38a5c97384fda0087d13ca67c400575dd18f053ea23c9ae7e641dc76f.mp3",
+          "audioName": "Sloth Wants to Snooze.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 35.34,
+          "end": 41.02,
+          "text": "la la IA She crawled near the camp. The humans were too noisy."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-sloth-wants-to-snooze-8acb5b71/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.6494901,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/b841a7b38a5c97384fda0087d13ca67c400575dd18f053ea23c9ae7e641dc76f.mp3",
+          "audioName": "Sloth Wants to Snooze.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 41.02,
+          "end": 47.88,
+          "text": "roar She climbed onto the rocks. The big cats were too noisy."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-sloth-wants-to-snooze-8acb5b71/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.8086806,
+            "w": 0.5797101,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/b841a7b38a5c97384fda0087d13ca67c400575dd18f053ea23c9ae7e641dc76f.mp3",
+          "audioName": "Sloth Wants to Snooze.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 47.88,
+          "end": 53.5,
+          "text": "She climbed into a tree. The birds were too noisy."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-sloth-wants-to-snooze-8acb5b71/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1111111,
+            "y": 0.6614583,
+            "w": 0.7273215,
+            "h": 0.2215278
+          },
+          "audio": "library/audio/b841a7b38a5c97384fda0087d13ca67c400575dd18f053ea23c9ae7e641dc76f.mp3",
+          "audioName": "Sloth Wants to Snooze.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 53.5,
+          "end": 68.74,
+          "text": "\"The rainforest is too noisy. I can't sleep,\" she told the bat. \"You're so tired, you forgot. Sloths can sleep anywhere,\" said the bat."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-sloth-wants-to-snooze-8acb5b71/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.7604167,
+            "w": 0.5732689,
+            "h": 0.1229167
+          },
+          "audio": "library/audio/b841a7b38a5c97384fda0087d13ca67c400575dd18f053ea23c9ae7e641dc76f.mp3",
+          "audioName": "Sloth Wants to Snooze.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 68.74,
+          "end": 74.58,
+          "text": "Sloth smiled. She closed her eyes and snoozed at last."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-sloth-wants-to-snooze-8acb5b71/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/b841a7b38a5c97384fda0087d13ca67c400575dd18f053ea23c9ae7e641dc76f.mp3",
+  "fullAudioName": "Sloth Wants to Snooze.mp3",
+  "cover": "library/books/e-sloth-wants-to-snooze-8acb5b71/cover.webp"
+}

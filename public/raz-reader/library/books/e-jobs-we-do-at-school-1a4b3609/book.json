@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-jobs-we-do-at-school-1a4b3609",
+  "title": "Jobs We Do at School",
+  "level": "E",
+  "revision": "a9952cb0b986d19476d4d8c2d8e7360ddee8152ec1cc97e1c4982533fd2d01d1",
+  "imageRevision": "d108c1227329baa09ca5b766131fe0221f00f973aa1054d61314fb0992e41741",
+  "source": "Jobs We Do at School.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-jobs-we-do-at-school-1a4b3609/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.0917874,
+            "y": 0.2222222,
+            "w": 0.6709608,
+            "h": 0.0722222
+          },
+          "audio": "library/audio/0ab8f5e3ebc47a1ebb673312256b0572f184de44ddfa4f8641c8d8094c501385.mp3",
+          "audioName": "Jobs We Do at School.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 2.71,
+          "text": "Jobs We Do at School"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-jobs-we-do-at-school-1a4b3609/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.171766,
+            "y": 0.0638889,
+            "w": 0.6441224,
+            "h": 0.1545139
+          },
+          "audio": "library/audio/0ab8f5e3ebc47a1ebb673312256b0572f184de44ddfa4f8641c8d8094c501385.mp3",
+          "audioName": "Jobs We Do at School.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 2.71,
+          "text": "Jobs We Do at School"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.1551261,
+            "y": 0.7513889,
+            "w": 0.5872249,
+            "h": 0.1177083
+          },
+          "audio": "library/audio/0ab8f5e3ebc47a1ebb673312256b0572f184de44ddfa4f8641c8d8094c501385.mp3",
+          "audioName": "Jobs We Do at School.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 7.46,
+          "end": 16.9,
+          "text": "Focus Question What are some class jobs and why are they important?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-jobs-we-do-at-school-1a4b3609/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-jobs-we-do-at-school-1a4b3609/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.129898,
+            "y": 0.7597222,
+            "w": 0.7058508,
+            "h": 0.1315972
+          },
+          "audio": "library/audio/0ab8f5e3ebc47a1ebb673312256b0572f184de44ddfa4f8641c8d8094c501385.mp3",
+          "audioName": "Jobs We Do at School.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 16.9,
+          "end": 26.82,
+          "text": "'HélÅing Hinds Students in my class have jobs to do. We do our jobs each day."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-jobs-we-do-at-school-1a4b3609/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.8583333,
+            "w": 0.6119163,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/0ab8f5e3ebc47a1ebb673312256b0572f184de44ddfa4f8641c8d8094c501385.mp3",
+          "audioName": "Jobs We Do at School.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 26.82,
+          "end": 31.38,
+          "text": "HelpihöHandS The job I do is line leader. Energy"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-jobs-we-do-at-school-1a4b3609/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.5045625,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/0ab8f5e3ebc47a1ebb673312256b0572f184de44ddfa4f8641c8d8094c501385.mp3",
+          "audioName": "Jobs We Do at School.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 31.38,
+          "end": 37.37,
+          "text": "As line leader, my job is to go first."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-jobs-we-do-at-school-1a4b3609/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.8583333,
+            "w": 0.7257112,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/0ab8f5e3ebc47a1ebb673312256b0572f184de44ddfa4f8641c8d8094c501385.mp3",
+          "audioName": "Jobs We Do at School.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 37.37,
+          "end": 42.24,
+          "text": "Helping Hands el arco iris The job I do is paper collector."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-jobs-we-do-at-school-1a4b3609/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.619431,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/0ab8f5e3ebc47a1ebb673312256b0572f184de44ddfa4f8641c8d8094c501385.mp3",
+          "audioName": "Jobs We Do at School.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 42.24,
+          "end": 48.89,
+          "text": "As paper collector, my job is to collect papers."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-jobs-we-do-at-school-1a4b3609/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.8583333,
+            "w": 0.6747182,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/0ab8f5e3ebc47a1ebb673312256b0572f184de44ddfa4f8641c8d8094c501385.mp3",
+          "audioName": "Jobs We Do at School.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 48.89,
+          "end": 54.07,
+          "text": "Hands e/ arco iris The job I do is paper passer."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-jobs-we-do-at-school-1a4b3609/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.809375,
+            "w": 0.5673645,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/0ab8f5e3ebc47a1ebb673312256b0572f184de44ddfa4f8641c8d8094c501385.mp3",
+          "audioName": "Jobs We Do at School.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 54.07,
+          "end": 60.77,
+          "text": "As paper passer, my job is to pass out papers."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-jobs-we-do-at-school-1a4b3609/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1427805,
+            "y": 0.8583333,
+            "w": 0.6731079,
+            "h": 0.0329861
+          },
+          "audio": "library/audio/0ab8f5e3ebc47a1ebb673312256b0572f184de44ddfa4f8641c8d8094c501385.mp3",
+          "audioName": "Jobs We Do at School.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 60.77,
+          "end": 66.3,
+          "text": "HelpiögHånds The job I do is energy saver."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-jobs-we-do-at-school-1a4b3609/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.0595813,
+            "y": 0.7774306,
+            "w": 0.5700483,
+            "h": 0.1079861
+          },
+          "audio": "library/audio/0ab8f5e3ebc47a1ebb673312256b0572f184de44ddfa4f8641c8d8094c501385.mp3",
+          "audioName": "Jobs We Do at School.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 66.3,
+          "end": 72.88,
+          "text": "As energy saver, my job is to turn off lights."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-jobs-we-do-at-school-1a4b3609/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.7111111,
+            "w": 0.6725711,
+            "h": 0.1802083
+          },
+          "audio": "library/audio/0ab8f5e3ebc47a1ebb673312256b0572f184de44ddfa4f8641c8d8094c501385.mp3",
+          "audioName": "Jobs We Do at School.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 72.88,
+          "end": 85.1,
+          "text": "There are many more jobs to do in class. Our class works better when each job is done."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-jobs-we-do-at-school-1a4b3609/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.1637144,
+            "y": 0.2809028,
+            "w": 0.6623725,
+            "h": 0.471875
+          },
+          "audio": "library/audio/0ab8f5e3ebc47a1ebb673312256b0572f184de44ddfa4f8641c8d8094c501385.mp3",
+          "audioName": "Jobs We Do at School.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 85.1,
+          "end": 125.54,
+          "text": "Jobs-we-Do Connections Writing and Art Draw a picture of your favorite job at school. Then, write about the job and why it is your favorite. Social Studies Why do teachers have class jobs for students? How do jobs help the teacher? How do jobs help the students? Discuss your ideas with a partner."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/0ab8f5e3ebc47a1ebb673312256b0572f184de44ddfa4f8641c8d8094c501385.mp3",
+  "fullAudioName": "Jobs We Do at School.mp3",
+  "cover": "library/books/e-jobs-we-do-at-school-1a4b3609/cover.webp"
+}

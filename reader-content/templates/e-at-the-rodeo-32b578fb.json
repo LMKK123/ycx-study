@@ -1,0 +1,259 @@
+{
+  "version": 1,
+  "bookId": "e-at-the-rodeo-32b578fb",
+  "title": "At the Rodeo",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-at-the-rodeo-32b578fb/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "At the Rodeo",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2962963,
+            "y": 0.1142361,
+            "w": 0.3972088,
+            "h": 0.1482639
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-at-the-rodeo-32b578fb/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "At the Rodeo",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2962963,
+            "y": 0.0635417,
+            "w": 0.3972088,
+            "h": 0.1548611
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p003",
+      "imagePath": "public/raz-reader/library/books/e-at-the-rodeo-32b578fb/pages/003.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p003-aligned-03",
+          "english": "& Ille It's rodeo day! What will happen today?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.8086806,
+            "w": 0.582394,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-at-the-rodeo-32b578fb/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "Cowboys ride big bulls. What happens next at the rodeo?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1556629,
+            "y": 0.7576389,
+            "w": 0.5367687,
+            "h": 0.13125
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-at-the-rodeo-32b578fb/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "Cowgirls ride fast horses. What happens next at the rodeo?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.7597222,
+            "w": 0.5845411,
+            "h": 0.1232639
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-at-the-rodeo-32b578fb/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "Young cowboys ride sheep. What happens next at the rodeo?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.7604167,
+            "w": 0.6398282,
+            "h": 0.1225694
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-at-the-rodeo-32b578fb/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "Young cowgirls ride sheep, too. What happens next at the rodeo?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.7604167,
+            "w": 0.7273215,
+            "h": 0.1225694
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-at-the-rodeo-32b578fb/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "Rodeo clowns act funny. What happens next at the rodeo?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.7600694,
+            "w": 0.5657542,
+            "h": 0.1229167
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-at-the-rodeo-32b578fb/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": ") TransCarÉda Cowboys ride wild broncos. What happens next at the rodeo?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.7597222,
+            "w": 0.6435856,
+            "h": 0.1232639
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-at-the-rodeo-32b578fb/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "Cowgirls race around barrels. What happens next at the rodeo?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.7597222,
+            "w": 0.6994096,
+            "h": 0.1232639
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-at-the-rodeo-32b578fb/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "Cowboys and cowgirls win belt buckles. What happens next at the rodeo?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.7107639,
+            "w": 0.617284,
+            "h": 0.1722222
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-at-the-rodeo-32b578fb/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "Everyone has fun at the rodeo!",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.143854,
+            "y": 0.8579861,
+            "w": 0.7305421,
+            "h": 0.0333333
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

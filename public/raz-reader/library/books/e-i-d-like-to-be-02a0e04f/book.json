@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "id": "e-i-d-like-to-be-02a0e04f",
+  "title": "I'd like To Be",
+  "level": "E",
+  "revision": "25b48913ef755b91e5ba4cd6f7b6509699a5f80c7943b586e52558e14f2192c9",
+  "source": "E.PDF/I'd like To Be.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-i-d-like-to-be-02a0e04f/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1661304,
+            "y": 0.096151,
+            "w": 0.034975,
+            "h": 0.0192344
+          },
+          "audio": "library/audio/671b26f5f389a26837deaa1df4d88b717810180c6ed14f8c7095ea4a6c9e491c.mp3",
+          "audioName": "raz_idliketobe_le27_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-i-d-like-to-be-02a0e04f/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.1276578,
+            "y": 0.0701354,
+            "w": 0.0367238,
+            "h": 0.0192292
+          },
+          "audio": "library/audio/671b26f5f389a26837deaa1df4d88b717810180c6ed14f8c7095ea4a6c9e491c.mp3",
+          "audioName": "raz_idliketobe_le27_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-i-d-like-to-be-02a0e04f/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1329042,
+            "y": 0.7782771,
+            "w": 0.0332262,
+            "h": 0.0214932
+          },
+          "audio": "library/audio/6fb430277a087a0e4266bffd368acf0b213fe029cfbfcd6a807b06bf469e5397.mp3",
+          "audioName": "raz_idliketobe_le27_p3_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-i-d-like-to-be-02a0e04f/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1451457,
+            "y": 0.7805396,
+            "w": 0.0314775,
+            "h": 0.020362
+          },
+          "audio": "library/audio/b4b3e7dccaeb78209b3bb592ea749d2075404092fc1bcdeafe8fe7632285f0b5.mp3",
+          "audioName": "raz_idliketobe_le27_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-i-d-like-to-be-02a0e04f/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1364018,
+            "y": 0.7782771,
+            "w": 0.034975,
+            "h": 0.0214932
+          },
+          "audio": "library/audio/f3a55e0b7d939c7a9e678fb232bf91506f7c5b338fa0c97dd0e95faa3158417e.mp3",
+          "audioName": "raz_idliketobe_le27_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-i-d-like-to-be-02a0e04f/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1468945,
+            "y": 0.7816708,
+            "w": 0.0332254,
+            "h": 0.0214932
+          },
+          "audio": "library/audio/04504543b9b2306e6f7f47a210779a01e4f7880b14f4dfd5baf17813bfc76764.mp3",
+          "audioName": "raz_idliketobe_le27_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-i-d-like-to-be-02a0e04f/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.134653,
+            "y": 0.7782771,
+            "w": 0.0314775,
+            "h": 0.0214932
+          },
+          "audio": "library/audio/0b9cc2ee6e2c13124e37ac088a1613a7e9d2f7bbc4d0bb39e3f690e88c86e007.mp3",
+          "audioName": "raz_idliketobe_le27_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-i-d-like-to-be-02a0e04f/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1486433,
+            "y": 0.7782771,
+            "w": 0.0314767,
+            "h": 0.020362
+          },
+          "audio": "library/audio/b9204544973e595a52d07aba25df82cbbb51b0e3bf3e160386d5450ea1c65759.mp3",
+          "audioName": "raz_idliketobe_le27_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-i-d-like-to-be-02a0e04f/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1364018,
+            "y": 0.7816708,
+            "w": 0.0314775,
+            "h": 0.020362
+          },
+          "audio": "library/audio/7e4842f4577c0cf27f8e55b1ef5f49de915c1199e4a10c4c21a5973c4d463b24.mp3",
+          "audioName": "raz_idliketobe_le27_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-i-d-like-to-be-02a0e04f/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1451457,
+            "y": 0.7737521,
+            "w": 0.0349742,
+            "h": 0.0237557
+          },
+          "audio": "library/audio/b94f7054b85ea4a31dcc4af20f43b7d0b4627c5f193a967b2ed3d75f4a0759f6.mp3",
+          "audioName": "raz_idliketobe_le27_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-i-d-like-to-be-02a0e04f/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.134653,
+            "y": 0.7816708,
+            "w": 0.034975,
+            "h": 0.0214932
+          },
+          "audio": "library/audio/9032d9323af8939ad42d8e44e933be23cc63b0e906aaef381f40d1d711703ab2.mp3",
+          "audioName": "raz_idliketobe_le27_p11_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-i-d-like-to-be-02a0e04f/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.1468945,
+            "y": 0.7794083,
+            "w": 0.0314775,
+            "h": 0.020362
+          },
+          "audio": "library/audio/2cd06ad43a262620b92222ab7c4fd36a02ff328fbc17975cd9d38d03739fed66.mp3",
+          "audioName": "raz_idliketobe_le27_p12_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-i-d-like-to-be-02a0e04f/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-a001",
+          "rect": {
+            "x": 0.134653,
+            "y": 0.7816708,
+            "w": 0.0367238,
+            "h": 0.0214932
+          },
+          "audio": "library/audio/2113475c39a7404193c4239b8b36c61678a8b38cba8c45efcce3fcde29436a56.mp3",
+          "audioName": "raz_idliketobe_le27_p13_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 13 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-i-d-like-to-be-02a0e04f/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-a001",
+          "rect": {
+            "x": 0.1433969,
+            "y": 0.7794083,
+            "w": 0.034975,
+            "h": 0.020362
+          },
+          "audio": "library/audio/cabe0fd640ab0bdfc20db25d3744f6b3a6c65b9137854972e359c062c1748cce.mp3",
+          "audioName": "raz_idliketobe_le27_p14_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 14 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p015",
+      "pdfPage": 15,
+      "image": "library/books/e-i-d-like-to-be-02a0e04f/pages/015.webp",
+      "hotspots": [],
+      "unsupportedMedia": [
+        {
+          "type": "unsupported-swf",
+          "pdfPage": 15,
+          "annotation": 0,
+          "assets": [
+            "rk_000625_listen.swf"
+          ]
+        }
+      ],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [
+    {
+      "type": "unsupported-swf",
+      "pdfPage": 15,
+      "annotation": 0,
+      "assets": [
+        "rk_000625_listen.swf"
+      ]
+    }
+  ],
+  "fullAudio": "library/audio/0d1dfdc051fdbc87b42d70ee76c03839f5af452c9e8fb3411d33430fa7bc80d8.mp3",
+  "fullAudioName": "I'd Like To Be.mp3",
+  "cover": "library/books/e-i-d-like-to-be-02a0e04f/cover.webp"
+}

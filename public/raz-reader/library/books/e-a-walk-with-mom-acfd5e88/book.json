@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 1,
+  "id": "e-a-walk-with-mom-acfd5e88",
+  "title": "A Walk With Mom",
+  "level": "E",
+  "revision": "bac221706b2b7330d78af5345901890c044ae3fce32d8f38c3c2b5e7ef5be66e",
+  "imageRevision": "c60bf3b83848173df5022dd75ffcaa2500c19d6864ffa276d354ee14e0c4e1e8",
+  "source": "A Walk With Mom.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-a-walk-with-mom-acfd5e88/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.1975309,
+            "y": 0.1423611,
+            "w": 0.5099302,
+            "h": 0.1548611
+          },
+          "audio": "library/audio/59ba03fe28276628296cf2031c6779829dad9e274a6a1f3e4b172b687bc60c4a.mp3",
+          "audioName": "A Walk With Mom.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 2.33,
+          "text": "A Walk With Mom"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-a-walk-with-mom-acfd5e88/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.1969941,
+            "y": 0.0638889,
+            "w": 0.589372,
+            "h": 0.1545139
+          },
+          "audio": "library/audio/59ba03fe28276628296cf2031c6779829dad9e274a6a1f3e4b172b687bc60c4a.mp3",
+          "audioName": "A Walk With Mom.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 2.33,
+          "text": "A Walk With Mom"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-a-walk-with-mom-acfd5e88/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-aligned-03",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.7107639,
+            "w": 0.6596887,
+            "h": 0.1725694
+          },
+          "audio": "library/audio/59ba03fe28276628296cf2031c6779829dad9e274a6a1f3e4b172b687bc60c4a.mp3",
+          "audioName": "A Walk With Mom.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 3 页原音",
+          "start": 12.02,
+          "end": 25.34,
+          "text": "Sam and Mom took a walk on Mother's Day. Spring was in the air. Summer was not far behind."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-a-walk-with-mom-acfd5e88/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1282877,
+            "y": 0.8086806,
+            "w": 0.5797101,
+            "h": 0.0767361
+          },
+          "audio": "library/audio/59ba03fe28276628296cf2031c6779829dad9e274a6a1f3e4b172b687bc60c4a.mp3",
+          "audioName": "A Walk With Mom.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 25.34,
+          "end": 32.11,
+          "text": "\"What is that?\" he asked. \"A wild rose,\" she said."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-a-walk-with-mom-acfd5e88/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1175523,
+            "y": 0.8086806,
+            "w": 0.5797101,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/59ba03fe28276628296cf2031c6779829dad9e274a6a1f3e4b172b687bc60c4a.mp3",
+          "audioName": "A Walk With Mom.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 32.11,
+          "end": 39.41,
+          "text": "\"What is that?\" he asked. \"A wild turkey,\" she said."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-a-walk-with-mom-acfd5e88/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.129898,
+            "y": 0.8086806,
+            "w": 0.6382179,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/59ba03fe28276628296cf2031c6779829dad9e274a6a1f3e4b172b687bc60c4a.mp3",
+          "audioName": "A Walk With Mom.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 39.41,
+          "end": 47.38,
+          "text": "\"What is that?\" he asked. \"A wild plum tree,\" she said."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-a-walk-with-mom-acfd5e88/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1175523,
+            "y": 0.8086806,
+            "w": 0.6586151,
+            "h": 0.0767361
+          },
+          "audio": "library/audio/59ba03fe28276628296cf2031c6779829dad9e274a6a1f3e4b172b687bc60c4a.mp3",
+          "audioName": "A Walk With Mom.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 47.38,
+          "end": 55.57,
+          "text": "\"What is that?\" he asked. \"A wild mushroom,\" she said."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-a-walk-with-mom-acfd5e88/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1282877,
+            "y": 0.8086806,
+            "w": 0.5797101,
+            "h": 0.0767361
+          },
+          "audio": "library/audio/59ba03fe28276628296cf2031c6779829dad9e274a6a1f3e4b172b687bc60c4a.mp3",
+          "audioName": "A Walk With Mom.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 55.57,
+          "end": 63.96,
+          "text": "\"What is that?\" he asked. \"A wild horse,\" she said."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-a-walk-with-mom-acfd5e88/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1175523,
+            "y": 0.8086806,
+            "w": 0.668277,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/59ba03fe28276628296cf2031c6779829dad9e274a6a1f3e4b172b687bc60c4a.mp3",
+          "audioName": "A Walk With Mom.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 63.96,
+          "end": 72.1,
+          "text": "\"What is that?\" he asked. \"A wild strawberry,\" she said."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-a-walk-with-mom-acfd5e88/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1223833,
+            "y": 0.8086806,
+            "w": 0.7133655,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/59ba03fe28276628296cf2031c6779829dad9e274a6a1f3e4b172b687bc60c4a.mp3",
+          "audioName": "A Walk With Mom.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 72.1,
+          "end": 80.79,
+          "text": "Sam picked the ripe, red fruit. \"Happy Mother's Day,\" he said."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-a-walk-with-mom-acfd5e88/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.129898,
+            "y": 0.809375,
+            "w": 0.6768653,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/59ba03fe28276628296cf2031c6779829dad9e274a6a1f3e4b172b687bc60c4a.mp3",
+          "audioName": "A Walk With Mom.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 80.79,
+          "end": 86.09,
+          "text": "Mom smiled and popped the strawberry in her mouth."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-a-walk-with-mom-acfd5e88/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1223833,
+            "y": 0.8086806,
+            "w": 0.7305421,
+            "h": 0.0767361
+          },
+          "audio": "library/audio/59ba03fe28276628296cf2031c6779829dad9e274a6a1f3e4b172b687bc60c4a.mp3",
+          "audioName": "A Walk With Mom.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 86.09,
+          "end": 93.0,
+          "text": "She closed her eyes. \"It tastes like summer,\" she said."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-a-walk-with-mom-acfd5e88/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/59ba03fe28276628296cf2031c6779829dad9e274a6a1f3e4b172b687bc60c4a.mp3",
+  "fullAudioName": "A Walk With Mom.mp3",
+  "cover": "library/books/e-a-walk-with-mom-acfd5e88/cover.webp"
+}

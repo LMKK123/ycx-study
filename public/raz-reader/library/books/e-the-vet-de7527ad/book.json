@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "id": "e-the-vet-de7527ad",
+  "title": "The Vet",
+  "level": "E",
+  "revision": "0ee0ace3c341066faade325efccceac5f843bf717f0e90586a6d7e6ad0bd15ab",
+  "source": "E.PDF/The Vet.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-the-vet-de7527ad/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1691916,
+            "y": 0.1267292,
+            "w": 0.032058,
+            "h": 0.0195833
+          },
+          "audio": "library/audio/380e8b4eb146ae5870da3e6d9bf88152ca7c3c14a5e841b003db90acbb705d31.mp3",
+          "audioName": "raz_thevet_le38_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-the-vet-de7527ad/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.1620684,
+            "y": 0.0817969,
+            "w": 0.0356192,
+            "h": 0.0218906
+          },
+          "audio": "library/audio/380e8b4eb146ae5870da3e6d9bf88152ca7c3c14a5e841b003db90acbb705d31.mp3",
+          "audioName": "raz_thevet_le38_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-the-vet-de7527ad/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1371345,
+            "y": 0.781099,
+            "w": 0.0374002,
+            "h": 0.0230411
+          },
+          "audio": "library/audio/25205d88136792230f3ceef1b26fe06918e2d046aac5d47b7bb8296b016c9ee7.mp3",
+          "audioName": "raz_thevet_le38_p3_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-the-vet-de7527ad/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1389155,
+            "y": 0.782251,
+            "w": 0.0374002,
+            "h": 0.020737
+          },
+          "audio": "library/audio/dd194050b79a5601b065da92a705e949d2ee939eecf3fa90345608e877a8a9e0.mp3",
+          "audioName": "raz_thevet_le38_p4_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-the-vet-de7527ad/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1389155,
+            "y": 0.7799469,
+            "w": 0.0391812,
+            "h": 0.0230411
+          },
+          "audio": "library/audio/268d85e4439910da7d8901681e73c424354c9b6f8b14e73561fdf141cb3efe2d.mp3",
+          "audioName": "raz_thevet_le38_p5_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-the-vet-de7527ad/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1460395,
+            "y": 0.7845552,
+            "w": 0.0391812,
+            "h": 0.020737
+          },
+          "audio": "library/audio/6a4b753e20d4294aa95087bbcdeb01f14ebbb3b2735d8b88054129e8987802ba.mp3",
+          "audioName": "raz_thevet_le38_p6_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-the-vet-de7527ad/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1317915,
+            "y": 0.781099,
+            "w": 0.0356192,
+            "h": 0.020737
+          },
+          "audio": "library/audio/8ce18596d33d31473f8d862e65b79660474a8dac419df454fba0d0a0bc9107d5.mp3",
+          "audioName": "raz_thevet_le38_p7_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-the-vet-de7527ad/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1389155,
+            "y": 0.7776427,
+            "w": 0.0374002,
+            "h": 0.0230411
+          },
+          "audio": "library/audio/94df5ae15da2a5449325d43e2918044668059b7391ed02f06ef59393c40731bd.mp3",
+          "audioName": "raz_thevet_le38_p8_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-the-vet-de7527ad/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1335725,
+            "y": 0.781099,
+            "w": 0.0356192,
+            "h": 0.020737
+          },
+          "audio": "library/audio/7ca10591806fd3c315774a5f96361f67acae17e38552edcbf16a5efa085e42bc.mp3",
+          "audioName": "raz_thevet_le38_p9_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-the-vet-de7527ad/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1424775,
+            "y": 0.7857073,
+            "w": 0.0320572,
+            "h": 0.020737
+          },
+          "audio": "library/audio/cf53f69ff1816c1959f3a6142bad9b23af03fe0cb1382c3522ad512c3a4f42f8.mp3",
+          "audioName": "raz_thevet_le38_p10_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-the-vet-de7527ad/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.1246675,
+            "y": 0.7292563,
+            "w": 0.037401,
+            "h": 0.0218891
+          },
+          "audio": "library/audio/7fd56f8487b3513882c839d8d5ba5f846f65c2afd314a3955312e2c0ce97ab18.mp3",
+          "audioName": "raz_thevet_le38_p11_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-the-vet-de7527ad/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.1389155,
+            "y": 0.7834031,
+            "w": 0.0427432,
+            "h": 0.0218891
+          },
+          "audio": "library/audio/b821e26452d478eb7c4bc237c2d34d88fa12f88b27ec45acb9eb1e4ba81006ed.mp3",
+          "audioName": "raz_thevet_le38_p12_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-the-vet-de7527ad/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "cover": "library/books/e-the-vet-de7527ad/cover.webp"
+}

@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "e-carlos-s-first-halloween-45e1b63e",
+  "title": "Carlos's First Halloween",
+  "level": "E",
+  "revision": "0214cd03206706b135687469bd994ff20621994bf9a503e1d22c98b955b1e2ac",
+  "source": "E.PDF/Carlos's First Halloween.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-carlos-s-first-halloween-45e1b63e/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.2290853,
+            "y": 0.1210417,
+            "w": 0.0262311,
+            "h": 0.0169687
+          },
+          "audio": "library/audio/410a1a3414cdfb245a1a9c9371307c96679ce21a87862f54891ec4368b1c9e9e.mp3",
+          "audioName": "raz_carloshalloween_le28_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-carlos-s-first-halloween-45e1b63e/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.2185926,
+            "y": 0.0723958,
+            "w": 0.0314775,
+            "h": 0.0192344
+          },
+          "audio": "library/audio/410a1a3414cdfb245a1a9c9371307c96679ce21a87862f54891ec4368b1c9e9e.mp3",
+          "audioName": "raz_carloshalloween_le28_title_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-carlos-s-first-halloween-45e1b63e/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.5403607,
+            "y": 0.8518062,
+            "w": 0.0297287,
+            "h": 0.0192307
+          },
+          "audio": "library/audio/ace49246a91da41dd77d490b375eff40e95a766bca528b69fb912a32c35c2511.mp3",
+          "audioName": "raz_carloshalloween_le28_p3_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-carlos-s-first-halloween-45e1b63e/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.6522802,
+            "y": 0.8382318,
+            "w": 0.0279799,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/460eb48dec6ef7e4e2980848366965343dca2fc6f724ae79cd99a3bcd1846586.mp3",
+          "audioName": "raz_carloshalloween_le28_p4_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-carlos-s-first-halloween-45e1b63e/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.4092053,
+            "y": 0.8518062,
+            "w": 0.0279799,
+            "h": 0.0169682
+          },
+          "audio": "library/audio/91bf85a3c86721493a8a0f9d8edb908eeecf554cf8c33cd1e5ba6bc2b7afb2dd.mp3",
+          "audioName": "raz_carloshalloween_le28_p5_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-carlos-s-first-halloween-45e1b63e/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.7624509,
+            "y": 0.8337068,
+            "w": 0.0279799,
+            "h": 0.020362
+          },
+          "audio": "library/audio/d6dfc4c76b4253835ed383612d818509e20bdeef5e38b190c052cf6e635ec96b.mp3",
+          "audioName": "raz_carloshalloween_le28_p6_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-carlos-s-first-halloween-45e1b63e/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.4092053,
+            "y": 0.8563312,
+            "w": 0.0244823,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/28fb3a412f4667d22cbaa97b22e4629b5d115b52e717a2a819df60102d94c600.mp3",
+          "audioName": "raz_carloshalloween_le28_p7_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-carlos-s-first-halloween-45e1b63e/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.7467126,
+            "y": 0.8529375,
+            "w": 0.0279799,
+            "h": 0.0169682
+          },
+          "audio": "library/audio/bc8a083eacdb146ded14f5e46736b1a88482788ef30ba270eecbc7446cfd6596.mp3",
+          "audioName": "raz_carloshalloween_le28_p8_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-carlos-s-first-halloween-45e1b63e/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.3969646,
+            "y": 0.8563312,
+            "w": 0.0262311,
+            "h": 0.0169682
+          },
+          "audio": "library/audio/ee0a0b5e92214af3ece63f35826babc759889692b0f1a2d9676a14fe88ec693a.mp3",
+          "audioName": "raz_carloshalloween_le28_p9_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-carlos-s-first-halloween-45e1b63e/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.8131643,
+            "y": 0.8438875,
+            "w": 0.0262319,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/8c4826cc53244c337d33c10eb5ed104e63c2e0cdc83c0e5cce7256d70fcc861e.mp3",
+          "audioName": "raz_carloshalloween_le28_p10_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-carlos-s-first-halloween-45e1b63e/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.3952158,
+            "y": 0.8540687,
+            "w": 0.0244823,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/f2727246a6642b8e3a179c779403cdbaeaf5e409d40025e0c77c0758e265f388.mp3",
+          "audioName": "raz_carloshalloween_le28_p12_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-carlos-s-first-halloween-45e1b63e/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.4774066,
+            "y": 0.8529375,
+            "w": 0.0279799,
+            "h": 0.0180995
+          },
+          "audio": "library/audio/f2727246a6642b8e3a179c779403cdbaeaf5e409d40025e0c77c0758e265f388.mp3",
+          "audioName": "raz_carloshalloween_le28_p12_text.mp3",
+          "sourceType": "screen",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-carlos-s-first-halloween-45e1b63e/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/17c4d9f83d78ace8130ff6bca12f9fd96b471b22fde17b01323addbf39d599f2.mp3",
+  "fullAudioName": "Carlos's First Halloween.mp3",
+  "cover": "library/books/e-carlos-s-first-halloween-45e1b63e/cover.webp"
+}

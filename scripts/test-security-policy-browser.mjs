@@ -1,0 +1,75 @@
+import assert from 'node:assert/strict'
+import { createRequire } from 'node:module'
+import { readFile, mkdir, writeFile } from 'node:fs/promises'
+import { protectHtml, sharedSecurityHeaders, appOrigin, domesticOrigin, apiOrigin } from './security-policy.mjs'
+const { chromium } = createRequire(import.meta.url)(process.env.STUDY_PLAYWRIGHT_PATH || 'playwright')
+const html = protectHtml(await readFile('.tmp/security-hardening/release/index.html', 'utf8'))
+assert.equal((html.match(/data-study-security-policy=/g) || []).length, 1)
+assert(protectHtml(html) === html, 'CSP generation is idempotent')
+await mkdir('.tmp/security-audit-20261025', { recursive: true })
+await writeFile('.tmp/security-audit-20261025/csp-index.html', html)
+const browser = await chromium.launch({ channel: 'msedge', headless: true, args: ['--no-proxy-server'] })
+const context = await browser.newContext({ viewport: { width: 1280, height: 900 } })
+const errors = [], violations = [], checks = []
+await context.addInitScript(() => {
+  window.__securityViolations = []
+  document.addEventListener('securitypolicyviolation', event => window.__securityViolations.push({ directive: event.effectiveDirective, blocked: event.blockedURI }))
+})
+await context.route('**/*', async route => {
+  const request = route.request(), url = new URL(request.url()), name = url.pathname.split('/').at(-1)
+  if (url.origin === appOrigin && request.isNavigationRequest()) return route.fulfill({ contentType: 'text/html', headers: sharedSecurityHeaders, body: html })
+  if (url.origin === domesticOrigin) return route.continue()
+  if (url.origin === apiOrigin) {
+    if (name === 'verify_login') return route.fulfill({ json: request.postDataJSON().candidate_password === 'isolated-correct' })
+    if (name === 'check_admin') return route.fulfill({ json: false })
+    if (name === 'create_growth_session') return route.fulfill({ json: { token: 'a'.repeat(64), expires_at: '2099-01-01' } })
+    if (name === 'get_study_growth') return route.fulfill({ json: { revision: 1, data: { days: {}, inventory: {}, slots: {}, lights: {}, draws: [], units: [], spelling: {}, courseSessions: {} } } })
+    if (name === 'save_study_growth_secure') return route.fulfill({ json: true })
+    if (name === 'get_study_room') return route.fulfill({ json: { members: [], messages: [], unread_count: 0 } })
+    if (name === 'get_daily_word_candidates') return route.fulfill({ json: { words: [], new_ids: [], review_ids: [], logs: [] } })
+    return route.fulfill({ json: request.headers().accept?.includes('vnd.pgrst.object') ? null : [] })
+  }
+  return route.abort()
+})
+const page = await context.newPage()
+page.on('pageerror', error => errors.push(error.message))
+try {
+  const response = await page.goto(appOrigin + '/__security-policy-validation', { waitUntil: 'domcontentloaded' })
+  assert.equal(response.headers()['x-content-type-options'], 'nosniff')
+  await page.locator('#study-login input[autocomplete="username"]').fill('isolated_csp')
+  await page.locator('#study-login input[type="password"]').fill('isolated-wrong')
+  await page.locator('#study-login .login-btn').click()
+  await page.locator('#study-login .login-err:visible').waitFor()
+  await page.locator('#study-login input[type="password"]').fill('isolated-correct')
+  await page.locator('#study-login .login-btn').click()
+  await page.locator('.daily-home').waitFor({ timeout: 40000 })
+  checks.push('Hashed native login, incorrect password, successful login, React modules and homepage work under CSP')
+  violations.push(...await page.evaluate(() => window.__securityViolations))
+  assert.deepEqual(violations, [], 'Normal application must not violate CSP')
+  await page.evaluate(() => {
+    const script = document.createElement('script'); script.textContent = 'window.__untrustedInlineExecuted = true'; document.body.append(script)
+    const external = document.createElement('script'); external.src = 'https://security-audit.invalid/injected.js'; document.body.append(external)
+    const object = document.createElement('object'); object.data = 'data:text/html,unsafe'; document.body.append(object)
+  })
+  await page.waitForFunction(() => window.__securityViolations.some(item => item.directive === 'script-src-elem'))
+  assert.equal(await page.evaluate(() => window.__untrustedInlineExecuted), undefined)
+  checks.push('Additional untrusted inline and external scripts are blocked')
+  const embeddedContext = await browser.newContext()
+  await embeddedContext.route('**/*', route => {
+    const url = new URL(route.request().url())
+    if (url.hostname === 'security-audit.invalid') return route.fulfill({ contentType: 'text/html', body: `<iframe src="${appOrigin}/embedded-login"></iframe>` })
+    if (route.request().isNavigationRequest()) return route.fulfill({ contentType: 'text/html', body: html })
+    return route.abort()
+  })
+  const embeddedPage = await embeddedContext.newPage()
+  await embeddedPage.goto('https://security-audit.invalid/frame-harness')
+  const embeddedFrame = embeddedPage.frames().find(frame => frame.url().includes('/embedded-login'))
+  assert(embeddedFrame)
+  assert.equal(await embeddedFrame.evaluate(() => getComputedStyle(document.documentElement).display), 'none')
+  await embeddedContext.close()
+  checks.push('Default-domain fallback hides framed login even without HTTP security headers')
+  assert.deepEqual(errors, [])
+  await page.screenshot({ path: '.tmp/security-audit-20261025/csp-home.png', fullPage: true })
+  await writeFile('.tmp/security-audit-20261025/csp-browser.json', JSON.stringify({ result: 'PASS', checks, normalViolations: violations, blocked: await page.evaluate(() => window.__securityViolations) }, null, 2))
+  console.log(JSON.stringify({ result: 'PASS', checks }))
+} finally { await context.close(); await browser.close() }

@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "bookId": "e-sew-who-c529ef3e",
+  "title": "Sew Who",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-sew-who-c529ef3e/pages/001.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "Sew Who",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.3003472,
+            "y": 0.1830381,
+            "w": 0.3916667,
+            "h": 0.1003757
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-sew-who-c529ef3e/pages/002.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "Sew Who",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2986111,
+            "y": 0.0885668,
+            "w": 0.3934028,
+            "h": 0.099839
+          },
+          "chunks": []
+        },
+        {
+          "hotspotId": "p002-aligned-03",
+          "english": "Focus Question What are the steps for sewing an owl?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2434028,
+            "y": 0.7670424,
+            "w": 0.5010417,
+            "h": 0.1213097
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-sew-who-c529ef3e/pages/004.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "Are you ready to make an owl? Here is what you need to get started.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1430556,
+            "y": 0.7342995,
+            "w": 0.5684028,
+            "h": 0.1282877
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-sew-who-c529ef3e/pages/005.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "Cut two body shapes from brown felt.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1517361,
+            "y": 0.8105207,
+            "w": 0.5729167,
+            "h": 0.0520666
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-sew-who-c529ef3e/pages/006.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "Cut two eyes and one belly from white felt. Cut two wings and one beak from orange felt.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.14375,
+            "y": 0.7342995,
+            "w": 0.7041667,
+            "h": 0.1277509
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-sew-who-c529ef3e/pages/007.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "Pin the eyes on one of the body shapes. Sew them in place.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1513889,
+            "y": 0.7348363,
+            "w": 0.6097222,
+            "h": 0.1277509
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-sew-who-c529ef3e/pages/008.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "Pin the beak under the eyes. Sew it in place.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.14375,
+            "y": 0.7353731,
+            "w": 0.4336806,
+            "h": 0.1272142
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-sew-who-c529ef3e/pages/009.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "Pin the belly under the beak. Sew it in place.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1513889,
+            "y": 0.7353731,
+            "w": 0.4361111,
+            "h": 0.1272142
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-sew-who-c529ef3e/pages/010.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "Pin the wings and sew them in place.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1440972,
+            "y": 0.8115942,
+            "w": 0.5555556,
+            "h": 0.050993
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-sew-who-c529ef3e/pages/011.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "Pin and sew the two body shapes almost together. Place stuffing inside. IO",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1517361,
+            "y": 0.6596887,
+            "w": 0.5065972,
+            "h": 0.2023618
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-sew-who-c529ef3e/pages/012.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "Sew the two body shapes all the way together.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.14375,
+            "y": 0.8105207,
+            "w": 0.7104167,
+            "h": 0.0520666
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p013",
+      "imagePath": "public/raz-reader/library/books/e-sew-who-c529ef3e/pages/013.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p013-aligned-13",
+          "english": "Use markers to finish your owl.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1517361,
+            "y": 0.8105207,
+            "w": 0.459375,
+            "h": 0.0520666
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p014",
+      "imagePath": "public/raz-reader/library/books/e-sew-who-c529ef3e/pages/014.webp",
+      "width": 1600,
+      "height": 1035,
+      "segments": [
+        {
+          "hotspotId": "p014-aligned-14",
+          "english": "sew Who? Connections Writing and Art What is another animal you could sew? Draw a picture and write about the steps for making it. Science What do you know about owls? Share your ideas with a partner.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.0857639,
+            "y": 0.3075684,
+            "w": 0.7024306,
+            "h": 0.4294149
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

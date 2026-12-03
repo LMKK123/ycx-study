@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "id": "e-calming-down-65ec8002",
+  "title": "Calming Down",
+  "level": "E",
+  "revision": "16c2810dcebcf462ab9db54df39ddd34592d764a2bf60fe78b4b53ea05cb80e7",
+  "imageRevision": "641e8ecc044d0d9bde475bc2986a9a8495fbc30cdf40ce2980862fe4062db2f8",
+  "source": "Calming Down.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-calming-down-65ec8002/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.2410091,
+            "y": 0.1305556,
+            "w": 0.4927536,
+            "h": 0.1774306
+          },
+          "audio": "library/audio/42e028f22ee41ee8af95e351b4e6018963a4cba1ff8f41b69d9d4a47b513a7c2.mp3",
+          "audioName": "Calming Down.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 1.33,
+          "text": "Calming Down"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-calming-down-65ec8002/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.252818,
+            "y": 0.0621528,
+            "w": 0.4809447,
+            "h": 0.15625
+          },
+          "audio": "library/audio/42e028f22ee41ee8af95e351b4e6018963a4cba1ff8f41b69d9d4a47b513a7c2.mp3",
+          "audioName": "Calming Down.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 1.33,
+          "text": "Calming Down"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-calming-down-65ec8002/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-aligned-03",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.6913194,
+            "w": 0.4798712,
+            "h": 0.171875
+          },
+          "audio": "library/audio/42e028f22ee41ee8af95e351b4e6018963a4cba1ff8f41b69d9d4a47b513a7c2.mp3",
+          "audioName": "Calming Down.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 3 页原音",
+          "start": 10.04,
+          "end": 16.33,
+          "text": "Everyone feels sometimes. Here are some ways to calm down."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-calming-down-65ec8002/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.7895833,
+            "w": 0.5448202,
+            "h": 0.0736111
+          },
+          "audio": "library/audio/42e028f22ee41ee8af95e351b4e6018963a4cba1ff8f41b69d9d4a47b513a7c2.mp3",
+          "audioName": "Calming Down.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 16.33,
+          "end": 19.83,
+          "text": "You can breathe slowly to calm down."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-calming-down-65ec8002/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.7895833,
+            "w": 0.5507246,
+            "h": 0.0736111
+          },
+          "audio": "library/audio/42e028f22ee41ee8af95e351b4e6018963a4cba1ff8f41b69d9d4a47b513a7c2.mp3",
+          "audioName": "Calming Down.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 19.83,
+          "end": 24.2,
+          "text": "You can count from ten to zero to calm down."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-calming-down-65ec8002/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.7895833,
+            "w": 0.468599,
+            "h": 0.0736111
+          },
+          "audio": "library/audio/42e028f22ee41ee8af95e351b4e6018963a4cba1ff8f41b69d9d4a47b513a7c2.mp3",
+          "audioName": "Calming Down.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 24.2,
+          "end": 27.33,
+          "text": "You can take a walk to calm down."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-calming-down-65ec8002/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1180891,
+            "y": 0.784375,
+            "w": 0.4691358,
+            "h": 0.0777778
+          },
+          "audio": "library/audio/42e028f22ee41ee8af95e351b4e6018963a4cba1ff8f41b69d9d4a47b513a7c2.mp3",
+          "audioName": "Calming Down.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 27.33,
+          "end": 30.69,
+          "text": "You can run outside to calm down."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-calming-down-65ec8002/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.7895833,
+            "w": 0.4669887,
+            "h": 0.0736111
+          },
+          "audio": "library/audio/42e028f22ee41ee8af95e351b4e6018963a4cba1ff8f41b69d9d4a47b513a7c2.mp3",
+          "audioName": "Calming Down.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 30.69,
+          "end": 34.34,
+          "text": "You can sing a song to calm down."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-calming-down-65ec8002/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.7895833,
+            "w": 0.598497,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/42e028f22ee41ee8af95e351b4e6018963a4cba1ff8f41b69d9d4a47b513a7c2.mp3",
+          "audioName": "Calming Down.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 34.34,
+          "end": 38.42,
+          "text": "You can write about your feelings to calm down."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-calming-down-65ec8002/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.7892361,
+            "w": 0.6414385,
+            "h": 0.0739583
+          },
+          "audio": "library/audio/42e028f22ee41ee8af95e351b4e6018963a4cba1ff8f41b69d9d4a47b513a7c2.mp3",
+          "audioName": "Calming Down.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 38.42,
+          "end": 42.28,
+          "text": "You can draw your feelings to calm down."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-calming-down-65ec8002/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.7895833,
+            "w": 0.5920558,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/42e028f22ee41ee8af95e351b4e6018963a4cba1ff8f41b69d9d4a47b513a7c2.mp3",
+          "audioName": "Calming Down.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 42.28,
+          "end": 46.6,
+          "text": "You can think about your feelings to calm down."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-calming-down-65ec8002/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1422437,
+            "y": 0.7895833,
+            "w": 0.5630703,
+            "h": 0.0819444
+          },
+          "audio": "library/audio/42e028f22ee41ee8af95e351b4e6018963a4cba1ff8f41b69d9d4a47b513a7c2.mp3",
+          "audioName": "Calming Down.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 46.6,
+          "end": 51.72,
+          "text": "You can talk about your feelings to calm down."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-calming-down-65ec8002/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8381944,
+            "w": 0.6044015,
+            "h": 0.0333333
+          },
+          "audio": "library/audio/42e028f22ee41ee8af95e351b4e6018963a4cba1ff8f41b69d9d4a47b513a7c2.mp3",
+          "audioName": "Calming Down.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 51.72,
+          "end": 54.91,
+          "text": "It's okay if you feel angry."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-calming-down-65ec8002/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8381944,
+            "w": 0.5732689,
+            "h": 0.0333333
+          },
+          "audio": "library/audio/42e028f22ee41ee8af95e351b4e6018963a4cba1ff8f41b69d9d4a47b513a7c2.mp3",
+          "audioName": "Calming Down.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 54.91,
+          "end": 57.1,
+          "text": "How do you calm down?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p015",
+      "pdfPage": 15,
+      "image": "library/books/e-calming-down-65ec8002/pages/015.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/42e028f22ee41ee8af95e351b4e6018963a4cba1ff8f41b69d9d4a47b513a7c2.mp3",
+  "fullAudioName": "Calming Down.mp3",
+  "cover": "library/books/e-calming-down-65ec8002/cover.webp"
+}

@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "e-what-s-for-dinner-e979240f",
+  "title": "What's for Dinner",
+  "level": "E",
+  "revision": "e1622e638cae0d1e58953b7bfde5fe2f9c6d50f4b4e077d9fbdd950a72cb5652",
+  "source": "E.PDF/What's for Dinner.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-what-s-for-dinner-e979240f/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.1661304,
+            "y": 0.1097292,
+            "w": 0.034975,
+            "h": 0.022625
+          },
+          "audio": "library/audio/3dcb4836af29091b17700262e29f46b272c5e0ee973fbe69fb57b3d585cb0362.mp3",
+          "audioName": "raz_whatsfordinner_le16_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-what-s-for-dinner-e979240f/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.1171659,
+            "y": 0.0701354,
+            "w": 0.0349742,
+            "h": 0.0203594
+          },
+          "audio": "library/audio/3dcb4836af29091b17700262e29f46b272c5e0ee973fbe69fb57b3d585cb0362.mp3",
+          "audioName": "raz_whatsfordinner_le16_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-what-s-for-dinner-e979240f/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1311554,
+            "y": 0.830313,
+            "w": 0.034975,
+            "h": 0.0214932
+          },
+          "audio": "library/audio/ec93960cd8d438680aaf956641dc3b9623d45e8c47b4cedeaef8a50b60cd373f.mp3",
+          "audioName": "raz_whatsfordinner_le16_p3_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-what-s-for-dinner-e979240f/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1416481,
+            "y": 0.7296349,
+            "w": 0.0367238,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/8fdea4a198552bd4f39c6f0b4f17b77697178d63de80043203d20f11889a9135.mp3",
+          "audioName": "raz_whatsfordinner_le16_p4_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-what-s-for-dinner-e979240f/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1381506,
+            "y": 0.6798615,
+            "w": 0.0367238,
+            "h": 0.022624
+          },
+          "audio": "library/audio/1bc2152a4cf9060f700303b04f57e7dca826d3dc5e01bad1e29a723838cc9bea.mp3",
+          "audioName": "raz_whatsfordinner_le16_p5_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-what-s-for-dinner-e979240f/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1416481,
+            "y": 0.7285036,
+            "w": 0.045467,
+            "h": 0.0260177
+          },
+          "audio": "library/audio/0143b3151cee352e26b10eb35cf49b8e38e2b2cbc5e029589a22f7b2842b89bd.mp3",
+          "audioName": "raz_whatsfordinner_le16_p6_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-what-s-for-dinner-e979240f/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1329042,
+            "y": 0.7296349,
+            "w": 0.0402214,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/87e5d67fab62987b007428b36a56c34b72df06cf4545a7d093e58db27cab09aa.mp3",
+          "audioName": "raz_whatsfordinner_le16_p7_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-what-s-for-dinner-e979240f/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1468945,
+            "y": 0.6798615,
+            "w": 0.0384718,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/356fb002b31de6babb4b13303183d201de4be298332512042897d949296c7e50.mp3",
+          "audioName": "raz_whatsfordinner_le16_p8_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-what-s-for-dinner-e979240f/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.1329042,
+            "y": 0.6843859,
+            "w": 0.0402214,
+            "h": 0.0214932
+          },
+          "audio": "library/audio/f89927074ae93424626ef792e143e07a3329f9b18e49715715af981a88f2ef30.mp3",
+          "audioName": "raz_whatsfordinner_le16_p9_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-what-s-for-dinner-e979240f/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1521401,
+            "y": 0.6832547,
+            "w": 0.0402214,
+            "h": 0.0226245
+          },
+          "audio": "library/audio/8957e2571a52d418b0e36d8ebd980797357521d9ce2f17eaff365de1506ce4cc.mp3",
+          "audioName": "raz_whatsfordinner_le16_p10_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-what-s-for-dinner-e979240f/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-a001",
+          "rect": {
+            "x": 0.134653,
+            "y": 0.7296349,
+            "w": 0.0402214,
+            "h": 0.0260177
+          },
+          "audio": "library/audio/6853d26f14d780947dff3982b224ac231810f333b50a6bddf160eb2a58cf2db3.mp3",
+          "audioName": "raz_whatsfordinner_le16_p11_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 11 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-what-s-for-dinner-e979240f/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-a001",
+          "rect": {
+            "x": 0.1398994,
+            "y": 0.7782771,
+            "w": 0.0367238,
+            "h": 0.024887
+          },
+          "audio": "library/audio/a7d6cb9f70bdd162cc0c344485520de7a48c7e6805c70fbe4bb89d2546598ac2.mp3",
+          "audioName": "raz_whatsfordinner_le16_p12_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 12 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-what-s-for-dinner-e979240f/pages/013.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/f78be706d11912af96f5aefc789c7185f20626bc9ea30f8c1c455c210d033143.mp3",
+  "fullAudioName": "What's for Dinner.mp3",
+  "cover": "library/books/e-what-s-for-dinner-e979240f/cover.webp"
+}

@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-try-try-again-5dd63c0c",
+  "title": "Try, Try Again",
+  "level": "E",
+  "revision": "18f8985e64c6faa9c6cc82d005851665904e536e649fd57b5be43bd825f6a75c",
+  "imageRevision": "b7346406f882276f9c456d3f3a6eb7e451f2a66fb5e65b03a195391f5f5c551b",
+  "source": "Try, Try Again.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-try-try-again-5dd63c0c/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.3209877,
+            "y": 0.2236111,
+            "w": 0.4406871,
+            "h": 0.0847222
+          },
+          "audio": "library/audio/7eab0999fff1d3d100b1d11fcdcb6ad9f4426188de60935fb258e788ee388b1d.mp3",
+          "audioName": "Try, Try Again.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 2.27,
+          "text": "Try, Try Again"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-try-try-again-5dd63c0c/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.2801932,
+            "y": 0.0631944,
+            "w": 0.4288782,
+            "h": 0.1770833
+          },
+          "audio": "library/audio/7eab0999fff1d3d100b1d11fcdcb6ad9f4426188de60935fb258e788ee388b1d.mp3",
+          "audioName": "Try, Try Again.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 2.27,
+          "text": "Try, Try Again"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.1551261,
+            "y": 0.7513889,
+            "w": 0.6312399,
+            "h": 0.1177083
+          },
+          "audio": "library/audio/7eab0999fff1d3d100b1d11fcdcb6ad9f4426188de60935fb258e788ee388b1d.mp3",
+          "audioName": "Try, Try Again.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 9.28,
+          "end": 16.88,
+          "text": "Focus Question How does Sonia change during the story?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-try-try-again-5dd63c0c/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-try-try-again-5dd63c0c/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.7597222,
+            "w": 0.7155126,
+            "h": 0.1315972
+          },
+          "audio": "library/audio/7eab0999fff1d3d100b1d11fcdcb6ad9f4426188de60935fb258e788ee388b1d.mp3",
+          "audioName": "Try, Try Again.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 16.88,
+          "end": 25.2,
+          "text": "Sonia studied the monkey bars. She wanted to make it all the way across."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-try-try-again-5dd63c0c/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.8086806,
+            "w": 0.6918948,
+            "h": 0.0767361
+          },
+          "audio": "library/audio/7eab0999fff1d3d100b1d11fcdcb6ad9f4426188de60935fb258e788ee388b1d.mp3",
+          "audioName": "Try, Try Again.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 25.2,
+          "end": 31.52,
+          "text": "Sonia watched Aiden make it. She tried too, but failed."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-try-try-again-5dd63c0c/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.6672034,
+            "h": 0.0767361
+          },
+          "audio": "library/audio/7eab0999fff1d3d100b1d11fcdcb6ad9f4426188de60935fb258e788ee388b1d.mp3",
+          "audioName": "Try, Try Again.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 31.52,
+          "end": 37.79,
+          "text": "Sonia watched Ruby make it. She tried too, but failed."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-try-try-again-5dd63c0c/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.1594203,
+            "y": 0.8041667,
+            "w": 0.691358,
+            "h": 0.0857639
+          },
+          "audio": "library/audio/7eab0999fff1d3d100b1d11fcdcb6ad9f4426188de60935fb258e788ee388b1d.mp3",
+          "audioName": "Try, Try Again.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 37.79,
+          "end": 43.64,
+          "text": "Oil Sonia watched Pedro make it. She tried too, but failed."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-try-try-again-5dd63c0c/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.7219538,
+            "h": 0.0767361
+          },
+          "audio": "library/audio/7eab0999fff1d3d100b1d11fcdcb6ad9f4426188de60935fb258e788ee388b1d.mp3",
+          "audioName": "Try, Try Again.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 43.64,
+          "end": 50.3,
+          "text": "Sonia watched Hannah make it. She tried too, but failed."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-try-try-again-5dd63c0c/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.8086806,
+            "w": 0.6940419,
+            "h": 0.0767361
+          },
+          "audio": "library/audio/7eab0999fff1d3d100b1d11fcdcb6ad9f4426188de60935fb258e788ee388b1d.mp3",
+          "audioName": "Try, Try Again.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 50.3,
+          "end": 57.08,
+          "text": "Sonia watched Derek make it. She tried too, but failed."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-try-try-again-5dd63c0c/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.6736447,
+            "h": 0.0767361
+          },
+          "audio": "library/audio/7eab0999fff1d3d100b1d11fcdcb6ad9f4426188de60935fb258e788ee388b1d.mp3",
+          "audioName": "Try, Try Again.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 57.08,
+          "end": 64.19,
+          "text": "Sonia watched Josie make it. She tried too, but failed."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-try-try-again-5dd63c0c/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.8086806,
+            "w": 0.6484165,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/7eab0999fff1d3d100b1d11fcdcb6ad9f4426188de60935fb258e788ee388b1d.mp3",
+          "audioName": "Try, Try Again.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 64.19,
+          "end": 70.05,
+          "text": "Every time Sonia tried, her muscles got a little stronger."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-try-try-again-5dd63c0c/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1304348,
+            "y": 0.7597222,
+            "w": 0.7176597,
+            "h": 0.1256944
+          },
+          "audio": "library/audio/7eab0999fff1d3d100b1d11fcdcb6ad9f4426188de60935fb258e788ee388b1d.mp3",
+          "audioName": "Try, Try Again.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 70.05,
+          "end": 78.02,
+          "text": "One day, Sonia made it across at last. Zaki tried too, but failed."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-try-try-again-5dd63c0c/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.1261406,
+            "y": 0.8086806,
+            "w": 0.6162104,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/7eab0999fff1d3d100b1d11fcdcb6ad9f4426188de60935fb258e788ee388b1d.mp3",
+          "audioName": "Try, Try Again.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 78.02,
+          "end": 84.07,
+          "text": "Sonia helped him up. \"Try, try again,\" Sonia said."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-try-try-again-5dd63c0c/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.1674718,
+            "y": 0.2645833,
+            "w": 0.6725711,
+            "h": 0.4347222
+          },
+          "audio": "library/audio/7eab0999fff1d3d100b1d11fcdcb6ad9f4426188de60935fb258e788ee388b1d.mp3",
+          "audioName": "Try, Try Again.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 84.07,
+          "end": 116.94,
+          "text": "Try, Try Again Connections Writing and Art How would you help Sonia? Draw a picture and write about it. Math To make it across the monkey bars, Sonia has to grab ten bars. If Sonia crosses the monkey bars six times, how many bars will she grab in all? Tell a friend how you found your answer. A-z"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/7eab0999fff1d3d100b1d11fcdcb6ad9f4426188de60935fb258e788ee388b1d.mp3",
+  "fullAudioName": "Try, Try Again.mp3",
+  "cover": "library/books/e-try-try-again-5dd63c0c/cover.webp"
+}

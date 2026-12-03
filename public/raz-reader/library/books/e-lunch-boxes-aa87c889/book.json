@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "id": "e-lunch-boxes-aa87c889",
+  "title": "Lunch Boxes",
+  "level": "E",
+  "revision": "9dedc1478f0139670234ade0486d836b8184d12e8910a2720543e2c7068844ef",
+  "imageRevision": "0eefeff94dd7bab1f367dad558ddf80993efdaada7b4783ac51d87ff000a7b79",
+  "source": "Lunch Boxes.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-lunch-boxes-aa87c889/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-aligned-01",
+          "rect": {
+            "x": 0.3333333,
+            "y": 0.2239583,
+            "w": 0.3220612,
+            "h": 0.0631944
+          },
+          "audio": "library/audio/6344c53bc1314317338816abd851bb106598241b644fc47131ad571fc0f95bb7.mp3",
+          "audioName": "Lunch Boxes.mp3",
+          "sourceType": "aligned",
+          "order": 0,
+          "label": "播放第 1 页原音",
+          "start": 0,
+          "end": 2.89,
+          "text": "Lunch Boxes"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-lunch-boxes-aa87c889/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-aligned-02",
+          "rect": {
+            "x": 0.3258186,
+            "y": 0.0635417,
+            "w": 0.3354804,
+            "h": 0.1552083
+          },
+          "audio": "library/audio/6344c53bc1314317338816abd851bb106598241b644fc47131ad571fc0f95bb7.mp3",
+          "audioName": "Lunch Boxes.mp3",
+          "sourceType": "aligned",
+          "order": 1,
+          "label": "播放第 2 页原音",
+          "start": 0,
+          "end": 2.89,
+          "text": "Lunch Boxes"
+        },
+        {
+          "id": "p002-aligned-03",
+          "rect": {
+            "x": 0.1551261,
+            "y": 0.7135417,
+            "w": 0.5362319,
+            "h": 0.15
+          },
+          "audio": "library/audio/6344c53bc1314317338816abd851bb106598241b644fc47131ad571fc0f95bb7.mp3",
+          "audioName": "Lunch Boxes.mp3",
+          "sourceType": "aligned",
+          "order": 2,
+          "label": "播放第 2 页原音",
+          "start": 6.44,
+          "end": 15.07,
+          "text": "Focus Question What do old lunch boxes and new lunch boxes have in common?"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-lunch-boxes-aa87c889/pages/003.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-lunch-boxes-aa87c889/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-aligned-04",
+          "rect": {
+            "x": 0.1315083,
+            "y": 0.6621528,
+            "w": 0.5936661,
+            "h": 0.2208333
+          },
+          "audio": "library/audio/6344c53bc1314317338816abd851bb106598241b644fc47131ad571fc0f95bb7.mp3",
+          "audioName": "Lunch Boxes.mp3",
+          "sourceType": "aligned",
+          "order": 3,
+          "label": "播放第 4 页原音",
+          "start": 15.07,
+          "end": 26.29,
+          "text": "Lunch boxes have been around for a long time. Old lunch boxes and new lunch boxes have much in common."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-lunch-boxes-aa87c889/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-aligned-05",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.8086806,
+            "w": 0.5056361,
+            "h": 0.0743056
+          },
+          "audio": "library/audio/6344c53bc1314317338816abd851bb106598241b644fc47131ad571fc0f95bb7.mp3",
+          "audioName": "Lunch Boxes.mp3",
+          "sourceType": "aligned",
+          "order": 4,
+          "label": "播放第 5 页原音",
+          "start": 26.29,
+          "end": 29.92,
+          "text": "Some old lunch boxes round."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-lunch-boxes-aa87c889/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-aligned-06",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.5056361,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/6344c53bc1314317338816abd851bb106598241b644fc47131ad571fc0f95bb7.mp3",
+          "audioName": "Lunch Boxes.mp3",
+          "sourceType": "aligned",
+          "order": 5,
+          "label": "播放第 6 页原音",
+          "start": 29.92,
+          "end": 33.68,
+          "text": "Some old lunch boxes rectangles."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-lunch-boxes-aa87c889/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-aligned-07",
+          "rect": {
+            "x": 0.201825,
+            "y": 0.8041667,
+            "w": 0.5029522,
+            "h": 0.1010417
+          },
+          "audio": "library/audio/6344c53bc1314317338816abd851bb106598241b644fc47131ad571fc0f95bb7.mp3",
+          "audioName": "Lunch Boxes.mp3",
+          "sourceType": "aligned",
+          "order": 6,
+          "label": "播放第 7 页原音",
+          "start": 33.68,
+          "end": 37.05,
+          "text": "Some old lunch boxes were plain."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-lunch-boxes-aa87c889/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-aligned-08",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.8090278,
+            "w": 0.5056361,
+            "h": 0.0791667
+          },
+          "audio": "library/audio/6344c53bc1314317338816abd851bb106598241b644fc47131ad571fc0f95bb7.mp3",
+          "audioName": "Lunch Boxes.mp3",
+          "sourceType": "aligned",
+          "order": 7,
+          "label": "播放第 8 页原音",
+          "start": 37.05,
+          "end": 40.49,
+          "text": "Some old lunch boxes were"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-lunch-boxes-aa87c889/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-aligned-09",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.8086806,
+            "w": 0.5308642,
+            "h": 0.0743056
+          },
+          "audio": "library/audio/6344c53bc1314317338816abd851bb106598241b644fc47131ad571fc0f95bb7.mp3",
+          "audioName": "Lunch Boxes.mp3",
+          "sourceType": "aligned",
+          "order": 8,
+          "label": "播放第 9 页原音",
+          "start": 40.49,
+          "end": 44.74,
+          "text": "Some new lunch boxes are still round."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-lunch-boxes-aa87c889/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-aligned-10",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.5308642,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/6344c53bc1314317338816abd851bb106598241b644fc47131ad571fc0f95bb7.mp3",
+          "audioName": "Lunch Boxes.mp3",
+          "sourceType": "aligned",
+          "order": 9,
+          "label": "播放第 10 页原音",
+          "start": 44.74,
+          "end": 48.76,
+          "text": "Some new lunch boxes are still rectangles."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-lunch-boxes-aa87c889/pages/011.webp",
+      "hotspots": [
+        {
+          "id": "p011-aligned-11",
+          "rect": {
+            "x": 0.1433172,
+            "y": 0.8086806,
+            "w": 0.5308642,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/6344c53bc1314317338816abd851bb106598241b644fc47131ad571fc0f95bb7.mp3",
+          "audioName": "Lunch Boxes.mp3",
+          "sourceType": "aligned",
+          "order": 10,
+          "label": "播放第 11 页原音",
+          "start": 48.76,
+          "end": 53.25,
+          "text": "Some new lunch boxes are still plain."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p012",
+      "pdfPage": 12,
+      "image": "library/books/e-lunch-boxes-aa87c889/pages/012.webp",
+      "hotspots": [
+        {
+          "id": "p012-aligned-12",
+          "rect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.5308642,
+            "h": 0.0826389
+          },
+          "audio": "library/audio/6344c53bc1314317338816abd851bb106598241b644fc47131ad571fc0f95bb7.mp3",
+          "audioName": "Lunch Boxes.mp3",
+          "sourceType": "aligned",
+          "order": 11,
+          "label": "播放第 12 页原音",
+          "start": 53.25,
+          "end": 57.28,
+          "text": "Some new lunch boxes are still fancy."
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p013",
+      "pdfPage": 13,
+      "image": "library/books/e-lunch-boxes-aa87c889/pages/013.webp",
+      "hotspots": [
+        {
+          "id": "p013-aligned-13",
+          "rect": {
+            "x": 0.143854,
+            "y": 0.7111111,
+            "w": 0.5517982,
+            "h": 0.1802083
+          },
+          "audio": "library/audio/6344c53bc1314317338816abd851bb106598241b644fc47131ad571fc0f95bb7.mp3",
+          "audioName": "Lunch Boxes.mp3",
+          "sourceType": "aligned",
+          "order": 12,
+          "label": "播放第 13 页原音",
+          "start": 57.28,
+          "end": 65.75,
+          "text": "Lunch boxes have been around for a long time. Lunch has been around even longer!"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    },
+    {
+      "id": "p014",
+      "pdfPage": 14,
+      "image": "library/books/e-lunch-boxes-aa87c889/pages/014.webp",
+      "hotspots": [
+        {
+          "id": "p014-aligned-14",
+          "rect": {
+            "x": 0.1674718,
+            "y": 0.3479167,
+            "w": 0.6661299,
+            "h": 0.3954861
+          },
+          "audio": "library/audio/6344c53bc1314317338816abd851bb106598241b644fc47131ad571fc0f95bb7.mp3",
+          "audioName": "Lunch Boxes.mp3",
+          "sourceType": "aligned",
+          "order": 13,
+          "label": "播放第 14 页原音",
+          "start": 65.75,
+          "end": 90.14,
+          "text": "Lunch Boxes Connections Writing and Art How would you decorate a lunch box? Draw a picture and write about it. Math Make a bar graph representing the different types of lunch boxes that your classmates bring to school. A-z"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1035,
+      "height": 1600
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/6344c53bc1314317338816abd851bb106598241b644fc47131ad571fc0f95bb7.mp3",
+  "fullAudioName": "Lunch Boxes.mp3",
+  "cover": "library/books/e-lunch-boxes-aa87c889/cover.webp"
+}

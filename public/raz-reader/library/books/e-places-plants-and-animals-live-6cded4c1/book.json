@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "id": "e-places-plants-and-animals-live-6cded4c1",
+  "title": "Places Plants and Animals Live",
+  "level": "E",
+  "revision": "1884662b1d54d6e10df49e6588bc7f99a7d0c4e93bbad394f097729054788c49",
+  "source": "E.PDF/Places Plants and Animals Live.pdf",
+  "pages": [
+    {
+      "id": "p001",
+      "pdfPage": 1,
+      "image": "library/books/e-places-plants-and-animals-live-6cded4c1/pages/001.webp",
+      "hotspots": [
+        {
+          "id": "p001-a001",
+          "rect": {
+            "x": 0.2605042,
+            "y": 0.1561111,
+            "w": 0.0153667,
+            "h": 0.0203543
+          },
+          "audio": "library/audio/24fa1deed98a9f17f2a01d38c0d587f69a1da795eacc6414f12b6f4d2c7bec6a.mp3",
+          "audioName": "raz_placesplantsandanimalslive_le21_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 1 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p002",
+      "pdfPage": 2,
+      "image": "library/books/e-places-plants-and-animals-live-6cded4c1/pages/002.webp",
+      "hotspots": [
+        {
+          "id": "p002-a001",
+          "rect": {
+            "x": 0.2283068,
+            "y": 0.0972866,
+            "w": 0.0146349,
+            "h": 0.023752
+          },
+          "audio": "library/audio/24fa1deed98a9f17f2a01d38c0d587f69a1da795eacc6414f12b6f4d2c7bec6a.mp3",
+          "audioName": "raz_placesplantsandanimalslive_le21_title_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 2 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p003",
+      "pdfPage": 3,
+      "image": "library/books/e-places-plants-and-animals-live-6cded4c1/pages/003.webp",
+      "hotspots": [
+        {
+          "id": "p003-a001",
+          "rect": {
+            "x": 0.1236661,
+            "y": 0.6572343,
+            "w": 0.0160984,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/874f002ef830954f9cce9b83cba6fd50eec5f4cc9d124531ee31a13ba3d04090.mp3",
+          "audioName": "raz_placesplantsandanimalslive_le21_p3_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 3 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p004",
+      "pdfPage": 4,
+      "image": "library/books/e-places-plants-and-animals-live-6cded4c1/pages/004.webp",
+      "hotspots": [
+        {
+          "id": "p004-a001",
+          "rect": {
+            "x": 0.1287885,
+            "y": 0.7307625,
+            "w": 0.0160984,
+            "h": 0.0248873
+          },
+          "audio": "library/audio/3808e6fa0a2c174f6871cde5cac2990a25150b1274f4530cc42008c0ee96af3f.mp3",
+          "audioName": "raz_placesplantsandanimalslive_le21_p4_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 4 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p005",
+      "pdfPage": 5,
+      "image": "library/books/e-places-plants-and-animals-live-6cded4c1/pages/005.webp",
+      "hotspots": [
+        {
+          "id": "p005-a001",
+          "rect": {
+            "x": 0.1200073,
+            "y": 0.7251071,
+            "w": 0.017562,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/90c7af8002d6c758affbaaa26c8575cb82b27ff10e3dcf4c7ab9a56ae898c24b.mp3",
+          "audioName": "raz_placesplantsandanimalslive_le21_p5_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 5 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p006",
+      "pdfPage": 6,
+      "image": "library/books/e-places-plants-and-animals-live-6cded4c1/pages/006.webp",
+      "hotspots": [
+        {
+          "id": "p006-a001",
+          "rect": {
+            "x": 0.1265932,
+            "y": 0.7285,
+            "w": 0.0168302,
+            "h": 0.0226248
+          },
+          "audio": "library/audio/b84bd8e081377e465cb265c8cd0776b726a0cabc00e8b12ebb10dfef89f9702b.mp3",
+          "audioName": "raz_placesplantsandanimalslive_le21_p6_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 6 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p007",
+      "pdfPage": 7,
+      "image": "library/books/e-places-plants-and-animals-live-6cded4c1/pages/007.webp",
+      "hotspots": [
+        {
+          "id": "p007-a001",
+          "rect": {
+            "x": 0.1207391,
+            "y": 0.7262383,
+            "w": 0.0160984,
+            "h": 0.0248865
+          },
+          "audio": "library/audio/be43b8c7faa7397c70175c3e54e34bd6dbd7eb6c3cb80aa514b4ea4ce34ff072.mp3",
+          "audioName": "raz_placesplantsandanimalslive_le21_p7_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 7 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p008",
+      "pdfPage": 8,
+      "image": "library/books/e-places-plants-and-animals-live-6cded4c1/pages/008.webp",
+      "hotspots": [
+        {
+          "id": "p008-a001",
+          "rect": {
+            "x": 0.1295203,
+            "y": 0.7273688,
+            "w": 0.0153667,
+            "h": 0.0248873
+          },
+          "audio": "library/audio/0a1619ef91e0516ff87e02bf05286ee72f67ff4185d2160c198ae33c26a4461c.mp3",
+          "audioName": "raz_placesplantsandanimalslive_le21_p8_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 8 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p009",
+      "pdfPage": 9,
+      "image": "library/books/e-places-plants-and-animals-live-6cded4c1/pages/009.webp",
+      "hotspots": [
+        {
+          "id": "p009-a001",
+          "rect": {
+            "x": 0.117812,
+            "y": 0.6515781,
+            "w": 0.0175625,
+            "h": 0.0237552
+          },
+          "audio": "library/audio/e6ab92874a728b69e17195a7a76d1895df36dba89979b2f9e1891f74580ae474.mp3",
+          "audioName": "raz_placesplantsandanimalslive_le21_p9_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 9 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p010",
+      "pdfPage": 10,
+      "image": "library/books/e-places-plants-and-animals-live-6cded4c1/pages/010.webp",
+      "hotspots": [
+        {
+          "id": "p010-a001",
+          "rect": {
+            "x": 0.1243979,
+            "y": 0.733025,
+            "w": 0.0160984,
+            "h": 0.0226248
+          },
+          "audio": "library/audio/d9f4e578b703941db3e10ed910e4123ab6b86a3d218a21d4f53e852de7054488.mp3",
+          "audioName": "raz_placesplantsandanimalslive_le21_p10_text.mp3",
+          "sourceType": "richmedia",
+          "order": 0,
+          "label": "播放第 10 页原音"
+        }
+      ],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    },
+    {
+      "id": "p011",
+      "pdfPage": 11,
+      "image": "library/books/e-places-plants-and-animals-live-6cded4c1/pages/011.webp",
+      "hotspots": [],
+      "unsupportedMedia": [],
+      "width": 1600,
+      "height": 1035
+    }
+  ],
+  "issues": [],
+  "fullAudio": "library/audio/963140b70d40240f19d210b72d50e45b091375704c4d4568f7da9be1af45f7bc.mp3",
+  "fullAudioName": "Places Plants and Animals Live.mp3",
+  "cover": "library/books/e-places-plants-and-animals-live-6cded4c1/cover.webp"
+}

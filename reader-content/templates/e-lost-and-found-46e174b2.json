@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "bookId": "e-lost-and-found-46e174b2",
+  "title": "Lost and Found",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-lost-and-found-46e174b2/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "Lost and Found",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2302738,
+            "y": 0.1322917,
+            "w": 0.5276436,
+            "h": 0.1694444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-lost-and-found-46e174b2/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "Lost and Found",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2302738,
+            "y": 0.0586806,
+            "w": 0.5276436,
+            "h": 0.1697917
+          },
+          "chunks": []
+        },
+        {
+          "hotspotId": "p002-aligned-03",
+          "english": "Focus Question What should you do if you get lost in a store?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1551261,
+            "y": 0.7513889,
+            "w": 0.6097692,
+            "h": 0.1104167
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-lost-and-found-46e174b2/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "I'm lost in the store.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.8576389,
+            "w": 0.4557166,
+            "h": 0.0256944
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-lost-and-found-46e174b2/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "Where is Mom?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1213097,
+            "y": 0.8493056,
+            "w": 0.3574879,
+            "h": 0.0329861
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-lost-and-found-46e174b2/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "Should I go outside? No. Mom can't find me there.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.7597222,
+            "w": 0.5856146,
+            "h": 0.1232639
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-lost-and-found-46e174b2/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "Should I ask her for help? No. She's a stranger.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1433172,
+            "y": 0.7597222,
+            "w": 0.6065486,
+            "h": 0.1315972
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-lost-and-found-46e174b2/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "Should I ask him for help? No. He's a stranger.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.7597222,
+            "w": 0.6076221,
+            "h": 0.1315972
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-lost-and-found-46e174b2/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "Should I ask them for help? No. They're strangers.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1433172,
+            "y": 0.7597222,
+            "w": 0.6430488,
+            "h": 0.1315972
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-lost-and-found-46e174b2/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "Should I ask that salesperson for help? He's a safe stranger. He has a nametag. He's busy though.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.129898,
+            "y": 0.6618056,
+            "w": 0.6838433,
+            "h": 0.2295139
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-lost-and-found-46e174b2/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "Should I ask that guard for help? She's a safe stranger. She has a uniform.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.7107639,
+            "w": 0.5523349,
+            "h": 0.1725694
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-lost-and-found-46e174b2/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "Yes. I tell her that I'm lost. She calls Mom.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1304348,
+            "y": 0.7604167,
+            "w": 0.5018787,
+            "h": 0.1229167
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p013",
+      "imagePath": "public/raz-reader/library/books/e-lost-and-found-46e174b2/pages/013.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p013-aligned-13",
+          "english": "I'm so happy to see Mom! Mom says I did the right thing. I stayed put and only talked to safe strangers.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1282877,
+            "y": 0.7055556,
+            "w": 0.7187332,
+            "h": 0.1847222
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p014",
+      "imagePath": "public/raz-reader/library/books/e-lost-and-found-46e174b2/pages/014.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p014-aligned-14",
+          "english": "Lost and Found Connections Writing and Art Draw two pictures of the girl, one from the beginning of the story and one from the end. For each picture, write a sentence that describes her feelings at the time. Social Studies Create a poster giving your classmates tips about how to stay safe if they get lost. Hang up your poster in your classroom. A-z",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1674718,
+            "y": 0.2399306,
+            "w": 0.6709608,
+            "h": 0.5131944
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}

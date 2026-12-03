@@ -1,0 +1,34 @@
+.word-learning-overview{margin:28px 0 24px}
+.word-activity-strip{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:32px;padding:26px 28px;background:#fff;border:1px solid var(--line,#d8e7f5);border-radius:18px;box-shadow:0 10px 32px #4f84b407}
+.word-weekly-activity,.word-monthly-activity{min-width:0}
+.word-weekly-activity .word-insight-chart{margin:28px 0 0}
+.word-monthly-activity{border-left:1px solid #e6eff8;padding-left:32px}
+.word-month-label{font-size:11px;color:#6585a3;white-space:nowrap}
+.word-month-calendar{display:flex;justify-content:center;gap:10px;margin:22px auto 12px}
+.word-month-weekdays{display:grid;grid-template-rows:repeat(7,24px);gap:5px;color:#8b9caf;font-size:10px;text-align:center;align-items:center}
+.word-month-grid{display:grid;grid-template-rows:repeat(7,24px);grid-auto-columns:24px;grid-auto-flow:column;gap:5px}
+.word-month-cell{padding:0;border:0;border-radius:5px;display:grid;place-items:center;font-size:10px;font-weight:600;line-height:1;cursor:pointer;font-variant-numeric:tabular-nums;transition:transform .15s}
+.word-month-cell:hover{transform:translateY(-2px)}
+.word-month-cell.today{box-shadow:inset 0 0 0 1.5px #286fb4}
+.word-month-cell:focus-visible{outline:2px solid #286fb4;outline-offset:2px}
+.word-month-cell[aria-pressed=true]{outline:2px solid #78a9d3;outline-offset:2px}
+.word-month-cell.future{color:#b6c6d5;background:#f6f8fb}
+.word-month-detail{min-height:18px;margin:12px 0 10px;text-align:center;font-size:11px;color:#607f9a;line-height:1.6}
+.word-month-legend{display:flex;justify-content:center;align-items:center;gap:5px;font-size:10px;color:#7b92a8}
+.word-month-legend i{display:block;width:11px;height:11px;border-radius:3px}
+.word-month-legend>span:first-child{margin-right:3px}.word-month-legend>span:last-child{margin-left:3px}
+.word-monthly-activity .level-0{background:#edf2f7;color:#9aafc1}
+.word-monthly-activity .level-1{background:#d6e9fb;color:#5d85a9}
+.word-monthly-activity .level-2{background:#95c4ef;color:#326c9f}
+.word-monthly-activity .level-3{background:#4b96d5;color:#fff}
+.word-monthly-activity .level-4{background:#175ca8;color:#fff}
+.word-number-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}
+.word-number-card{min-width:0;padding:28px 30px;background:#fff;border:1px solid var(--line,#d8e7f5);border-radius:18px;box-shadow:0 10px 32px #4f84b407}
+.word-number-card h2{margin:0;color:#456983;font-size:16px;font-weight:600;line-height:1.6}
+.word-stat-number{display:flex;align-items:baseline;gap:9px;font-size:clamp(60px,7vw,88px);font-weight:750;letter-spacing:-3px;line-height:1.2;margin:22px 0 14px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;flex-wrap:wrap}
+.word-stat-number>span{font-size:26px;font-weight:600;letter-spacing:0}
+.word-stat-number.tone-green{color:#249665}.word-stat-number.tone-blue{color:#2c77bb}.word-stat-number.tone-red{color:#d34e53}.word-stat-number.tone-empty{color:#a6bacb}
+.word-number-card p{margin:0;color:#8b9fb2;font-size:11px;line-height:1.7;overflow-wrap:anywhere}
+.word-course-shortcut{display:flex;justify-content:flex-end;margin-top:12px}.word-course-shortcut button{background:transparent;color:#397fb6;padding:7px 0;font-size:12px}
+@media(max-width:760px){.word-activity-strip{grid-template-columns:1fr;gap:24px;padding:23px 20px}.word-monthly-activity{border-left:0;border-top:1px solid #e6eff8;padding:22px 0 0}.word-number-cards{gap:12px}.word-number-card{padding:22px 18px}.word-number-card h2{font-size:13px}.word-stat-number{font-size:58px;letter-spacing:-2px;gap:5px}.word-stat-number>span{font-size:19px}.word-month-grid{grid-template-rows:repeat(7,26px);grid-auto-columns:26px}.word-month-weekdays{grid-template-rows:repeat(7,26px)}}
+@media(max-width:370px){.word-number-cards{grid-template-columns:1fr}.word-insight-heading{flex-wrap:wrap}.word-stat-number{font-size:64px}}

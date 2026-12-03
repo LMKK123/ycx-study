@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "bookId": "e-arctic-animals-daf7c253",
+  "title": "Arctic Animals",
+  "pages": [
+    {
+      "pageId": "p001",
+      "imagePath": "public/raz-reader/library/books/e-arctic-animals-daf7c253/pages/001.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p001-aligned-01",
+          "english": "Arctic Animals",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2619431,
+            "y": 0.1177083,
+            "w": 0.4610843,
+            "h": 0.1548611
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p002",
+      "imagePath": "public/raz-reader/library/books/e-arctic-animals-daf7c253/pages/002.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p002-aligned-02",
+          "english": "Arctic Animals",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.2619431,
+            "y": 0.071875,
+            "w": 0.4610843,
+            "h": 0.1534722
+          },
+          "chunks": []
+        },
+        {
+          "hotspotId": "p002-aligned-03",
+          "english": "Focus Question Which animals live in the Arctic?",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1551261,
+            "y": 0.7902778,
+            "w": 0.6484165,
+            "h": 0.0715278
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p004",
+      "imagePath": "public/raz-reader/library/books/e-arctic-animals-daf7c253/pages/004.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p004-aligned-04",
+          "english": "Some animals live in cold places. The Arctic is one of the coldest places on Earth.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.7107639,
+            "w": 0.5560923,
+            "h": 0.1805556
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p005",
+      "imagePath": "public/raz-reader/library/books/e-arctic-animals-daf7c253/pages/005.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p005-aligned-05",
+          "english": "Hares live in the Arctic. They turn white in the winter.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.809375,
+            "w": 0.6768653,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p006",
+      "imagePath": "public/raz-reader/library/books/e-arctic-animals-daf7c253/pages/006.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p006-aligned-06",
+          "english": "Snowy owls live in the Arctic. They hunt in the day.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.8086806,
+            "w": 0.6741814,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p007",
+      "imagePath": "public/raz-reader/library/books/e-arctic-animals-daf7c253/pages/007.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p007-aligned-07",
+          "english": "Foxes live in the Arctic. They have thick fur.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.809375,
+            "w": 0.5308642,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p008",
+      "imagePath": "public/raz-reader/library/books/e-arctic-animals-daf7c253/pages/008.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p008-aligned-08",
+          "english": "Wolves live in the Arctic. They hunt in packs.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.0531401,
+            "y": 0.7711806,
+            "w": 0.5689748,
+            "h": 0.1142361
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p009",
+      "imagePath": "public/raz-reader/library/books/e-arctic-animals-daf7c253/pages/009.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p009-aligned-09",
+          "english": "Caribou live in the Arctic. They are good swimmers.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.8086806,
+            "w": 0.598497,
+            "h": 0.0826389
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p010",
+      "imagePath": "public/raz-reader/library/books/e-arctic-animals-daf7c253/pages/010.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p010-aligned-10",
+          "english": "Moose live in the Arctic. They fight with their antlers.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.809375,
+            "w": 0.6494901,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p011",
+      "imagePath": "public/raz-reader/library/books/e-arctic-animals-daf7c253/pages/011.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p011-aligned-11",
+          "english": "Harp seals live in the Arctic. They have white fur as pups.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1427805,
+            "y": 0.809375,
+            "w": 0.6698873,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p012",
+      "imagePath": "public/raz-reader/library/books/e-arctic-animals-daf7c253/pages/012.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p012-aligned-12",
+          "english": "Orcas live in the Arctic. They hunt many sea animals.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1309716,
+            "y": 0.809375,
+            "w": 0.6709608,
+            "h": 0.0819444
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p013",
+      "imagePath": "public/raz-reader/library/books/e-arctic-animals-daf7c253/pages/013.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p013-aligned-13",
+          "english": "Polar bears live in the Arctic. Moms stay with their cubs for years.",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.1422437,
+            "y": 0.7604167,
+            "w": 0.6757917,
+            "h": 0.1309028
+          },
+          "chunks": []
+        }
+      ]
+    },
+    {
+      "pageId": "p014",
+      "imagePath": "public/raz-reader/library/books/e-arctic-animals-daf7c253/pages/014.webp",
+      "width": 1035,
+      "height": 1600,
+      "segments": [
+        {
+          "hotspotId": "p014-aligned-14",
+          "english": "Arctic Animals Connections Writing Choose two animals from this book. Write about how they are the same and how they are different. Science Why are many of the animals that live in the Arctic white? Share your ideas with a partner. A-Z",
+          "chinese": "",
+          "rect": null,
+          "originalRect": {
+            "x": 0.164788,
+            "y": 0.2711806,
+            "w": 0.6516371,
+            "h": 0.39375
+          },
+          "chunks": []
+        }
+      ]
+    }
+  ]
+}
