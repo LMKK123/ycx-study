@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import WordRecallOptions from './WordRecallOptions'
 import WordSpeaker, { playWord } from './WordSpeaker'
 import AutoFitWord from './AutoFitWord'
