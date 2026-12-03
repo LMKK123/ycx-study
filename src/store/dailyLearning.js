@@ -123,10 +123,13 @@ async function loadDailyWords(date, user) {
     const response = await updateGrowth(state => {
       const day = state.days[date] ||= {}
       const current = day.wordPlan ||= { ids: [], newIds: [], groups: [], target: 55 }
+      const budget = state.wordPlanSettings ? wordPlanTarget(state.wordPlanSettings) : Math.max(current.target || 0, DAILY_WORD_TARGET)
       for (const id of translationIds) {
         if (!known.has(id) || !state.translationReviewWords?.[id] || state.translationReviewWords[id] > date) continue
         const partialStarted = current.ids.length % WORD_GROUP_SIZE && current.groups?.[Math.floor(current.ids.length / WORD_GROUP_SIZE)]
-        if (answered.includes(id) || (!current.ids.includes(id) && partialStarted)) { state.translationReviewWords[id] = toKey(addDays(fromKey(date), 1)); continue }
+        // Translation reviews share the daily budget; overflow waits for tomorrow
+        // instead of inflating today's plan beyond the configured total.
+        if (answered.includes(id) || (!current.ids.includes(id) && (partialStarted || current.ids.length >= budget))) { state.translationReviewWords[id] = toKey(addDays(fromKey(date), 1)); continue }
         if (!current.ids.includes(id)) {
           current.ids.push(id)
           if (candidates.newQueue.some(word => word.id === id)) current.newIds.push(id)
