@@ -196,7 +196,7 @@ export default function LearningWords({ dateKey, initialMode, onClose }) {
     onAdvance: next
   })
   if (view === 'course') return <CourseWords dateKey={dateKey} onClose={() => setView('home')} />
-  const totalWords = new Set(session?.questions.map(item => item.wordId)).size
+  const totalWords = new Set((session?.questions || []).map(item => item.wordId)).size
   const wrongWords = [...new Map((session?.questions || []).filter(item => item.isCorrect === false).map(item => [item.wordId, item.word])).values()]
   const groupCount = Math.ceil((daily?.progress.total || 0) / WORD_GROUP_SIZE)
   const plannedWordIds = daily?.plan?.ids || []
@@ -228,6 +228,7 @@ export default function LearningWords({ dateKey, initialMode, onClose }) {
             const ids = daily.plan.ids.slice(n * WORD_GROUP_SIZE, (n + 1) * WORD_GROUP_SIZE)
             const completed = ids.filter(id => daily.answered.includes(id)).length
                         // 前两个已完成单词各多推进一半，其余单词平均推进。
+            const earlyProgress = Math.min(completed, 2) * 0.5
             const displayProgress = Math.min(1, (completed + earlyProgress) / (ids.length + 1))
             return <div className="word-group-progress-segment" key={n} aria-hidden="true"><div className="word-group-progress-fill" style={{ width: `${displayProgress * 100}%` }} /></div>
           })}
