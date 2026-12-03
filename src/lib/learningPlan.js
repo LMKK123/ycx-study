@@ -132,7 +132,12 @@ export function orderExerciseItems(ids, items) {
 // Freeze the selection, not the memory dates: unfinished words remain due tomorrow.
 export function needsWordPlanRefresh(plan, answeredIds = [], settings = null) {
   if (!plan) return true
-  if (settings) return plan.policy !== GROUPED_WORD_PLAN_POLICY || plan.settingsKey !== wordPlanSettingsKey(settings)
+  // Oversized plans (legacy rows or an unbounded candidate RPC) must be
+  // reconciled down to the configured daily budget, keeping finished work.
+  const ceiling = settings ? wordPlanTarget(settings) : DAILY_WORD_TARGET
+  const oversized = (plan.ids?.length || 0) > ceiling
+  if (settings) return oversized || plan.policy !== GROUPED_WORD_PLAN_POLICY || plan.settingsKey !== wordPlanSettingsKey(settings)
+  if (oversized) return true
   if (plan?.groups?.some(Boolean) || answeredIds.length) return false
   if (!plan.ids?.length) return true
   return plan.policy !== WORD_PLAN_POLICY

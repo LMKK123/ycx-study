@@ -1,6 +1,6 @@
 import { database } from '../lib/cloudbase'
 import { requireCurrentUser, getCurrentUser } from '../lib/auth'
-import { makeWordPlan, reconcileGroupedWordPlan, normalizeWordPlanSettings, wordPlanTarget, needsWordPlanRefresh, supplementCompletedWordPlan, planProgress, WORD_GROUP_SIZE, reconcileExercisePlan, orderExerciseItems } from '../lib/learningPlan'
+import { makeWordPlan, reconcileGroupedWordPlan, normalizeWordPlanSettings, wordPlanTarget, needsWordPlanRefresh, supplementCompletedWordPlan, planProgress, WORD_GROUP_SIZE, DAILY_WORD_TARGET, reconcileExercisePlan, orderExerciseItems } from '../lib/learningPlan'
 import { getGrowth, updateGrowth } from './growth'
 import { toStudyKey } from '../utils/date'
 import { getWordPlanCandidates, getWordSession, getAllActiveWords, resetWordProgressBatch } from './words'
@@ -20,6 +20,16 @@ import { createDailyWordGroup, assertWordUser, canPrefetchWordGroups } from './w
 const dailyRequests = new Map()
 const backgroundReads = new Map()
 const groupRequests = new Map()
+
+// Older database functions may return every due word instead of a capped
+// candidate queue. The daily budget is the hard ceiling for new plan members;
+// already attempted words stay required through requiredIds, not the queues.
+function clampCandidateQueues(candidates, target) {
+  const budget = Math.max(WORD_GROUP_SIZE, Number(target) || DAILY_WORD_TARGET)
+  if (candidates?.reviewQueue?.length > budget) candidates.reviewQueue = candidates.reviewQueue.slice(0, budget)
+  if (candidates?.newQueue?.length > budget) candidates.newQueue = candidates.newQueue.slice(0, budget)
+  return candidates
+}
 
 function cachedDaily(saved, cached, date) {
   const day = saved?.days[date], plan = day?.wordPlan
@@ -70,6 +80,7 @@ async function loadDailyWords(date, user) {
   const translationIds = Object.entries(saved.translationReviewWords || {}).filter(([, due]) => due <= date).map(([id]) => id)
   const requiredIds = [...new Set([...(saved.days[date]?.wordPlan?.ids || []), ...Object.keys(saved.days[date]?.wordProgress || {}), ...translationIds])]
   const candidates = await getWordPlanCandidates(date, requiredIds, saved.wordPlanSettings ? wordPlanTarget(saved.wordPlanSettings) : 55)
+  clampCandidateQueues(candidates, saved.wordPlanSettings ? wordPlanTarget(saved.wordPlanSettings) : DAILY_WORD_TARGET)
   assertWordUser(user)
   let plan = saved.days[date]?.wordPlan
   const answered = passedWordIds(saved.days[date], candidates.logs.map(log => log.word_id))
@@ -148,6 +159,7 @@ export async function saveWordPlanSettings(settings) {
   assertWordUser(user)
   const day = saved.days[date]
   const candidates = await getWordPlanCandidates(date, [...(day?.wordPlan?.ids || []), ...Object.keys(day?.wordProgress || {})], wordPlanTarget(normalized))
+  clampCandidateQueues(candidates, wordPlanTarget(normalized))
   assertWordUser(user)
   const { result } = await updateGrowth(state => {
     state.wordPlanSettings = normalized
