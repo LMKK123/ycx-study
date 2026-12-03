@@ -44,7 +44,8 @@ jobs:
           CLOUDBASE_ENV_ID: ycx-d0gvm56pa0e15ba9d
 
       - name: Deploy website
-        run: tcb hosting deploy ./dist-cloudbase --env-id "$CLOUDBASE_ENV_ID" --region ap-shanghai --verify
+        timeout-minutes: 15
+        run: tcb hosting deploy ./dist-cloudbase --env-id "$CLOUDBASE_ENV_ID" --region ap-shanghai --verify --concurrency 5 --retry-count 5 --retry-interval 3000
         env:
           CLOUDBASE_ENV_ID: ycx-d0gvm56pa0e15ba9d
 
