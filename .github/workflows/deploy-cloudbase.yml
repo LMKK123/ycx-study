@@ -32,7 +32,7 @@ jobs:
       - name: Build website
         run: npm run build:cloudbase
         env:
-          VITE_CLOUDBASE_PUBLISHABLE_KEY: ${{ secrets.VITE_CLOUDBASE_PUBLISHABLE_KEY }}
+          VITE_CLOUDBASE_PUBLISHABLE_KEY: ${{ secrets.CLOUDBASE_PUBLISHABLE_KEY }}
 
       - name: Install CloudBase CLI
         run: npm install --global @cloudbase/cli@3.9.5
