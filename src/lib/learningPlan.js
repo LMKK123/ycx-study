@@ -63,7 +63,9 @@ export function reconcileGroupedWordPlan(plan, newWords, dueWords, settings, att
   const oldIds = plan?.ids || []
   const groups = plan?.groups || []
   const lastStarted = groups.reduce((last, id, index) => id ? index : last, -1)
-  const keep = new Set([...oldIds.slice(0, (lastStarted + 1) * WORD_GROUP_SIZE), ...attemptedIds])
+  const target = light ? Math.min(WORD_GROUP_SIZE, wordPlanTarget(settings)) : wordPlanTarget(settings)
+  const startedLimit = Math.min(target, (lastStarted + 1) * WORD_GROUP_SIZE)
+  const keep = new Set([...oldIds.slice(0, startedLimit), ...attemptedIds])
   const ids = [...new Set([...oldIds.filter(id => keep.has(id)), ...attemptedIds])]
   const oldNew = new Set(plan?.newIds || [])
   const proposed = makeGroupedWordPlan(newWords, dueWords, settings, { ids, newIds: ids.filter(id => oldNew.has(id)) }, light)
