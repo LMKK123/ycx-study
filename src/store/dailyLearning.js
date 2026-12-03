@@ -31,6 +31,15 @@ function clampCandidateQueues(candidates, target) {
   return candidates
 }
 
+function attemptedWordIds(day, answeredIds = []) {
+  return [...new Set([
+    ...answeredIds,
+    ...Object.entries(day?.wordProgress || {})
+      .filter(([, progress]) => Number(progress?.attempts) > 0)
+      .map(([id]) => id)
+  ])]
+}
+
 function cachedDaily(saved, cached, date) {
   const day = saved?.days[date], plan = day?.wordPlan
   if (Object.values(saved?.translationReviewWords || {}).some(due => due <= date)) return null
@@ -84,7 +93,7 @@ async function loadDailyWords(date, user) {
   assertWordUser(user)
   let plan = saved.days[date]?.wordPlan
   const answered = passedWordIds(saved.days[date], candidates.logs.map(log => log.word_id))
-  const attempted = [...new Set([...answered, ...Object.keys(saved.days[date]?.wordProgress || {})])]
+  const attempted = attemptedWordIds(saved.days[date], answered)
   if (needsWordPlanRefresh(plan, attempted, saved.wordPlanSettings) && date === toStudyKey() && (candidates.words.length || saved.wordPlanSettings)) {
     const target = plan?.light ? WORD_GROUP_SIZE : 55
     const known = new Set(candidates.words.map(word => word.id))
@@ -102,7 +111,7 @@ async function loadDailyWords(date, user) {
       if (needsWordPlanRefresh(day.wordPlan, [...attempted, ...Object.keys(day.wordResults || {})], state.wordPlanSettings)) {
         day.wordPlan = state.wordPlanSettings
           ? reconcileGroupedWordPlan(day.wordPlan || { ids: earlierIds, newIds: earlierIds.filter(id => proposed.newIds.includes(id)) }, candidates.newQueue, candidates.reviewQueue, state.wordPlanSettings,
-            [...new Set([...attempted, ...Object.keys(day.wordProgress || {}), ...passedWordIds(day, answered)])], !!day.wordPlan?.light)
+            attemptedWordIds(day, [...attempted, ...passedWordIds(day, answered)]), !!day.wordPlan?.light)
           : proposed
       }
       return day.wordPlan
@@ -167,8 +176,10 @@ export async function saveWordPlanSettings(settings) {
   const { result } = await updateGrowth(state => {
     state.wordPlanSettings = normalized
     const today = state.days[date] ||= {}
-    const attempted = [...new Set([...Object.keys(today.wordProgress || {}), ...Object.keys(day?.wordProgress || {}),
-      ...passedWordIds(today, candidates.logs.map(log => log.word_id))])]
+    const attempted = attemptedWordIds(today, [
+      ...attemptedWordIds(day),
+      ...passedWordIds(today, candidates.logs.map(log => log.word_id))
+    ])
     const previous = today.wordPlan || { ids: attempted, newIds: candidates.logs.filter(log => log.mode === 'learn').map(log => log.word_id) }
     today.wordPlan = reconcileGroupedWordPlan(previous, candidates.newQueue, candidates.reviewQueue, normalized, attempted)
     const known = new Set(candidates.words.map(word => word.id))
