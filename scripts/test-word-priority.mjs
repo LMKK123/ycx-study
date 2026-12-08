@@ -166,7 +166,18 @@ for (const [reviewCount, expectedNew] of [[0, 44], [10, 34], [43, 1], [44, 0], [
 reset(undefined)
 await module.exports.saveWordPlanSettings({ newGroups: 0, reviewGroups: 0 })
 assert.equal((await getDailyWords(day)).plan.ids.length, 0)
-for (const invalid of [1.5, '', -1, 6]) await assert.rejects(module.exports.saveWordPlanSettings({ newGroups: invalid, reviewGroups: 2 }))
+for (const invalid of [1.5, '', ' ', -1, Infinity, null]) {
+  await assert.rejects(module.exports.saveWordPlanSettings({ newGroups: invalid, reviewGroups: 2 }))
+}
+await assert.rejects(module.exports.saveWordPlanSettings({ newGroups: Number.MAX_SAFE_INTEGER, reviewGroups: 0 }))
+reset(undefined)
+const expandedSettings = await module.exports.saveWordPlanSettings({ newGroups: '7', reviewGroups: '6' })
+assert.equal(expandedSettings.newGroups, 7)
+assert.equal(expandedSettings.reviewGroups, 6)
+result = await getDailyWords(day)
+assert.equal(result.plan.target, 143)
+assert.equal(result.plan.ids.length, 143)
+assert.equal(result.newCount, 73)
 let grouped = learningPlan.makeGroupedWordPlan(fresh.slice(0, 2), reviews.slice(0, 2), settings)
 assert.equal(grouped.ids.length, 4)
 const supplemented = learningPlan.supplementCompletedWordPlan(grouped, fresh, grouped.ids)
@@ -219,7 +230,7 @@ const protectedIds = [...reviews.slice(0, 55), ...fresh.slice(0, 11)].map(w => w
 const protectedPlan = { ids: protectedIds, newIds: fresh.slice(0, 11).map(w => w.id), groups: Array.from({ length: 6 }, (_, n) => `started-${n}`) }
 const preserved = learningPlan.reconcileGroupedWordPlan(protectedPlan, fresh, reviews, settings)
 assert.deepEqual(preserved.ids, protectedIds, 'Previously started words above 55 remain available without adding more')
-console.log('Grouped quantities passed: review-first configured total, save validation, zero/maximum initial groups, shortage/import caps, active-plan preservation and light days.')
+console.log('Grouped quantities passed: review-first configured total, save validation, zero and above-five groups, shortage/import caps, active-plan preservation and light days.')
 console.log('Word priority passed: familiarity order, due-date filtering, reviews plus new words fill 55, deduplication, daily migration, active/history preservation and light days.')
 
 // Tomorrow independently receives its own budget; today's saved plan is frozen.
