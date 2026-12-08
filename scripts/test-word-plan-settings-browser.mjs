@@ -101,9 +101,15 @@ try {
   await page.getByRole('status').filter({ hasText: '已保存' }).waitFor()
   assert.deepEqual(await loadPlan(), { total: 15, newCount: 5 }, 'Both queues exhausted: use the actual total')
   availableNew = 55; availableReview = 55
-  await fresh.fill('5'); await review.fill('5'); await save.click()
+  await fresh.fill('7'); await review.fill('3')
+  assert(await page.getByText(/每日总量：110 个词/).isVisible())
+  await save.click()
   await page.getByRole('status').filter({ hasText: '已保存' }).waitFor()
+  assert.deepEqual(profile.data.wordPlanSettings, { newGroups: 7, reviewGroups: 3 })
   assert.deepEqual(await loadPlan(), { total: 110, newCount: 55 })
+  await fresh.fill('3'); await review.fill('7'); await save.click()
+  await page.getByRole('status').filter({ hasText: '已保存' }).waitFor()
+  assert.deepEqual(profile.data.wordPlanSettings, { newGroups: 3, reviewGroups: 7 })
   for (const [reviewCount, expectedNew] of [[70, 40], [120, 0]]) {
     availableReview = reviewCount
     await save.click()

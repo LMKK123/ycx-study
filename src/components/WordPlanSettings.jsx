@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { getGrowth } from '../store/growth'
 import { saveWordPlanSettings, saveWordStudyMode } from '../store/dailyLearning'
-import { DEFAULT_WORD_PLAN_SETTINGS, MAX_WORD_GROUPS, WORD_GROUP_SIZE, normalizeWordPlanSettings, wordPlanTarget } from '../lib/learningPlan'
+import { DEFAULT_WORD_PLAN_SETTINGS, WORD_GROUP_SIZE, normalizeWordPlanSettings, wordPlanTarget } from '../lib/learningPlan'
 import { DEFAULT_WORD_STUDY_MODE, normalizeWordStudyMode, getPlanConfig } from '../lib/sketchPlanStrategy'
 import WordPlanModeSwitch from './WordPlanModeSwitch'
 
@@ -63,14 +63,14 @@ export default function WordPlanSettings({ onSaved } = {}) {
         <div className="word-plan-settings-fields">
           {[["newGroups", '每日新词'], ['reviewGroups', '每日复习']].map(([key, label]) => <label key={key}>
             <span>{label}</span>
-            <div><input aria-label={`${label}组数`} type="number" min="0" max={MAX_WORD_GROUPS} step="1" required disabled={busy || !ready} value={draft[key]} onChange={event => { setDraft({ ...draft, [key]: event.target.value }); setMessage('') }} /><span>组 / 天</span></div>
+            <div><input aria-label={`${label}组数`} type="number" min="0" step="1" required disabled={busy || !ready} value={draft[key]} onChange={event => { setDraft({ ...draft, [key]: event.target.value }); setMessage('') }} /><span>组 / 天</span></div>
             <small>计入总量 {Number(draft[key]) * WORD_GROUP_SIZE || 0} 个词，实际新词与复习由到期数量决定</small>
           </label>)}
         </div>
         <button className="primary-btn" disabled={busy || !ready}>{busy ? '保存中…' : '保存每日单词量'}</button>
       </form>
     </>}
-    <p>每日总量：{wordPlanTarget(draft)} 个词。每项可设置 0–{MAX_WORD_GROUPS} 组，两项合计决定总量。保存后今天立即生效，已完成的单词和已开始小组会保留。</p>
+    <p>每日总量：{wordPlanTarget(draft)} 个词。保存后今天立即生效，已完成的单词和已开始小组会保留。</p>
     {error && <div className="word-error" role="alert">{error}<button type="button" disabled={busy || loading} onClick={load}>重新读取</button></div>}
     {message && <p role="status">{message}</p>}
     </section>
