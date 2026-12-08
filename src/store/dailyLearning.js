@@ -163,15 +163,18 @@ async function loadDailyWords(date, user) {
 
 export async function saveWordPlanSettings(settings) {
   for (const value of [settings.newGroups, settings.reviewGroups]) {
-    if (value === '' || !Number.isInteger(Number(value)) || Number(value) < 0 || Number(value) > 5) throw new Error('请输入 0 到 5 之间的整数组数。')
+    const groups = typeof value === 'number' || (typeof value === 'string' && value.trim()) ? Number(value) : NaN
+    if (!Number.isSafeInteger(groups) || groups < 0) throw new Error('请输入大于或等于 0 的整数组数。')
   }
   const normalized = normalizeWordPlanSettings(settings)
+  const target = wordPlanTarget(normalized)
+  if (!Number.isSafeInteger(target)) throw new Error('每日单词总量过大，请减小组数。')
   const user = requireCurrentUser(), date = toStudyKey()
   const saved = await wordGrowth(true)
   assertWordUser(user)
   const day = saved.days[date]
-  const candidates = await getWordPlanCandidates(date, [...(day?.wordPlan?.ids || []), ...Object.keys(day?.wordProgress || {})], wordPlanTarget(normalized))
-  clampCandidateQueues(candidates, wordPlanTarget(normalized))
+  const candidates = await getWordPlanCandidates(date, [...(day?.wordPlan?.ids || []), ...Object.keys(day?.wordProgress || {})], target)
+  clampCandidateQueues(candidates, target)
   assertWordUser(user)
   const { result } = await updateGrowth(state => {
     state.wordPlanSettings = normalized
