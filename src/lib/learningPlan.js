@@ -6,11 +6,10 @@ export const WORD_GROUP_SIZE = 11
 export const WORD_PLAN_POLICY = 'familiarity-first-fill-55-v2'
 export const GROUPED_WORD_PLAN_POLICY = 'review-first-configured-total-v3'
 export const DEFAULT_WORD_PLAN_SETTINGS = { newGroups: 2, reviewGroups: 3 }
-export const MAX_WORD_GROUPS = 5
 
 export function normalizeWordPlanSettings(settings) {
   const count = (value, fallback) => value == null || value === '' || !Number.isFinite(Number(value))
-    ? fallback : Math.max(0, Math.min(MAX_WORD_GROUPS, Math.floor(Number(value))))
+    ? fallback : Math.max(0, Math.floor(Number(value)))
   return {
     newGroups: count(settings?.newGroups, DEFAULT_WORD_PLAN_SETTINGS.newGroups),
     reviewGroups: count(settings?.reviewGroups, DEFAULT_WORD_PLAN_SETTINGS.reviewGroups)
