@@ -8,7 +8,7 @@
     "build": "node scripts/build-reader.mjs && vite build",
     "build:reader": "node scripts/build-reader.mjs",
     "build:cloudbase": "node scripts/build-cloudbase.mjs",
-    "cloudbase:deploy": "npm run build:cloudbase && tcb hosting deploy ./dist-cloudbase --env-id ycx-d0gvm56pa0e15ba9d --region ap-shanghai --verify && npm run cloudbase:verify",
+    "cloudbase:deploy": "node scripts/deploy-cloudbase.mjs",
     "cloudbase:verify": "node scripts/verify-cloudbase-release.mjs",
     "cos:reader:inventory": "node scripts/migrate-reader-cos.mjs",
     "cos:reader:upload": "node scripts/migrate-reader-cos.mjs --upload",
